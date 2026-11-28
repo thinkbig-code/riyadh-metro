@@ -1,12 +1,12 @@
 {
  "site": "https://riyadhmetro.goatcounter.com",
- "generated": "2026-11-28T14:31:37Z",
+ "generated": "2026-11-28T21:53:10Z",
  "start": "2026-10-29",
  "end": "2026-11-29",
  "total": {
-  "total": 1579,
-  "total_events": 361,
-  "total_utc": 1573,
+  "total": 1593,
+  "total_events": 370,
+  "total_utc": 1587,
   "stats": [
    {
     "day": "2026-10-29",
@@ -129,7 +129,7 @@
      4
     ],
     "daily": 161,
-    "monthly": 1233
+    "monthly": 1247
    },
    {
     "day": "2026-11-02",
@@ -883,7 +883,7 @@
      2
     ],
     "daily": 32,
-    "weekly": 80
+    "weekly": 94
    },
    {
     "day": "2026-11-27",
@@ -937,18 +937,18 @@
      0,
      3,
      2,
+     2,
      0,
+     1,
      0,
-     0,
-     0,
-     0
+     5
     ],
-    "daily": 16
+    "daily": 24
    },
    {
     "day": "2026-11-29",
     "hourly": [
-     0,
+     6,
      0,
      0,
      0,
@@ -973,7 +973,7 @@
      0,
      0
     ],
-    "daily": 0
+    "daily": 6
    }
   ]
  },
@@ -983,7 +983,7 @@
    "path_id": 109278741,
    "title": "Interactive Riyadh Metro Map: all 6 lines",
    "event": false,
-   "count": 148,
+   "count": 150,
    "daily": {
     "2026-10-29": 12,
     "2026-10-30": 7,
@@ -1013,7 +1013,9 @@
     "2026-11-24": 3,
     "2026-11-25": 3,
     "2026-11-26": 3,
-    "2026-11-27": 2
+    "2026-11-27": 2,
+    "2026-11-28": 1,
+    "2026-11-29": 1
    }
   },
   {
@@ -1021,7 +1023,7 @@
    "path_id": 110432364,
    "title": "en",
    "event": true,
-   "count": 107,
+   "count": 109,
    "daily": {
     "2026-10-29": 8,
     "2026-10-30": 7,
@@ -1049,7 +1051,9 @@
     "2026-11-24": 2,
     "2026-11-25": 2,
     "2026-11-26": 2,
-    "2026-11-27": 1
+    "2026-11-27": 1,
+    "2026-11-28": 1,
+    "2026-11-29": 1
    }
   },
   {
@@ -1057,7 +1061,7 @@
    "path_id": 110886300,
    "title": "خريطة مترو الرياض 2026: جميع المسارات والمحطات (صورة وخريطة تفاعلية)",
    "event": false,
-   "count": 63,
+   "count": 64,
    "daily": {
     "2026-10-29": 4,
     "2026-10-30": 14,
@@ -1072,7 +1076,8 @@
     "2026-11-11": 8,
     "2026-11-13": 1,
     "2026-11-18": 1,
-    "2026-11-25": 2
+    "2026-11-25": 2,
+    "2026-11-28": 1
    }
   },
   {
@@ -1684,6 +1689,21 @@
    }
   },
   {
+   "path": "/districts/al-qadisiyah",
+   "path_id": 113291536,
+   "title": "Nearest Metro Station to Al Qadisiyah, Riyadh: King Fahad Stadium, 3.4 km",
+   "event": false,
+   "count": 6,
+   "daily": {
+    "2026-10-29": 1,
+    "2026-11-01": 1,
+    "2026-11-04": 1,
+    "2026-11-05": 1,
+    "2026-11-21": 1,
+    "2026-11-28": 1
+   }
+  },
+  {
    "path": "/ar/districts/al-yasmeen",
    "path_id": 112309648,
    "title": "أقرب محطة مترو لحي الياسمين في الرياض: محطة د. سليمان الحبيب، 2.1 كم",
@@ -1853,20 +1873,6 @@
     "2026-11-11": 2,
     "2026-11-16": 1,
     "2026-11-22": 1
-   }
-  },
-  {
-   "path": "/districts/al-qadisiyah",
-   "path_id": 113291536,
-   "title": "Nearest Metro Station to Al Qadisiyah, Riyadh: King Fahad Stadium, 3.4 km",
-   "event": false,
-   "count": 5,
-   "daily": {
-    "2026-10-29": 1,
-    "2026-11-01": 1,
-    "2026-11-04": 1,
-    "2026-11-05": 1,
-    "2026-11-21": 1
    }
   },
   {
@@ -2118,6 +2124,19 @@
     "2026-10-31": 1,
     "2026-11-01": 2,
     "2026-11-14": 1
+   }
+  },
+  {
+   "path": "place/p_king_khalid_airport_terminals_1_2/to",
+   "path_id": 110315048,
+   "title": "en|name",
+   "event": true,
+   "count": 4,
+   "daily": {
+    "2026-10-30": 1,
+    "2026-11-16": 1,
+    "2026-11-23": 1,
+    "2026-11-29": 1
    }
   },
   {
@@ -2651,18 +2670,6 @@
     "2026-11-10": 1,
     "2026-11-11": 1,
     "2026-11-24": 1
-   }
-  },
-  {
-   "path": "place/p_king_khalid_airport_terminals_1_2/to",
-   "path_id": 110315048,
-   "title": "en|name",
-   "event": true,
-   "count": 3,
-   "daily": {
-    "2026-10-30": 1,
-    "2026-11-16": 1,
-    "2026-11-23": 1
    }
   },
   {
@@ -3705,6 +3712,66 @@
    "daily": {
     "2026-11-08": 1,
     "2026-11-17": 1
+   }
+  },
+  {
+   "path": "view/takhassussi/p_king_khalid_airport_terminals_1_2",
+   "path_id": 129045301,
+   "title": "en|details",
+   "event": true,
+   "count": 1,
+   "daily": {
+    "2026-11-29": 1
+   }
+  },
+  {
+   "path": "route/takhassussi/p_king_khalid_airport_terminals_1_2",
+   "path_id": 129045225,
+   "title": "en|search|ok",
+   "event": true,
+   "count": 1,
+   "daily": {
+    "2026-11-29": 1
+   }
+  },
+  {
+   "path": "view/takhassussi/t5",
+   "path_id": 129030476,
+   "title": "ar|details",
+   "event": true,
+   "count": 1,
+   "daily": {
+    "2026-11-28": 1
+   }
+  },
+  {
+   "path": "route/takhassussi/t5",
+   "path_id": 129030446,
+   "title": "ar|map|ok",
+   "event": true,
+   "count": 1,
+   "daily": {
+    "2026-11-28": 1
+   }
+  },
+  {
+   "path": "noresult/iin",
+   "path_id": 129030183,
+   "title": "en|iin",
+   "event": true,
+   "count": 1,
+   "daily": {
+    "2026-11-28": 1
+   }
+  },
+  {
+   "path": "/routes/kingdom-centre-to-national-museum",
+   "path_id": 128922577,
+   "title": "Kingdom Centre to National Museum by metro: Time, Fare and Steps",
+   "event": false,
+   "count": 1,
+   "daily": {
+    "2026-11-28": 1
    }
   },
   {
@@ -6808,6 +6875,16 @@
    }
   },
   {
+   "path": "station/takhassussi/from",
+   "path_id": 110313209,
+   "title": "en|name",
+   "event": true,
+   "count": 1,
+   "daily": {
+    "2026-11-29": 1
+   }
+  },
+  {
    "path": "station/naseem/to",
    "path_id": 110309376,
    "title": "en|name",
@@ -6880,9 +6957,9 @@
  ],
  "summary": {
   "_about": "visits = page loads only (events excluded; GoatCounter's own total adds them). visitor_days = visit/new + visit/return, one per browser per day, counted since the visit events exist; only the map page sends them, so people who opened just a station or district page are not in it. events_total = actions inside the map.",
-  "visits": 1218,
-  "events_total": 361,
-  "goatcounter_total_with_events": 1579,
+  "visits": 1223,
+  "events_total": 370,
+  "goatcounter_total_with_events": 1593,
   "page_loads_by_day": {
    "2026-10-29": 41,
    "2026-10-30": 96,
@@ -6914,7 +6991,8 @@
    "2026-11-25": 41,
    "2026-11-26": 25,
    "2026-11-27": 28,
-   "2026-11-28": 16
+   "2026-11-28": 20,
+   "2026-11-29": 1
   },
   "visitor_days_by_day": {
    "2026-10-29": 10,
@@ -6945,22 +7023,28 @@
    "2026-11-24": 2,
    "2026-11-25": 3,
    "2026-11-26": 2,
-   "2026-11-27": 2
+   "2026-11-27": 2,
+   "2026-11-28": 1,
+   "2026-11-29": 1
   },
-  "visitor_days": 155,
-  "return_rate": 0.31,
-  "routes": 93,
+  "visitor_days": 157,
+  "return_rate": 0.306,
+  "routes": 95,
   "routes_not_found": 0,
   "routes_per_visit": 0.08,
-  "routes_per_visitor_day": 0.6,
+  "routes_per_visitor_day": 0.61,
   "share_rate": 0.032,
   "shares": {
    "card": 1,
    "whatsapp": 1,
    "send": 1
   },
-  "failed_search_rate": 0.154,
+  "failed_search_rate": 0.162,
   "failed_searches": [
+   {
+    "name": "iin",
+    "count": 1
+   },
    {
     "name": "view",
     "count": 1
@@ -7008,7 +7092,7 @@
    "far": 8
   },
   "visitors_new_return": {
-   "new": 107,
+   "new": 109,
    "return": 48
   },
   "top_routes": [
@@ -7061,15 +7145,15 @@
     "count": 2
    },
    {
+    "name": "takhassussi > p_king_khalid_airport_terminals_1_2",
+    "count": 1
+   },
+   {
+    "name": "takhassussi > t5",
+    "count": 1
+   },
+   {
     "name": "khurais > p_kingdom_centre",
-    "count": 1
-   },
-   {
-    "name": "p_king_khalid_airport_terminals_3_4 > baida",
-    "count": 1
-   },
-   {
-    "name": "p_king_khalid_airport_terminals_3_4 > p_king_khalid_airport_terminals_1_2",
     "count": 1
    }
   ],
@@ -7121,6 +7205,10 @@
     "count": 8
    },
    {
+    "name": "p_king_khalid_airport_terminals_1_2",
+    "count": 6
+   },
+   {
     "name": "tuwaiq",
     "count": 5
    },
@@ -7130,10 +7218,6 @@
    },
    {
     "name": "hokm",
-    "count": 5
-   },
-   {
-    "name": "p_king_khalid_airport_terminals_1_2",
     "count": 5
    },
    {
@@ -7170,7 +7254,7 @@
    },
    {
     "name": "chatgpt.com",
-    "count": 6
+    "count": 7
    },
    {
     "name": "com.reddit.frontpage",
@@ -7209,6 +7293,10 @@
     "count": 2
    },
    {
+    "name": "search-dra.dt.dbankcloud.com",
+    "count": 1
+   },
+   {
     "name": "riyadhmetro.fyi/timings",
     "count": 1
    },
@@ -7240,7 +7328,7 @@
    },
    {
     "name": "www.bing.com",
-    "count": 6
+    "count": 7
    },
    {
     "name": "riyadhmetro.fyi/ar/lines",
@@ -7849,6 +7937,12 @@
     "count": 1
    }
   ],
+  "/districts/al-qadisiyah": [
+   {
+    "name": "chatgpt.com",
+    "count": 6
+   }
+  ],
   "/ar/districts/al-yasmeen": [
    {
     "name": "(direct or unknown)",
@@ -7975,12 +8069,6 @@
    {
     "name": "(direct or unknown)",
     "count": 1
-   }
-  ],
-  "/districts/al-qadisiyah": [
-   {
-    "name": "chatgpt.com",
-    "count": 5
    }
   ],
   "/destinations/riyadh-gallery-mall": [
@@ -8431,6 +8519,10 @@
     "count": 10
    },
    {
+    "path": "/",
+    "count": 7
+   },
+   {
     "path": "/ar/stations/western-station",
     "count": 7
    },
@@ -8439,11 +8531,11 @@
     "count": 7
    },
    {
-    "path": "/",
+    "path": "/map",
     "count": 6
    },
    {
-    "path": "/map",
+    "path": "/districts/al-qadisiyah",
     "count": 6
    },
    {
@@ -8452,10 +8544,6 @@
    },
    {
     "path": "/ar/stations/khurais-road",
-    "count": 5
-   },
-   {
-    "path": "/districts/al-qadisiyah",
     "count": 5
    },
    {
@@ -8656,7 +8744,7 @@
    },
    {
     "path": "/ar/map",
-    "count": 6
+    "count": 7
    },
    {
     "path": "/ar/districts",
@@ -8745,6 +8833,16 @@
    {
     "path": "/",
     "count": 2
+   }
+  ],
+  "search-dra.dt.dbankcloud.com": [
+   {
+    "path": "/",
+    "count": 1
+   },
+   {
+    "path": "/ar/timings",
+    "count": 1
    }
   ],
   "riyadhmetro.fyi/timings": [
@@ -8995,12 +9093,6 @@
     "count": 1
    }
   ],
-  "search-dra.dt.dbankcloud.com": [
-   {
-    "path": "/ar/timings",
-    "count": 1
-   }
-  ],
   "www.petalsearch.com": [
    {
     "path": "/ar/timings",
@@ -9023,7 +9115,7 @@
  "toprefs": [
   {
    "name": "",
-   "count": 488,
+   "count": 492,
    "ref_scheme": "o"
   },
   {
@@ -9035,13 +9127,13 @@
   {
    "id": "chatgpt.com",
    "name": "chatgpt.com",
-   "count": 273,
+   "count": 276,
    "ref_scheme": "c"
   },
   {
    "id": "www.bing.com",
    "name": "www.bing.com",
-   "count": 77,
+   "count": 78,
    "ref_scheme": "h"
   },
   {
@@ -9090,6 +9182,12 @@
    "id": "riyadhmetro.fyi/ar/stations/khurais-road",
    "name": "riyadhmetro.fyi/ar/stations/khurais-road",
    "count": 10,
+   "ref_scheme": "h"
+  },
+  {
+   "id": "search-dra.dt.dbankcloud.com",
+   "name": "search-dra.dt.dbankcloud.com",
+   "count": 8,
    "ref_scheme": "h"
   },
   {
@@ -9207,12 +9305,6 @@
    "ref_scheme": "h"
   },
   {
-   "id": "search-dra.dt.dbankcloud.com",
-   "name": "search-dra.dt.dbankcloud.com",
-   "count": 2,
-   "ref_scheme": "h"
-  },
-  {
    "id": "Yandex",
    "name": "Yandex",
    "count": 2,
@@ -9325,12 +9417,12 @@
   {
    "id": "eng",
    "name": "English",
-   "count": 944
+   "count": 957
   },
   {
    "id": "ara",
    "name": "Arabic",
-   "count": 611
+   "count": 612
   },
   {
    "id": "ind",
@@ -9377,7 +9469,7 @@
   {
    "id": "SA",
    "name": "Saudi Arabia",
-   "count": 1335
+   "count": 1349
   },
   {
    "id": "US",
@@ -9604,7 +9696,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 1236
+   "count": 1250
   },
   {
    "id": "tablet",
@@ -9631,12 +9723,12 @@
   {
    "id": "Chrome",
    "name": "Chrome",
-   "count": 885
+   "count": 893
   },
   {
    "id": "Safari",
    "name": "Safari",
-   "count": 660
+   "count": 666
   },
   {
    "id": "Firefox",
@@ -9652,12 +9744,12 @@
   {
    "id": "iOS",
    "name": "iOS",
-   "count": 660
+   "count": 666
   },
   {
    "id": "Android",
    "name": "Android",
-   "count": 580
+   "count": 588
   },
   {
    "id": "Windows",
