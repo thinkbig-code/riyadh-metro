@@ -1,51 +1,43 @@
 {
  "host": "riyadhmetro.fyi",
- "generated": "2026-11-28",
+ "generated": "2026-11-29",
  "gsc_period": [
-  "2026-10-31",
-  "2026-11-28"
+  "2026-11-01",
+  "2026-11-29"
  ],
- "index_checked": "2026-11-28T08:58:54Z",
+ "index_checked": "2026-11-29T08:49:43Z",
  "low_ctr_queries": [
   {
    "query": "اقرب محطه",
-   "impressions": 274,
+   "impressions": 227,
    "clicks": 0,
-   "position": 8.0,
+   "position": 6.9,
    "page": "/ar/nearest-station/",
-   "lost_clicks": 8.22
+   "lost_clicks": 6.81
   },
   {
    "query": "اقرب محطه من موقعي",
-   "impressions": 232,
+   "impressions": 181,
    "clicks": 0,
-   "position": 6.5,
+   "position": 6.8,
    "page": "/ar/nearest-station/",
-   "lost_clicks": 6.96
-  },
-  {
-   "query": "riyadh metro map",
-   "impressions": 176,
-   "clicks": 3,
-   "position": 4.6,
-   "page": "/map/",
-   "lost_clicks": 5.8
+   "lost_clicks": 5.43
   },
   {
    "query": "خريطة المترو",
-   "impressions": 71,
+   "impressions": 66,
    "clicks": 0,
-   "position": 4.1,
-   "page": "/",
-   "lost_clicks": 4.97
+   "position": 4.3,
+   "page": "/ar/map/",
+   "lost_clicks": 4.62
   },
   {
-   "query": "خطوط مترو الرياض",
-   "impressions": 12,
-   "clicks": 0,
-   "position": 1,
-   "page": "/",
-   "lost_clicks": 3.36
+   "query": "riyadh metro map",
+   "impressions": 149,
+   "clicks": 3,
+   "position": 4.6,
+   "page": "/map/",
+   "lost_clicks": 4.45
   },
   {
    "query": "riyadh metro station | sab",
@@ -56,43 +48,27 @@
    "lost_clicks": 2.8
   },
   {
-   "query": "خريطة المترو الرياض",
+   "query": "خطوط مترو الرياض",
    "impressions": 9,
    "clicks": 0,
    "position": 1,
-   "page": "/",
-   "lost_clicks": 2.52
-  },
-  {
-   "query": "جدول مترو الرياض",
-   "impressions": 8,
-   "clicks": 0,
-   "position": 1.2,
    "page": "/ar/lines/",
-   "lost_clicks": 2.24
+   "lost_clicks": 2.52
   },
   {
    "query": "صوره المترو",
    "impressions": 8,
    "clicks": 0,
    "position": 1,
-   "page": "/",
+   "page": "/ar/map/",
    "lost_clicks": 2.24
-  },
-  {
-   "query": "اقرب محطه مترو",
-   "impressions": 63,
-   "clicks": 1,
-   "position": 4.7,
-   "page": "/ar/nearest-station/",
-   "lost_clicks": 2.15
   },
   {
    "query": "خريطه المترو",
    "impressions": 7,
    "clicks": 0,
    "position": 1.4,
-   "page": "/",
+   "page": "/ar/map/",
    "lost_clicks": 1.96
   },
   {
@@ -100,40 +76,48 @@
    "impressions": 7,
    "clicks": 0,
    "position": 1,
-   "page": "/",
+   "page": "/ar/map/",
    "lost_clicks": 1.96
   },
   {
-   "query": "مترو الرياض خريطة",
-   "impressions": 13,
-   "clicks": 0,
-   "position": 1.9,
-   "page": "/",
-   "lost_clicks": 1.95
-  },
-  {
-   "query": "خريطة مترو الرياض 2026",
-   "impressions": 13,
-   "clicks": 2,
-   "position": 1,
-   "page": "/ar/map/",
-   "lost_clicks": 1.64
-  },
-  {
-   "query": "al batha metro station",
-   "impressions": 22,
-   "clicks": 0,
-   "position": 4.0,
-   "page": "/destinations/al-batha/",
-   "lost_clicks": 1.54
+   "query": "اقرب محطه مترو",
+   "impressions": 58,
+   "clicks": 1,
+   "position": 4.6,
+   "page": "/ar/nearest-station/",
+   "lost_clicks": 1.9
   },
   {
    "query": "batha metro station",
-   "impressions": 29,
+   "impressions": 26,
    "clicks": 0,
-   "position": 5.2,
+   "position": 4.5,
    "page": "/destinations/al-batha/",
-   "lost_clicks": 1.45
+   "lost_clicks": 1.82
+  },
+  {
+   "query": "مترو الرياض خريطة",
+   "impressions": 12,
+   "clicks": 0,
+   "position": 2,
+   "page": "/ar/map/",
+   "lost_clicks": 1.8
+  },
+  {
+   "query": "جدول مترو الرياض",
+   "impressions": 6,
+   "clicks": 0,
+   "position": 1,
+   "page": "/ar/lines/",
+   "lost_clicks": 1.68
+  },
+  {
+   "query": "al batha metro station",
+   "impressions": 21,
+   "clicks": 0,
+   "position": 4.1,
+   "page": "/destinations/al-batha/",
+   "lost_clicks": 1.47
   },
   {
    "query": "محطات المسار البرتقالي",
@@ -144,48 +128,52 @@
    "lost_clicks": 1.4
   },
   {
-   "query": "transportation center",
-   "impressions": 13,
+   "query": "اقرب محطة",
+   "impressions": 46,
    "clicks": 0,
-   "position": 3.5,
-   "page": "/stations/transportation-center/",
-   "lost_clicks": 1.3
-  },
-  {
-   "query": "اقرب محطة مترو",
-   "impressions": 38,
-   "clicks": 0,
-   "position": 5.8,
+   "position": 6.3,
    "page": "/ar/nearest-station/",
-   "lost_clicks": 1.14
+   "lost_clicks": 1.38
   },
   {
-   "query": "محطة الدار البيضاء",
-   "impressions": 38,
+   "query": "riyadh metro map 2026",
+   "impressions": 4,
    "clicks": 0,
-   "position": 7.2,
-   "page": "/",
-   "lost_clicks": 1.14
+   "position": 1,
+   "page": "/map/",
+   "lost_clicks": 1.12
+  },
+  {
+   "query": "خريطة المترو الرياض",
+   "impressions": 4,
+   "clicks": 0,
+   "position": 1,
+   "page": "/ar/map/",
+   "lost_clicks": 1.12
+  },
+  {
+   "query": "خريطه مترو الرياض",
+   "impressions": 4,
+   "clicks": 0,
+   "position": 1,
+   "page": "/ar/map/",
+   "lost_clicks": 1.12
+  },
+  {
+   "query": "مترو المربع",
+   "impressions": 4,
+   "clicks": 0,
+   "position": 1,
+   "page": "/stations/al-muorabba/",
+   "lost_clicks": 1.12
   }
  ],
  "near_page_one": [
   {
-   "query": "metro riyadh map",
-   "impressions": 33,
-   "position": 14.4,
-   "page": "/map/"
-  },
-  {
    "query": "sultana metro station",
-   "impressions": 21,
-   "position": 11.7,
+   "impressions": 18,
+   "position": 12.3,
    "page": "/districts/sultanah/"
-  },
-  {
-   "query": "thumairi gold market",
-   "impressions": 13,
-   "position": 11.9,
-   "page": "/destinations/gold-souq/"
   },
   {
    "query": "al murooj metro station",
@@ -194,9 +182,21 @@
    "page": "/stations/al-murooj/"
   },
   {
-   "query": "metro map riyadh",
+   "query": "granada metro station riyadh",
    "impressions": 10,
-   "position": 17.9,
+   "position": 14,
+   "page": "/stations/granada/"
+  },
+  {
+   "query": "riyadh railway station",
+   "impressions": 10,
+   "position": 10.6,
+   "page": "/destinations/riyadh-railway-station/"
+  },
+  {
+   "query": "metro map riyadh",
+   "impressions": 9,
+   "position": 19.8,
    "page": "/map/"
   },
   {
@@ -206,10 +206,22 @@
    "page": "/fr.html"
   },
   {
+   "query": "محطة بنك البلاد - غرب الرياض",
+   "impressions": 7,
+   "position": 10.7,
+   "page": "/"
+  },
+  {
    "query": "metro route riyadh",
    "impressions": 6,
    "position": 12.5,
    "page": "/"
+  },
+  {
+   "query": "qasr al hokm metro station",
+   "impressions": 6,
+   "position": 10.7,
+   "page": "/stations/qasr-al-hokm/"
   },
   {
    "query": "riyadh metro map pdf",
@@ -218,123 +230,111 @@
    "page": "/"
   },
   {
-   "query": "riyadh metro route map",
-   "impressions": 6,
-   "position": 15.7,
-   "page": "/"
-  },
-  {
-   "query": "sab metro station riyadh",
-   "impressions": 6,
-   "position": 13.5,
-   "page": "/stations/sab-bank/"
-  },
-  {
    "query": "uthman bin affan road",
    "impressions": 6,
    "position": 12.2,
    "page": "/stations/uthman-bin-affan-road/"
   },
   {
-   "query": "ar rabi metro station",
-   "impressions": 4,
-   "position": 11.2,
-   "page": "/stations/ar-rabi/"
-  },
-  {
-   "query": "riyadh north station",
-   "impressions": 4,
+   "query": "محطة قصر الحكم",
+   "impressions": 6,
    "position": 11,
-   "page": "/destinations/riyadh-north-railway-station/"
+   "page": "/"
   },
   {
-   "query": "الساعه كم يفتح المترو",
+   "query": "rawdah traffic department",
    "impressions": 4,
-   "position": 10.8,
-   "page": "/ar/timings/"
+   "position": 13.8,
+   "page": "/districts/al-rawdah/"
   },
   {
-   "query": "المحطه الغربيه",
+   "query": "sab metro station riyadh",
    "impressions": 4,
-   "position": 12.5,
-   "page": "/ar/stations/western-station/"
+   "position": 18.8,
+   "page": "/stations/sab-bank/"
+  },
+  {
+   "query": "al iman hospital metro station",
+   "impressions": 3,
+   "position": 11,
+   "page": "/stations/al-iman-hospital/"
   }
  ],
  "pages_no_clicks": [
   {
+   "page": "/",
+   "impressions": 449,
+   "position": 23.7
+  },
+  {
    "page": "/ar/timings/",
-   "impressions": 515,
-   "position": 8.7
+   "impressions": 417,
+   "position": 8.2
   },
   {
    "page": "/timings/",
-   "impressions": 350,
-   "position": 6.6
+   "impressions": 271,
+   "position": 6.5
   },
   {
    "page": "/stations/",
-   "impressions": 227,
-   "position": 9.6
+   "impressions": 182,
+   "position": 10.3
+  },
+  {
+   "page": "/ar/destinations/sahara-mall/",
+   "impressions": 127,
+   "position": 5.1
+  },
+  {
+   "page": "/ar/lines/blue-line/",
+   "impressions": 98,
+   "position": 7.8
   },
   {
    "page": "/stations/stc/",
-   "impressions": 115,
-   "position": 8.5
+   "impressions": 91,
+   "position": 8.6
   },
   {
    "page": "/ar/stations/king-fahad-stadium/",
-   "impressions": 103,
+   "impressions": 81,
    "position": 7.2
   },
   {
    "page": "/ar/destinations/granada-mall/",
-   "impressions": 102,
-   "position": 7.4
-  },
-  {
-   "page": "/stations/al-aziziah/",
-   "impressions": 94,
-   "position": 6.2
-  },
-  {
-   "page": "/destinations/riyadh-gallery-mall/",
-   "impressions": 87,
-   "position": 7.0
-  },
-  {
-   "page": "/ar/routes/riyadh-airport-to-boulevard-city/",
-   "impressions": 86,
-   "position": 8.2
-  },
-  {
-   "page": "/ar/stations/dr-sulaiman-al-habib/",
-   "impressions": 86,
-   "position": 8.5
-  },
-  {
-   "page": "/ar/routes/kafd-to-kingdom-centre/",
-   "impressions": 83,
-   "position": 6.3
+   "impressions": 78,
+   "position": 7.3
   },
   {
    "page": "/ar/routes/riyadh-airport-to-princess-nourah-university/",
-   "impressions": 83,
+   "impressions": 71,
    "position": 5.9
   },
   {
-   "page": "/ar/stations/sabic/",
-   "impressions": 82,
-   "position": 6.8
+   "page": "/stations/al-aziziah/",
+   "impressions": 69,
+   "position": 6.4
   },
   {
-   "page": "/destinations/national-museum/",
-   "impressions": 80,
-   "position": 9.8
+   "page": "/destinations/riyadh-gallery-mall/",
+   "impressions": 68,
+   "position": 7.2
   },
   {
    "page": "/ar/routes/kafd-to-diriyah/",
-   "impressions": 73,
-   "position": 7.7
+   "impressions": 67,
+   "position": 8.0
+  },
+  {
+   "page": "/destinations/national-museum/",
+   "impressions": 67,
+   "position": 10.1
+  },
+  {
+   "page": "/ar/stations/dr-sulaiman-al-habib/",
+   "impressions": 66,
+   "position": 8.6
   }
  ],
  "index_by_type": {
@@ -445,24 +445,25 @@
   }
  },
  "request_today": [
-  "https://riyadhmetro.fyi/ar/stations/ad-douh/"
+  "https://riyadhmetro.fyi/stations/khurais-road/",
+  "https://riyadhmetro.fyi/stations/king-fahad-district-2/"
  ],
  "languages": {
   "en": {
-   "impressions": 1828,
+   "impressions": 1523,
    "clicks": 8
   },
   "ar": {
-   "impressions": 1995,
-   "clicks": 28
+   "impressions": 1883,
+   "clicks": 21
   }
  },
  "suggested_history": {
   "https://riyadhmetro.fyi/destinations/al-fouta-garden/": "2026-11-23",
   "https://riyadhmetro.fyi/destinations/shola-mall/": "2026-11-12",
   "https://riyadhmetro.fyi/ar/stations/ad-douh/": "2026-11-28",
-  "https://riyadhmetro.fyi/stations/khurais-road/": "2026-11-15",
-  "https://riyadhmetro.fyi/stations/king-fahad-district-2/": "2026-11-15",
+  "https://riyadhmetro.fyi/stations/khurais-road/": "2026-11-29",
+  "https://riyadhmetro.fyi/stations/king-fahad-district-2/": "2026-11-29",
   "https://riyadhmetro.fyi/ar/stations/al-jarradiyah/": "2026-11-16",
   "https://riyadhmetro.fyi/ar/stations/al-rajhi-grand-mosque/": "2026-11-17",
   "https://riyadhmetro.fyi/districts/al-dirah/": "2026-11-17",
