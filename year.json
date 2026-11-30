@@ -1,12 +1,12 @@
 {
  "site": "https://riyadhmetro.goatcounter.com",
- "generated": "2026-11-30T02:58:17Z",
+ "generated": "2026-11-30T14:29:34Z",
  "start": "2025-11-30",
  "end": "2026-12-01",
  "total": {
-  "total": 4768,
-  "total_events": 1958,
-  "total_utc": 4768,
+  "total": 4785,
+  "total_events": 1961,
+  "total_utc": 4785,
   "stats": [
    {
     "day": "2025-11-30",
@@ -10124,7 +10124,7 @@
     ],
     "daily": 161,
     "weekly": 447,
-    "monthly": 1296
+    "monthly": 1313
    },
    {
     "day": "2026-11-02",
@@ -10968,7 +10968,7 @@
      4
     ],
     "daily": 55,
-    "weekly": 55
+    "weekly": 72
    },
    {
     "day": "2026-11-30",
@@ -10983,22 +10983,22 @@
      0,
      0,
      0,
+     1,
+     1,
      0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
+     2,
+     1,
+     4,
+     1,
+     3,
+     4,
      0,
      0,
      0,
      0,
      0
     ],
-    "daily": 0
+    "daily": 17
    },
    {
     "day": "2026-12-01",
@@ -11038,7 +11038,7 @@
    "path_id": 109278741,
    "title": "Interactive Riyadh Metro Map: all 6 lines",
    "event": false,
-   "count": 877,
+   "count": 878,
    "daily": {
     "2026-10-02": 2,
     "2026-10-03": 9,
@@ -11097,7 +11097,8 @@
     "2026-11-26": 3,
     "2026-11-27": 2,
     "2026-11-28": 1,
-    "2026-11-29": 11
+    "2026-11-29": 11,
+    "2026-11-30": 1
    }
   },
   {
@@ -11105,7 +11106,7 @@
    "path_id": 110432364,
    "title": "en",
    "event": true,
-   "count": 652,
+   "count": 654,
    "daily": {
     "2026-10-08": 96,
     "2026-10-09": 47,
@@ -11156,7 +11157,8 @@
     "2026-11-26": 2,
     "2026-11-27": 1,
     "2026-11-28": 1,
-    "2026-11-29": 8
+    "2026-11-29": 8,
+    "2026-11-30": 2
    }
   },
   {
@@ -11207,7 +11209,7 @@
    "path_id": 110708664,
    "title": "en",
    "event": true,
-   "count": 121,
+   "count": 122,
    "daily": {
     "2026-10-09": 2,
     "2026-10-10": 4,
@@ -11251,7 +11253,8 @@
     "2026-11-23": 2,
     "2026-11-25": 1,
     "2026-11-27": 1,
-    "2026-11-29": 4
+    "2026-11-29": 4,
+    "2026-11-30": 1
    }
   },
   {
@@ -11259,7 +11262,7 @@
    "path_id": 110710457,
    "title": "Riyadh Metro Map 2026: All Lines and Stations (Image and Interactive)",
    "event": false,
-   "count": 83,
+   "count": 84,
    "daily": {
     "2026-10-09": 2,
     "2026-10-10": 3,
@@ -11298,7 +11301,8 @@
     "2026-11-23": 1,
     "2026-11-24": 2,
     "2026-11-25": 2,
-    "2026-11-26": 2
+    "2026-11-26": 2,
+    "2026-11-30": 1
    }
   },
   {
@@ -11501,6 +11505,31 @@
    }
   },
   {
+   "path": "/ar/destinations/al-maigliah-market",
+   "path_id": 112354112,
+   "title": "محطة مترو سوق المعيقلية: محطة مجمع المحاكم، 9 دقائق سيراً",
+   "event": false,
+   "count": 23,
+   "daily": {
+    "2026-10-16": 1,
+    "2026-10-24": 2,
+    "2026-10-25": 1,
+    "2026-10-28": 1,
+    "2026-10-30": 1,
+    "2026-10-31": 1,
+    "2026-11-01": 3,
+    "2026-11-08": 1,
+    "2026-11-09": 1,
+    "2026-11-10": 1,
+    "2026-11-11": 3,
+    "2026-11-12": 3,
+    "2026-11-16": 1,
+    "2026-11-21": 1,
+    "2026-11-29": 1,
+    "2026-11-30": 1
+   }
+  },
+  {
    "path": "place/p_kafd_king_abdullah_financial_district/to",
    "path_id": 110300373,
    "title": "en|name",
@@ -11519,30 +11548,6 @@
     "2026-10-23": 1,
     "2026-10-25": 2,
     "2026-11-03": 1
-   }
-  },
-  {
-   "path": "/ar/destinations/al-maigliah-market",
-   "path_id": 112354112,
-   "title": "محطة مترو سوق المعيقلية: محطة مجمع المحاكم، 9 دقائق سيراً",
-   "event": false,
-   "count": 22,
-   "daily": {
-    "2026-10-16": 1,
-    "2026-10-24": 2,
-    "2026-10-25": 1,
-    "2026-10-28": 1,
-    "2026-10-30": 1,
-    "2026-10-31": 1,
-    "2026-11-01": 3,
-    "2026-11-08": 1,
-    "2026-11-09": 1,
-    "2026-11-10": 1,
-    "2026-11-11": 3,
-    "2026-11-12": 3,
-    "2026-11-16": 1,
-    "2026-11-21": 1,
-    "2026-11-29": 1
    }
   },
   {
@@ -11570,6 +11575,27 @@
    }
   },
   {
+   "path": "/destinations/al-awwal-park",
+   "path_id": 109448541,
+   "title": "Al-Awwal Park (Al Nassr stadium) by Metro: Nearest Station, Walk and Route",
+   "event": false,
+   "count": 18,
+   "daily": {
+    "2026-10-04": 2,
+    "2026-10-05": 1,
+    "2026-10-09": 1,
+    "2026-10-12": 3,
+    "2026-10-17": 1,
+    "2026-10-24": 1,
+    "2026-11-03": 4,
+    "2026-11-06": 1,
+    "2026-11-11": 1,
+    "2026-11-18": 1,
+    "2026-11-22": 1,
+    "2026-11-30": 1
+   }
+  },
+  {
    "path": "/ar/timings",
    "path_id": 110802018,
    "title": "مواعيد مترو الرياض اليوم: السبت–الخميس ⁦05:30–00:00⁩، الجمعة ⁦10:00–00:00⁩",
@@ -11589,26 +11615,6 @@
     "2026-11-12": 1,
     "2026-11-19": 1,
     "2026-11-20": 2
-   }
-  },
-  {
-   "path": "/destinations/al-awwal-park",
-   "path_id": 109448541,
-   "title": "Al-Awwal Park (Al Nassr stadium) by Metro: Nearest Station, Walk and Route",
-   "event": false,
-   "count": 17,
-   "daily": {
-    "2026-10-04": 2,
-    "2026-10-05": 1,
-    "2026-10-09": 1,
-    "2026-10-12": 3,
-    "2026-10-17": 1,
-    "2026-10-24": 1,
-    "2026-11-03": 4,
-    "2026-11-06": 1,
-    "2026-11-11": 1,
-    "2026-11-18": 1,
-    "2026-11-22": 1
    }
   },
   {
@@ -11670,6 +11676,26 @@
    }
   },
   {
+   "path": "/ar/lines/orange-line",
+   "path_id": 112221279,
+   "title": "المسار البرتقالي مترو الرياض (المسار 3): المحطات والخريطة والمواعيد",
+   "event": false,
+   "count": 15,
+   "daily": {
+    "2026-10-16": 1,
+    "2026-10-20": 1,
+    "2026-10-21": 2,
+    "2026-10-22": 1,
+    "2026-10-26": 1,
+    "2026-10-30": 3,
+    "2026-10-31": 2,
+    "2026-11-10": 1,
+    "2026-11-14": 1,
+    "2026-11-23": 1,
+    "2026-11-30": 1
+   }
+  },
+  {
    "path": "/ar/districts",
    "path_id": 111998625,
    "title": "أقرب محطة مترو لكل أحياء الرياض",
@@ -11691,25 +11717,6 @@
     "2026-11-14": 1,
     "2026-11-16": 1,
     "2026-11-25": 1
-   }
-  },
-  {
-   "path": "/ar/lines/orange-line",
-   "path_id": 112221279,
-   "title": "المسار البرتقالي مترو الرياض (المسار 3): المحطات والخريطة والمواعيد",
-   "event": false,
-   "count": 14,
-   "daily": {
-    "2026-10-16": 1,
-    "2026-10-20": 1,
-    "2026-10-21": 2,
-    "2026-10-22": 1,
-    "2026-10-26": 1,
-    "2026-10-30": 3,
-    "2026-10-31": 2,
-    "2026-11-10": 1,
-    "2026-11-14": 1,
-    "2026-11-23": 1
    }
   },
   {
@@ -11863,6 +11870,45 @@
    }
   },
   {
+   "path": "/ar/districts/al-muhammadiyah",
+   "path_id": 110846046,
+   "title": "أقرب محطة مترو لحي المحمدية في الرياض: محطة التخصصي، 1.1 كم",
+   "event": false,
+   "count": 11,
+   "daily": {
+    "2026-10-10": 1,
+    "2026-10-23": 1,
+    "2026-10-29": 1,
+    "2026-10-30": 1,
+    "2026-10-31": 1,
+    "2026-11-01": 1,
+    "2026-11-10": 1,
+    "2026-11-11": 2,
+    "2026-11-20": 1,
+    "2026-11-30": 1
+   }
+  },
+  {
+   "path": "/stations",
+   "path_id": 110710632,
+   "title": "Riyadh Metro Stations: Full List of All 6 Lines",
+   "event": false,
+   "count": 11,
+   "daily": {
+    "2026-10-09": 1,
+    "2026-10-10": 1,
+    "2026-10-19": 1,
+    "2026-10-20": 1,
+    "2026-10-22": 1,
+    "2026-10-24": 1,
+    "2026-10-25": 1,
+    "2026-10-28": 1,
+    "2026-11-24": 1,
+    "2026-11-25": 1,
+    "2026-11-30": 1
+   }
+  },
+  {
    "path": "/ar/districts/al-saadah",
    "path_id": 110638521,
    "title": "أقرب محطة مترو لحي السعادة في الرياض: محطة النسيم (داخل الحي)",
@@ -11978,43 +12024,6 @@
     "2026-10-31": 1,
     "2026-11-01": 2,
     "2026-11-14": 1
-   }
-  },
-  {
-   "path": "/ar/districts/al-muhammadiyah",
-   "path_id": 110846046,
-   "title": "أقرب محطة مترو لحي المحمدية في الرياض: محطة التخصصي، 1.1 كم",
-   "event": false,
-   "count": 10,
-   "daily": {
-    "2026-10-10": 1,
-    "2026-10-23": 1,
-    "2026-10-29": 1,
-    "2026-10-30": 1,
-    "2026-10-31": 1,
-    "2026-11-01": 1,
-    "2026-11-10": 1,
-    "2026-11-11": 2,
-    "2026-11-20": 1
-   }
-  },
-  {
-   "path": "/stations",
-   "path_id": 110710632,
-   "title": "Riyadh Metro Stations: Full List of All 6 Lines",
-   "event": false,
-   "count": 10,
-   "daily": {
-    "2026-10-09": 1,
-    "2026-10-10": 1,
-    "2026-10-19": 1,
-    "2026-10-20": 1,
-    "2026-10-22": 1,
-    "2026-10-24": 1,
-    "2026-10-25": 1,
-    "2026-10-28": 1,
-    "2026-11-24": 1,
-    "2026-11-25": 1
    }
   },
   {
@@ -12659,6 +12668,21 @@
    }
   },
   {
+   "path": "/ar/districts/al-falah",
+   "path_id": 113320014,
+   "title": "أقرب محطة مترو لحي الفلاح في الرياض: محطة سابك، 1.1 كم",
+   "event": false,
+   "count": 6,
+   "daily": {
+    "2026-10-20": 1,
+    "2026-10-22": 1,
+    "2026-10-28": 1,
+    "2026-11-05": 1,
+    "2026-11-10": 1,
+    "2026-11-30": 1
+   }
+  },
+  {
    "path": "/districts/al-murabba",
    "path_id": 112555949,
    "title": "Nearest Metro Station to Al Murabba, Riyadh: Passport Department (in the district)",
@@ -12975,20 +12999,6 @@
    }
   },
   {
-   "path": "/ar/districts/al-falah",
-   "path_id": 113320014,
-   "title": "أقرب محطة مترو لحي الفلاح في الرياض: محطة سابك، 1.1 كم",
-   "event": false,
-   "count": 5,
-   "daily": {
-    "2026-10-20": 1,
-    "2026-10-22": 1,
-    "2026-10-28": 1,
-    "2026-11-05": 1,
-    "2026-11-10": 1
-   }
-  },
-  {
    "path": "/ar/districts/ghirnatah",
    "path_id": 112332486,
    "title": "أقرب محطة مترو لحي غرناطة في الرياض: محطة اليرموك، 1.4 كم",
@@ -13013,6 +13023,20 @@
     "2026-10-30": 1,
     "2026-11-07": 1,
     "2026-11-27": 1
+   }
+  },
+  {
+   "path": "/lines/orange-line",
+   "path_id": 112221259,
+   "title": "Riyadh Metro Orange Line (Line 3): Stations, Map and Hours",
+   "event": false,
+   "count": 5,
+   "daily": {
+    "2026-10-16": 1,
+    "2026-10-22": 1,
+    "2026-10-30": 1,
+    "2026-11-03": 1,
+    "2026-11-30": 1
    }
   },
   {
@@ -13634,16 +13658,26 @@
    }
   },
   {
-   "path": "/lines/orange-line",
-   "path_id": 112221259,
-   "title": "Riyadh Metro Orange Line (Line 3): Stations, Map and Hours",
+   "path": "/ru.html",
+   "path_id": 112351595,
+   "title": "Интерактивная схема метро Эр-Рияда: все 6 линий",
+   "event": false,
+   "count": 4,
+   "daily": {
+    "2026-10-16": 2,
+    "2026-11-30": 2
+   }
+  },
+  {
+   "path": "/ar/stations/jeddah-road",
+   "path_id": 112221462,
+   "title": "محطة طريق جدة، مترو الرياض: المسار البرتقالي (رقم 40)",
    "event": false,
    "count": 4,
    "daily": {
     "2026-10-16": 1,
-    "2026-10-22": 1,
-    "2026-10-30": 1,
-    "2026-11-03": 1
+    "2026-10-21": 2,
+    "2026-11-30": 1
    }
   },
   {
@@ -14245,6 +14279,18 @@
    }
   },
   {
+   "path": "/districts",
+   "path_id": 113347259,
+   "title": "Nearest Metro Station to Every Riyadh District",
+   "event": false,
+   "count": 3,
+   "daily": {
+    "2026-10-21": 1,
+    "2026-10-28": 1,
+    "2026-11-30": 1
+   }
+  },
+  {
    "path": "/lines/red-line",
    "path_id": 113262876,
    "title": "Riyadh Metro Red Line (Line 2): Stations, Map and Hours",
@@ -14428,17 +14474,6 @@
    "daily": {
     "2026-10-16": 1,
     "2026-11-23": 2
-   }
-  },
-  {
-   "path": "/ar/stations/jeddah-road",
-   "path_id": 112221462,
-   "title": "محطة طريق جدة، مترو الرياض: المسار البرتقالي (رقم 40)",
-   "event": false,
-   "count": 3,
-   "daily": {
-    "2026-10-16": 1,
-    "2026-10-21": 2
    }
   },
   {
@@ -15890,17 +15925,6 @@
    }
   },
   {
-   "path": "/districts",
-   "path_id": 113347259,
-   "title": "Nearest Metro Station to Every Riyadh District",
-   "event": false,
-   "count": 2,
-   "daily": {
-    "2026-10-21": 1,
-    "2026-10-28": 1
-   }
-  },
-  {
    "path": "/routes/riyadh-airport-to-kafd",
    "path_id": 113287055,
    "title": "Riyadh Airport to KAFD by metro: Time, Fare and Steps",
@@ -16093,16 +16117,6 @@
    "daily": {
     "2026-10-16": 1,
     "2026-10-26": 1
-   }
-  },
-  {
-   "path": "/ru.html",
-   "path_id": 112351595,
-   "title": "Интерактивная схема метро Эр-Рияда: все 6 линий",
-   "event": false,
-   "count": 2,
-   "daily": {
-    "2026-10-16": 2
    }
   },
   {
@@ -16963,6 +16977,16 @@
    "daily": {
     "2026-10-07": 1,
     "2026-10-09": 1
+   }
+  },
+  {
+   "path": "/ar/stations/al-wurud-2",
+   "path_id": 129942997,
+   "title": "محطة الورود 2، مترو الرياض: المسار الأزرق (رقم 8)",
+   "event": false,
+   "count": 1,
+   "daily": {
+    "2026-11-30": 1
    }
   },
   {
@@ -25168,9 +25192,9 @@
  ],
  "summary": {
   "_about": "visits = page loads only (events excluded; GoatCounter's own total adds them). visitor_days = visit/new + visit/return, one per browser per day, counted since the visit events exist; only the map page sends them, so people who opened just a station or district page are not in it. events_total = actions inside the map.",
-  "visits": 2810,
-  "events_total": 1958,
-  "goatcounter_total_with_events": 4768,
+  "visits": 2824,
+  "events_total": 1961,
+  "goatcounter_total_with_events": 4785,
   "page_loads_by_day": {
    "2026-10-02": 2,
    "2026-10-03": 9,
@@ -25230,7 +25254,8 @@
    "2026-11-26": 25,
    "2026-11-27": 28,
    "2026-11-28": 20,
-   "2026-11-29": 31
+   "2026-11-29": 31,
+   "2026-11-30": 14
   },
   "visitor_days_by_day": {
    "2026-10-08": 96,
@@ -25284,13 +25309,14 @@
    "2026-11-26": 2,
    "2026-11-27": 2,
    "2026-11-28": 1,
-   "2026-11-29": 12
+   "2026-11-29": 12,
+   "2026-11-30": 3
   },
-  "visitor_days": 773,
+  "visitor_days": 776,
   "return_rate": 0.157,
   "routes": 520,
   "routes_not_found": 0,
-  "routes_per_visit": 0.19,
+  "routes_per_visit": 0.18,
   "routes_per_visitor_day": 0.64,
   "share_rate": 0.031,
   "shares": {
@@ -25423,8 +25449,8 @@
    "outside": 3
   },
   "visitors_new_return": {
-   "new": 652,
-   "return": 121
+   "new": 654,
+   "return": 122
   },
   "top_routes": [
    {
@@ -25577,7 +25603,7 @@
   "/": [
    {
     "name": "(direct or unknown)",
-    "count": 583
+    "count": 584
    },
    {
     "name": "tiktok_ad",
@@ -25737,7 +25763,7 @@
    },
    {
     "name": "duckduckgo.com",
-    "count": 3
+    "count": 4
    },
    {
     "name": "Yahoo",
@@ -25967,7 +25993,7 @@
    },
    {
     "name": "(direct or unknown)",
-    "count": 2
+    "count": 3
    }
   ],
   "/ar/districts/ar-rabwah": [
@@ -25985,6 +26011,28 @@
    },
    {
     "name": "riyadhmetro.fyi/districts/ar-rabwah",
+    "count": 1
+   }
+  ],
+  "/destinations/al-awwal-park": [
+   {
+    "name": "Google",
+    "count": 9
+   },
+   {
+    "name": "(direct or unknown)",
+    "count": 5
+   },
+   {
+    "name": "chatgpt.com",
+    "count": 2
+   },
+   {
+    "name": "www.bing.com",
+    "count": 1
+   },
+   {
+    "name": "Yandex",
     "count": 1
    }
   ],
@@ -26022,28 +26070,6 @@
     "count": 1
    }
   ],
-  "/destinations/al-awwal-park": [
-   {
-    "name": "Google",
-    "count": 8
-   },
-   {
-    "name": "(direct or unknown)",
-    "count": 5
-   },
-   {
-    "name": "chatgpt.com",
-    "count": 2
-   },
-   {
-    "name": "www.bing.com",
-    "count": 1
-   },
-   {
-    "name": "Yandex",
-    "count": 1
-   }
-  ],
   "/districts/al-arid": [
    {
     "name": "Google",
@@ -26070,36 +26096,10 @@
     "count": 15
    }
   ],
-  "/ar/districts": [
-   {
-    "name": "www.bing.com",
-    "count": 6
-   },
-   {
-    "name": "Google",
-    "count": 5
-   },
-   {
-    "name": "(direct or unknown)",
-    "count": 1
-   },
-   {
-    "name": "riyadhmetro.fyi/ar/map",
-    "count": 1
-   },
-   {
-    "name": "riyadhmetro.fyi/districts",
-    "count": 1
-   },
-   {
-    "name": "riyadhmetro.fyi/ar/districts/al-saadah",
-    "count": 1
-   }
-  ],
   "/ar/lines/orange-line": [
    {
     "name": "Google",
-    "count": 7
+    "count": 8
    },
    {
     "name": "riyadhmetro.fyi/ar/stations/sultanah",
@@ -26123,6 +26123,32 @@
    },
    {
     "name": "riyadhmetro.fyi/ar/stations/western-station",
+    "count": 1
+   }
+  ],
+  "/ar/districts": [
+   {
+    "name": "www.bing.com",
+    "count": 6
+   },
+   {
+    "name": "Google",
+    "count": 5
+   },
+   {
+    "name": "(direct or unknown)",
+    "count": 1
+   },
+   {
+    "name": "riyadhmetro.fyi/ar/map",
+    "count": 1
+   },
+   {
+    "name": "riyadhmetro.fyi/districts",
+    "count": 1
+   },
+   {
+    "name": "riyadhmetro.fyi/ar/districts/al-saadah",
     "count": 1
    }
   ],
@@ -26240,6 +26266,34 @@
     "count": 1
    }
   ],
+  "/ar/districts/al-muhammadiyah": [
+   {
+    "name": "Google",
+    "count": 8
+   },
+   {
+    "name": "(direct or unknown)",
+    "count": 2
+   },
+   {
+    "name": "chatgpt.com",
+    "count": 1
+   }
+  ],
+  "/stations": [
+   {
+    "name": "Google",
+    "count": 8
+   },
+   {
+    "name": "(direct or unknown)",
+    "count": 2
+   },
+   {
+    "name": "www.bing.com",
+    "count": 1
+   }
+  ],
   "/ar/districts/al-saadah": [
    {
     "name": "Google",
@@ -26334,34 +26388,6 @@
    {
     "name": "Google",
     "count": 10
-   }
-  ],
-  "/ar/districts/al-muhammadiyah": [
-   {
-    "name": "Google",
-    "count": 7
-   },
-   {
-    "name": "(direct or unknown)",
-    "count": 2
-   },
-   {
-    "name": "chatgpt.com",
-    "count": 1
-   }
-  ],
-  "/stations": [
-   {
-    "name": "Google",
-    "count": 8
-   },
-   {
-    "name": "(direct or unknown)",
-    "count": 1
-   },
-   {
-    "name": "www.bing.com",
-    "count": 1
    }
   ],
   "/ar/stations/western-station": [
@@ -26655,7 +26681,7 @@
   "(direct or unknown)": [
    {
     "path": "/",
-    "count": 583
+    "count": 584
    },
    {
     "path": "/ar/map",
@@ -26694,6 +26720,10 @@
     "count": 3
    },
    {
+    "path": "/ar/destinations/al-maigliah-market",
+    "count": 3
+   },
+   {
     "path": "/ar/districts/ar-rabwah",
     "count": 3
    },
@@ -26706,10 +26736,6 @@
     "count": 3
    },
    {
-    "path": "/ar/destinations/al-maigliah-market",
-    "count": 2
-   },
-   {
     "path": "/destinations/diriyah",
     "count": 2
    },
@@ -26719,6 +26745,10 @@
    },
    {
     "path": "/ar/districts/al-muhammadiyah",
+    "count": 2
+   },
+   {
+    "path": "/stations",
     "count": 2
    },
    {
@@ -26746,11 +26776,11 @@
     "count": 2
    },
    {
-    "path": "/ar/districts",
+    "path": "/ar/lines/orange-line",
     "count": 1
    },
    {
-    "path": "/ar/lines/orange-line",
+    "path": "/ar/districts",
     "count": 1
    },
    {
@@ -26771,10 +26801,6 @@
    },
    {
     "path": "/ar/stations",
-    "count": 1
-   },
-   {
-    "path": "/stations",
     "count": 1
    },
    {
@@ -26860,11 +26886,19 @@
     "count": 9
    },
    {
+    "path": "/destinations/al-awwal-park",
+    "count": 9
+   },
+   {
     "path": "/ar/districts/al-saadah",
     "count": 9
    },
    {
-    "path": "/destinations/al-awwal-park",
+    "path": "/ar/lines/orange-line",
+    "count": 8
+   },
+   {
+    "path": "/ar/districts/al-muhammadiyah",
     "count": 8
    },
    {
@@ -26884,10 +26918,6 @@
     "count": 7
    },
    {
-    "path": "/ar/lines/orange-line",
-    "count": 7
-   },
-   {
     "path": "/ar/destinations/taibah-markets",
     "count": 7
    },
@@ -26897,10 +26927,6 @@
    },
    {
     "path": "/ar/districts/al-aqeeq",
-    "count": 7
-   },
-   {
-    "path": "/ar/districts/al-muhammadiyah",
     "count": 7
    },
    {
@@ -27246,11 +27272,11 @@
     "count": 1
    },
    {
-    "path": "/ar/stations",
+    "path": "/stations",
     "count": 1
    },
    {
-    "path": "/stations",
+    "path": "/ar/stations",
     "count": 1
    },
    {
@@ -27405,7 +27431,7 @@
   "duckduckgo.com": [
    {
     "path": "/map",
-    "count": 3
+    "count": 4
    },
    {
     "path": "/timings",
@@ -27522,11 +27548,11 @@
     "count": 1
    },
    {
-    "path": "/ar/districts",
+    "path": "/ar/lines/orange-line",
     "count": 1
    },
    {
-    "path": "/ar/lines/orange-line",
+    "path": "/ar/districts",
     "count": 1
    },
    {
@@ -27672,18 +27698,6 @@
     "count": 1
    }
   ],
-  "riyadhmetro.fyi/districts": [
-   {
-    "path": "/ar/districts",
-    "count": 1
-   }
-  ],
-  "riyadhmetro.fyi/ar/districts/al-saadah": [
-   {
-    "path": "/ar/districts",
-    "count": 1
-   }
-  ],
   "riyadhmetro.fyi/ar/stations/sultanah": [
    {
     "path": "/ar/lines/orange-line",
@@ -27699,6 +27713,18 @@
   "riyadhmetro.fyi/ar/stations/western-station": [
    {
     "path": "/ar/lines/orange-line",
+    "count": 1
+   }
+  ],
+  "riyadhmetro.fyi/districts": [
+   {
+    "path": "/ar/districts",
+    "count": 1
+   }
+  ],
+  "riyadhmetro.fyi/ar/districts/al-saadah": [
+   {
+    "path": "/ar/districts",
     "count": 1
    }
   ],
@@ -27742,13 +27768,13 @@
  "toprefs": [
   {
    "name": "",
-   "count": 2132,
+   "count": 2138,
    "ref_scheme": "o"
   },
   {
    "id": "Google",
    "name": "Google",
-   "count": 1097,
+   "count": 1100,
    "ref_scheme": "g"
   },
   {
@@ -27778,7 +27804,13 @@
   {
    "id": "www.bing.com",
    "name": "www.bing.com",
-   "count": 103,
+   "count": 104,
+   "ref_scheme": "h"
+  },
+  {
+   "id": "riyadhmetro.fyi/ar/map",
+   "name": "riyadhmetro.fyi/ar/map",
+   "count": 58,
    "ref_scheme": "h"
   },
   {
@@ -27786,12 +27818,6 @@
    "name": "Yahoo",
    "count": 57,
    "ref_scheme": "g"
-  },
-  {
-   "id": "riyadhmetro.fyi/ar/map",
-   "name": "riyadhmetro.fyi/ar/map",
-   "count": 57,
-   "ref_scheme": "h"
   },
   {
    "id": "riyadhmetro.fyi/ar/nearest-station",
@@ -27814,13 +27840,13 @@
   {
    "id": "riyadhmetro.fyi/map",
    "name": "riyadhmetro.fyi/map",
-   "count": 17,
+   "count": 18,
    "ref_scheme": "h"
   },
   {
    "id": "duckduckgo.com",
    "name": "duckduckgo.com",
-   "count": 15,
+   "count": 16,
    "ref_scheme": "h"
   },
   {
@@ -27860,8 +27886,20 @@
    "ref_scheme": "h"
   },
   {
+   "id": "Yandex",
+   "name": "Yandex",
+   "count": 8,
+   "ref_scheme": "g"
+  },
+  {
    "id": "riyadhmetro.fyi/stations",
    "name": "riyadhmetro.fyi/stations",
+   "count": 8,
+   "ref_scheme": "h"
+  },
+  {
+   "id": "riyadhmetro.fyi/ar/lines/orange-line",
+   "name": "riyadhmetro.fyi/ar/lines/orange-line",
    "count": 8,
    "ref_scheme": "h"
   },
@@ -27886,12 +27924,6 @@
   {
    "id": "riyadhmetro.fyi/destinations/lulu-hypermarket-murabba",
    "name": "riyadhmetro.fyi/destinations/lulu-hypermarket-murabba",
-   "count": 7,
-   "ref_scheme": "h"
-  },
-  {
-   "id": "riyadhmetro.fyi/ar/lines/orange-line",
-   "name": "riyadhmetro.fyi/ar/lines/orange-line",
    "count": 7,
    "ref_scheme": "h"
   },
@@ -27924,12 +27956,6 @@
    "name": "www.reddit.com",
    "count": 5,
    "ref_scheme": "h"
-  },
-  {
-   "id": "Yandex",
-   "name": "Yandex",
-   "count": 5,
-   "ref_scheme": "g"
   },
   {
    "id": "riyadhmetro.fyi/ar/districts",
@@ -28044,12 +28070,12 @@
   {
    "id": "eng",
    "name": "English",
-   "count": 3309
+   "count": 3317
   },
   {
    "id": "ara",
    "name": "Arabic",
-   "count": 1335
+   "count": 1340
   },
   {
    "id": "(unknown)",
@@ -28057,14 +28083,14 @@
    "count": 31
   },
   {
+   "id": "rus",
+   "name": "Russian",
+   "count": 22
+  },
+  {
    "id": "fra",
    "name": "French",
    "count": 21
-  },
-  {
-   "id": "rus",
-   "name": "Russian",
-   "count": 19
   },
   {
    "id": "ind",
@@ -28120,18 +28146,23 @@
    "id": "nld",
    "name": "Dutch",
    "count": 1
+  },
+  {
+   "id": "swe",
+   "name": "Swedish",
+   "count": 1
   }
  ],
  "locations": [
   {
    "id": "SA",
    "name": "Saudi Arabia",
-   "count": 4000
+   "count": 4014
   },
   {
    "id": "US",
    "name": "United States",
-   "count": 151
+   "count": 153
   },
   {
    "id": "AE",
@@ -28229,6 +28260,11 @@
    "count": 9
   },
   {
+   "id": "SE",
+   "name": "Sweden",
+   "count": 8
+  },
+  {
    "id": "IE",
    "name": "Ireland",
    "count": 7
@@ -28236,11 +28272,6 @@
   {
    "id": "MX",
    "name": "Mexico",
-   "count": 7
-  },
-  {
-   "id": "SE",
-   "name": "Sweden",
    "count": 7
   },
   {
@@ -28378,7 +28409,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 3799
+   "count": 3811
   },
   {
    "id": "tablet",
@@ -28388,7 +28419,7 @@
   {
    "id": "desktop",
    "name": "",
-   "count": 772
+   "count": 777
   },
   {
    "id": "desktophd",
@@ -28405,12 +28436,12 @@
   {
    "id": "Chrome",
    "name": "Chrome",
-   "count": 2572
+   "count": 2582
   },
   {
    "id": "Safari",
    "name": "Safari",
-   "count": 2086
+   "count": 2093
   },
   {
    "name": "",
@@ -28426,17 +28457,17 @@
   {
    "id": "iOS",
    "name": "iOS",
-   "count": 2072
+   "count": 2079
   },
   {
    "id": "Android",
    "name": "Android",
-   "count": 1764
+   "count": 1769
   },
   {
    "id": "Windows",
    "name": "Windows",
-   "count": 681
+   "count": 686
   },
   {
    "id": "macOS",
