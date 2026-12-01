@@ -1,6 +1,6 @@
 # Search opportunities: riyadhmetro.fyi
 
-Updated 2026-11-30. Search data 2026-11-02 to 2026-11-30 (about 2 days behind). Index statuses checked up to 2026-11-30.
+Updated 2026-12-01. Search data 2026-11-03 to 2026-12-01 (about 2 days behind). Index statuses checked up to 2026-12-01.
 
 ## 1. Fewer clicks than the position should bring
 Improve the title or description of the page, or the page itself.
@@ -9,8 +9,7 @@ Improve the title or description of the page, or the page itself.
 |---|---|---|---|---|
 | اقرب محطه | 188 | 0 | 6.8 | /ar/nearest-station/ |
 | اقرب محطه من موقعي | 144 | 0 | 6.9 | /ar/nearest-station/ |
-| riyadh metro map | 124 | 2 | 5.3 | /map/ |
-| خريطة المترو | 59 | 0 | 4.7 | /ar/map/ |
+| خريطة المترو | 60 | 0 | 4.6 | /ar/map/ |
 | riyadh metro station | sab | 10 | 0 | 1.0 | /lines/blue-line/ |
 | خريطة مترو الرياض | 52 | 1 | 3.7 | /ar/map/ |
 | اقرب محطه مترو | 48 | 1 | 4.3 | /ar/nearest-station/ |
@@ -20,6 +19,7 @@ Improve the title or description of the page, or the page itself.
 | al batha metro station | 17 | 0 | 3.5 | /destinations/al-batha/ |
 | جدول مترو الرياض | 6 | 0 | 1.0 | /ar/lines/ |
 | صوره المترو | 6 | 0 | 1.0 | /ar/map/ |
+| riyadh metro map | 115 | 2 | 5.7 | /map/ |
 | خريطه المترو | 5 | 0 | 1.2 | /ar/map/ |
 | خطوط مترو الرياض | 5 | 0 | 1.0 | /ar/lines/ |
 | محطات المسار البرتقالي | 5 | 0 | 1.0 | /ar/lines/orange-line/ |
@@ -52,10 +52,10 @@ Improve the title or description of the page, or the page itself.
 
 | Page | Impr. | Pos. |
 |---|---|---|
-| / | 393 | 28.2 |
+| / | 403 | 28.1 |
 | /ar/timings/ | 353 | 8.3 |
-| /timings/ | 230 | 6.8 |
-| /stations/ | 153 | 12.6 |
+| /timings/ | 229 | 6.8 |
+| /stations/ | 156 | 13.7 |
 | /ar/destinations/sahara-mall/ | 94 | 5.2 |
 | /ar/lines/blue-line/ | 81 | 7.8 |
 | /stations/stc/ | 75 | 8.9 |
@@ -65,8 +65,8 @@ Improve the title or description of the page, or the page itself.
 | /ar/districts/al-rawabi/ | 56 | 4.7 |
 | /ar/routes/kafd-to-diriyah/ | 56 | 7.9 |
 | /destinations/national-museum/ | 56 | 10.5 |
+| /destinations/riyadh-gallery-mall/ | 55 | 10.6 |
 | /ar/routes/riyadh-airport-to-princess-nourah-university/ | 53 | 6.0 |
-| /ar/stations/king-salman-oasis/ | 52 | 6.0 |
 
 ## 4. Index
 
@@ -97,12 +97,14 @@ Improve the title or description of the page, or the page itself.
 Request indexing by hand today (Search Console, URL inspection; skip any that already show as indexed):
 
 ```
-https://riyadhmetro.fyi/ar/stations/al-jarradiyah/
+https://riyadhmetro.fyi/ar/stations/al-rajhi-grand-mosque/
+https://riyadhmetro.fyi/districts/al-dirah/
+https://riyadhmetro.fyi/districts/al-mursalat/
 ```
 
 ## 5. English and Arabic searches
 
 | | Impressions | Clicks |
 |---|---|---|
-| English (top queries) | 1289 | 6 |
-| Arabic (top queries) | 1664 | 15 |
+| English (top queries) | 1278 | 6 |
+| Arabic (top queries) | 1668 | 15 |
