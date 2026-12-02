@@ -1,11 +1,11 @@
 {
  "host": "riyadhmetro.fyi",
- "generated": "2026-12-01",
+ "generated": "2026-12-02",
  "gsc_period": [
-  "2026-11-03",
-  "2026-12-01"
+  "2026-11-04",
+  "2026-12-02"
  ],
- "index_checked": "2026-12-01T17:26:42Z",
+ "index_checked": "2026-12-02T22:49:36Z",
  "low_ctr_queries": [
   {
    "query": "اقرب محطه",
@@ -104,14 +104,6 @@
    "lost_clicks": 1.68
   },
   {
-   "query": "riyadh metro map",
-   "impressions": 115,
-   "clicks": 2,
-   "position": 5.7,
-   "page": "/map/",
-   "lost_clicks": 1.45
-  },
-  {
    "query": "خريطه المترو",
    "impressions": 5,
    "clicks": 0,
@@ -142,6 +134,14 @@
    "position": 2.5,
    "page": "/ar/map/",
    "lost_clicks": 1.2
+  },
+  {
+   "query": "riyadh metro map",
+   "impressions": 105,
+   "clicks": 2,
+   "position": 6.1,
+   "page": "/map/",
+   "lost_clicks": 1.15
   },
   {
    "query": "اقرب محطة",
@@ -254,22 +254,22 @@
    "page": "/ar/nearest-station/"
   },
   {
-   "query": "al iman hospital metro station",
+   "query": "king saud medical city shumaisi",
    "impressions": 3,
-   "position": 11,
-   "page": "/stations/al-iman-hospital/"
+   "position": 12,
+   "page": "/destinations/king-saud-medical-city/"
   }
  ],
  "pages_no_clicks": [
   {
    "page": "/",
-   "impressions": 403,
-   "position": 28.1
+   "impressions": 430,
+   "position": 30.3
   },
   {
    "page": "/ar/timings/",
-   "impressions": 353,
-   "position": 8.3
+   "impressions": 354,
+   "position": 8.4
   },
   {
    "page": "/timings/",
@@ -278,8 +278,8 @@
   },
   {
    "page": "/stations/",
-   "impressions": 156,
-   "position": 13.7
+   "impressions": 160,
+   "position": 14.8
   },
   {
    "page": "/ar/destinations/sahara-mall/",
@@ -300,6 +300,11 @@
    "page": "/ar/stations/king-fahad-stadium/",
    "impressions": 69,
    "position": 7.3
+  },
+  {
+   "page": "/ar/destinations/riyadh-park-mall/",
+   "impressions": 60,
+   "position": 5.0
   },
   {
    "page": "/ar/destinations/granada-mall/",
@@ -330,11 +335,6 @@
    "page": "/destinations/riyadh-gallery-mall/",
    "impressions": 55,
    "position": 10.6
-  },
-  {
-   "page": "/ar/routes/riyadh-airport-to-princess-nourah-university/",
-   "impressions": 53,
-   "position": 6.0
   }
  ],
  "index_by_type": {
@@ -379,8 +379,8 @@
    "not_checked": 0
   },
   "ar stations": {
-   "indexed": 80,
-   "not_indexed": 4,
+   "indexed": 79,
+   "not_indexed": 5,
    "not_checked": 0
   },
   "ar timings": {
@@ -445,17 +445,18 @@
   }
  },
  "request_today": [
-  "https://riyadhmetro.fyi/ar/stations/al-rajhi-grand-mosque/",
-  "https://riyadhmetro.fyi/districts/al-dirah/",
-  "https://riyadhmetro.fyi/districts/al-mursalat/"
+  "https://riyadhmetro.fyi/ar/stations/al-muorabba/",
+  "https://riyadhmetro.fyi/districts/siyah/",
+  "https://riyadhmetro.fyi/ar/districts/al-aziziyah/",
+  "https://riyadhmetro.fyi/ar/districts/ar-rabie/"
  ],
  "languages": {
   "en": {
-   "impressions": 1278,
+   "impressions": 1288,
    "clicks": 6
   },
   "ar": {
-   "impressions": 1668,
+   "impressions": 1674,
    "clicks": 15
   }
  },
@@ -470,8 +471,8 @@
   "https://riyadhmetro.fyi/districts/al-dirah/": "2026-12-01",
   "https://riyadhmetro.fyi/districts/al-khalidiyah/": "2026-11-03",
   "https://riyadhmetro.fyi/districts/al-mursalat/": "2026-12-01",
-  "https://riyadhmetro.fyi/districts/siyah/": "2026-11-18",
-  "https://riyadhmetro.fyi/ar/districts/al-aziziyah/": "2026-11-18",
+  "https://riyadhmetro.fyi/districts/siyah/": "2026-12-02",
+  "https://riyadhmetro.fyi/ar/districts/al-aziziyah/": "2026-12-02",
   "https://riyadhmetro.fyi/ar/stations/king-abdulaziz-road/": "2026-11-19",
   "https://riyadhmetro.fyi/ar/districts/al-dirah/": "2026-11-19",
   "https://riyadhmetro.fyi/tl.html": "2026-11-19",
@@ -484,7 +485,8 @@
   "https://riyadhmetro.fyi/ar/districts/olaishah/": "2026-11-23",
   "https://riyadhmetro.fyi/ar/districts/al-wizarat/": "2026-11-26",
   "https://riyadhmetro.fyi/ar/districts/al-wusayta/": "2026-11-26",
-  "https://riyadhmetro.fyi/ar/districts/ar-rabie/": "2026-11-18"
+  "https://riyadhmetro.fyi/ar/districts/ar-rabie/": "2026-12-02",
+  "https://riyadhmetro.fyi/ar/stations/al-muorabba/": "2026-12-02"
  },
  "_about": "Built by tools/gsc_report.py from gsc.json and gsc_index.json. Positions are averages over the period; lost_clicks = impressions x typical CTR for that position - clicks (a ranking aid, not a forecast)."
 }

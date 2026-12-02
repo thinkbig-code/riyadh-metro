@@ -1,21 +1,14 @@
 {
  "host": "riyadhmetro.fyi",
- "generated": "2026-12-01T17:26:42Z",
+ "generated": "2026-12-02T22:49:36Z",
  "property": "sc-domain:riyadhmetro.fyi",
  "properties_visible": [
-  "sc-domain:riyadhmetro.fyi",
-  "sc-domain:dubaimetro.fyi"
+  "sc-domain:dubaimetro.fyi",
+  "sc-domain:riyadhmetro.fyi"
  ],
- "start": "2026-11-03",
- "end": "2026-12-01",
+ "start": "2026-11-04",
+ "end": "2026-12-02",
  "by_date": [
-  {
-   "date": "2026-11-03",
-   "clicks": 3,
-   "impressions": 43,
-   "ctr": 0.0698,
-   "position": 3.2
-  },
   {
    "date": "2026-11-04",
    "clicks": 47,
@@ -207,19 +200,26 @@
   },
   {
    "date": "2026-12-01",
-   "clicks": 0,
-   "impressions": 9,
-   "ctr": 0,
-   "position": 10.6
+   "clicks": 2,
+   "impressions": 85,
+   "ctr": 0.0235,
+   "position": 29.6
+  },
+  {
+   "date": "2026-12-02",
+   "clicks": 1,
+   "impressions": 32,
+   "ctr": 0.0312,
+   "position": 26.5
   }
  ],
  "queries": [
   {
    "query": "riyadh metro map",
    "clicks": 2,
-   "impressions": 115,
-   "ctr": 0.0174,
-   "position": 5.7
+   "impressions": 105,
+   "ctr": 0.019,
+   "position": 6.1
   },
   {
    "query": "al rayan metro station",
@@ -481,18 +481,18 @@
    "position": 4.3
   },
   {
+   "query": "al hammadi hospital olaya",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 38
+  },
+  {
    "query": "al hamra station",
    "clicks": 0,
    "impressions": 2,
    "ctr": 0,
    "position": 7.5
-  },
-  {
-   "query": "al hilla metro station",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 8
   },
   {
    "query": "al iman hospital",
@@ -504,9 +504,9 @@
   {
    "query": "al iman hospital metro station",
    "clicks": 0,
-   "impressions": 3,
+   "impressions": 4,
    "ctr": 0,
-   "position": 11
+   "position": 21
   },
   {
    "query": "al jaradiyah metro station",
@@ -966,9 +966,9 @@
   {
    "query": "court complex metro station",
    "clicks": 0,
-   "impressions": 3,
+   "impressions": 2,
    "ctr": 0,
-   "position": 6.3
+   "position": 4.5
   },
   {
    "query": "dar al baida metro station",
@@ -1365,9 +1365,9 @@
   {
    "query": "kafd metro station",
    "clicks": 0,
-   "impressions": 1,
+   "impressions": 2,
    "ctr": 0,
-   "position": 7
+   "position": 38
   },
   {
    "query": "kafd metro station order",
@@ -1524,6 +1524,13 @@
    "position": 3
   },
   {
+   "query": "location batha",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 95
+  },
+  {
    "query": "lulu hypermarket murabba",
    "clicks": 0,
    "impressions": 1,
@@ -1620,6 +1627,13 @@
    "impressions": 2,
    "ctr": 0,
    "position": 5.5
+  },
+  {
+   "query": "mall road authority nearest metro station",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 91
   },
   {
    "query": "malls in blue line metro",
@@ -1830,6 +1844,13 @@
    "impressions": 1,
    "ctr": 0,
    "position": 1
+  },
+  {
+   "query": "metro location",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 87
   },
   {
    "query": "metro location near me",
@@ -2049,6 +2070,20 @@
    "position": 28.7
   },
   {
+   "query": "metro riyadh map pdf",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 64
+  },
+  {
+   "query": "metro riyadh near me",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 82
+  },
+  {
    "query": "metro route",
    "clicks": 0,
    "impressions": 1,
@@ -2149,9 +2184,9 @@
   {
    "query": "metro station near riyadh gallery",
    "clicks": 0,
-   "impressions": 2,
+   "impressions": 3,
    "ctr": 0,
-   "position": 11.5
+   "position": 37
   },
   {
    "query": "metro station near terminal 2",
@@ -2166,6 +2201,13 @@
    "impressions": 1,
    "ctr": 0,
    "position": 84
+  },
+  {
+   "query": "metro station riyadh near me",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 88
   },
   {
    "query": "metro station route",
@@ -2268,7 +2310,7 @@
   {
    "query": "metro train map riyadh",
    "clicks": 0,
-   "impressions": 2,
+   "impressions": 1,
    "ctr": 0,
    "position": 1
   },
@@ -2709,9 +2751,9 @@
   {
    "query": "purple line metro stations",
    "clicks": 0,
-   "impressions": 1,
+   "impressions": 2,
    "ctr": 0,
-   "position": 9
+   "position": 43
   },
   {
    "query": "purple line near me",
@@ -2826,6 +2868,13 @@
    "position": 3
   },
   {
+   "query": "riyadh bus 150 route map",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 47
+  },
+  {
    "query": "riyadh bus 380 route map",
    "clicks": 0,
    "impressions": 1,
@@ -2833,11 +2882,25 @@
    "position": 62
   },
   {
+   "query": "riyadh bus 680 route map",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 53
+  },
+  {
    "query": "riyadh exhibition center metro station",
    "clicks": 0,
    "impressions": 1,
    "ctr": 0,
    "position": 12
+  },
+  {
+   "query": "riyadh gallery mall metro station",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 68
   },
   {
    "query": "riyadh gallery near metro station",
@@ -2889,6 +2952,13 @@
    "position": 38
   },
   {
+   "query": "riyadh metro blue line stations",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 79
+  },
+  {
    "query": "riyadh metro blue line stations list",
    "clicks": 0,
    "impressions": 2,
@@ -2900,7 +2970,7 @@
    "clicks": 0,
    "impressions": 2,
    "ctr": 0,
-   "position": 1
+   "position": 33.5
   },
   {
    "query": "riyadh metro hours changes",
@@ -2915,6 +2985,20 @@
    "impressions": 1,
    "ctr": 0,
    "position": 11
+  },
+  {
+   "query": "riyadh metro line 7 map",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 77
+  },
+  {
+   "query": "riyadh metro line map",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 43
   },
   {
    "query": "riyadh metro lines",
@@ -2943,6 +3027,13 @@
    "impressions": 1,
    "ctr": 0,
    "position": 96
+  },
+  {
+   "query": "riyadh metro map high resolution pdf download",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 60
   },
   {
    "query": "riyadh metro map pdf",
@@ -3169,18 +3260,11 @@
    "position": 3
   },
   {
-   "query": "riyadh subway map",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 1
-  },
-  {
    "query": "riyadh train map",
    "clicks": 0,
-   "impressions": 2,
+   "impressions": 3,
    "ctr": 0,
-   "position": 82.5
+   "position": 55.3
   },
   {
    "query": "riyadh transportation center",
@@ -3265,6 +3349,13 @@
    "impressions": 6,
    "ctr": 0,
    "position": 4.5
+  },
+  {
+   "query": "saudi arabia metro map",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 1
   },
   {
    "query": "saudi arabia reddit",
@@ -3356,6 +3447,13 @@
    "impressions": 2,
    "ctr": 0,
    "position": 4.5
+  },
+  {
+   "query": "skirinah metro station riyadh",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 90
   },
   {
    "query": "smc hospital location",
@@ -3484,6 +3582,13 @@
    "position": 2
   },
   {
+   "query": "takhassusi metro station",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 97
+  },
+  {
    "query": "terminal 5 airport",
    "clicks": 0,
    "impressions": 1,
@@ -3573,6 +3678,13 @@
    "impressions": 1,
    "ctr": 0,
    "position": 8
+  },
+  {
+   "query": "tuwaiq metro station riyadh",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 75
   },
   {
    "query": "uthman bin affan metro station",
@@ -4380,6 +4492,13 @@
    "position": 6
   },
   {
+   "query": "الرياض حي المروج",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 93
+  },
+  {
    "query": "الساعه كم يشتغل مترو الرياض",
    "clicks": 0,
    "impressions": 2,
@@ -4961,13 +5080,6 @@
    "position": 6
   },
   {
-   "query": "خريطة مترو الرياض المسار الأزرق",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 2
-  },
-  {
    "query": "خريطة مترو الرياض بالتفصيل",
    "clicks": 0,
    "impressions": 1,
@@ -5054,7 +5166,7 @@
   {
    "query": "خط المترو الازرق",
    "clicks": 0,
-   "impressions": 3,
+   "impressions": 4,
    "ctr": 0,
    "position": 1
   },
@@ -5127,6 +5239,13 @@
    "impressions": 1,
    "ctr": 0,
    "position": 11
+  },
+  {
+   "query": "شارع الامام محمد بن سعود",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 45
   },
   {
    "query": "شارع اليمامة",
@@ -5276,6 +5395,13 @@
    "position": 3
   },
   {
+   "query": "قرطبة",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 14
+  },
+  {
    "query": "قطار",
    "clicks": 0,
    "impressions": 1,
@@ -5306,9 +5432,9 @@
   {
    "query": "كل المحطات",
    "clicks": 0,
-   "impressions": 1,
+   "impressions": 2,
    "ctr": 0,
-   "position": 4
+   "position": 2.5
   },
   {
    "query": "كم المده",
@@ -5341,9 +5467,9 @@
   {
    "query": "كيف اروح الرياض بارك بالمترو",
    "clicks": 0,
-   "impressions": 6,
+   "impressions": 5,
    "ctr": 0,
-   "position": 3.7
+   "position": 4.2
   },
   {
    "query": "كيف اروح بانوراما مول بالمترو",
@@ -5376,9 +5502,9 @@
   {
    "query": "مترو",
    "clicks": 0,
-   "impressions": 2,
+   "impressions": 3,
    "ctr": 0,
-   "position": 3
+   "position": 7.3
   },
   {
    "query": "مترو 5",
@@ -5631,6 +5757,13 @@
    "impressions": 1,
    "ctr": 0,
    "position": 2
+  },
+  {
+   "query": "متى يقفل المترو",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 15
   },
   {
    "query": "مجمع المحاكم",
@@ -6837,6 +6970,13 @@
    "position": 5
   },
   {
+   "query": "موقع المبنى",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 15
+  },
+  {
    "query": "موقع طريق خريص",
    "clicks": 0,
    "impressions": 1,
@@ -6938,24 +7078,24 @@
   },
   {
    "page": "https://riyadhmetro.fyi/ar/districts/al-qadisiyah/",
-   "clicks": 8,
-   "impressions": 115,
-   "ctr": 0.0696,
-   "position": 3.5
+   "clicks": 6,
+   "impressions": 117,
+   "ctr": 0.0513,
+   "position": 3.4
   },
   {
    "page": "https://riyadhmetro.fyi/ar/districts/east-umm-al-hamam/",
    "clicks": 5,
-   "impressions": 38,
-   "ctr": 0.1316,
-   "position": 4
+   "impressions": 39,
+   "ctr": 0.1282,
+   "position": 4.3
   },
   {
    "page": "https://riyadhmetro.fyi/ar/districts/west-umm-al-hamam/",
    "clicks": 5,
-   "impressions": 65,
-   "ctr": 0.0769,
-   "position": 3.4
+   "impressions": 67,
+   "ctr": 0.0746,
+   "position": 3.5
   },
   {
    "page": "https://riyadhmetro.fyi/ar/destinations/taibah-markets/",
@@ -6967,8 +7107,8 @@
   {
    "page": "https://riyadhmetro.fyi/ar/districts/al-arid/",
    "clicks": 4,
-   "impressions": 129,
-   "ctr": 0.031,
+   "impressions": 128,
+   "ctr": 0.0312,
    "position": 4.8
   },
   {
@@ -6988,16 +7128,16 @@
   {
    "page": "https://riyadhmetro.fyi/destinations/al-nakheel-mall/",
    "clicks": 4,
-   "impressions": 32,
-   "ctr": 0.125,
-   "position": 5
+   "impressions": 34,
+   "ctr": 0.1176,
+   "position": 4.9
   },
   {
    "page": "https://riyadhmetro.fyi/map/",
    "clicks": 4,
-   "impressions": 260,
-   "ctr": 0.0154,
-   "position": 4.9
+   "impressions": 252,
+   "ctr": 0.0159,
+   "position": 5.4
   },
   {
    "page": "https://www.riyadhmetro.fyi/",
@@ -7030,9 +7170,9 @@
   {
    "page": "https://riyadhmetro.fyi/ar/districts/al-muhammadiyah/",
    "clicks": 3,
-   "impressions": 28,
-   "ctr": 0.1071,
-   "position": 9.1
+   "impressions": 29,
+   "ctr": 0.1034,
+   "position": 9.7
   },
   {
    "page": "https://riyadhmetro.fyi/ar/districts/al-mutamarat/",
@@ -7051,9 +7191,9 @@
   {
    "page": "https://riyadhmetro.fyi/ar/districts/al-zahra/",
    "clicks": 3,
-   "impressions": 22,
-   "ctr": 0.1364,
-   "position": 13.7
+   "impressions": 23,
+   "ctr": 0.1304,
+   "position": 13.2
   },
   {
    "page": "https://riyadhmetro.fyi/ar/districts/ar-rabwah/",
@@ -7079,9 +7219,9 @@
   {
    "page": "https://riyadhmetro.fyi/ar/destinations/haraj-bin-qasim/",
    "clicks": 2,
-   "impressions": 63,
-   "ctr": 0.0317,
-   "position": 6.8
+   "impressions": 64,
+   "ctr": 0.0312,
+   "position": 7.0
   },
   {
    "page": "https://riyadhmetro.fyi/ar/destinations/hayat-national-hospital-rabwah/",
@@ -7114,8 +7254,8 @@
   {
    "page": "https://riyadhmetro.fyi/ar/districts/al-malqa/",
    "clicks": 2,
-   "impressions": 69,
-   "ctr": 0.029,
+   "impressions": 70,
+   "ctr": 0.0286,
    "position": 4.3
   },
   {
@@ -7124,6 +7264,13 @@
    "impressions": 31,
    "ctr": 0.0645,
    "position": 6.8
+  },
+  {
+   "page": "https://riyadhmetro.fyi/ar/districts/al-nasiriyah/",
+   "clicks": 2,
+   "impressions": 20,
+   "ctr": 0.1,
+   "position": 4.1
   },
   {
    "page": "https://riyadhmetro.fyi/ar/districts/al-nuzha/",
@@ -7140,6 +7287,13 @@
    "position": 6.5
   },
   {
+   "page": "https://riyadhmetro.fyi/ar/districts/al-yamamah/",
+   "clicks": 2,
+   "impressions": 29,
+   "ctr": 0.069,
+   "position": 5.9
+  },
+  {
    "page": "https://riyadhmetro.fyi/ar/districts/al-yasmeen/",
    "clicks": 2,
    "impressions": 15,
@@ -7151,7 +7305,7 @@
    "clicks": 2,
    "impressions": 77,
    "ctr": 0.026,
-   "position": 4.0
+   "position": 4.1
   },
   {
    "page": "https://riyadhmetro.fyi/ar/districts/utayqah/",
@@ -7163,8 +7317,8 @@
   {
    "page": "https://riyadhmetro.fyi/ar/lines/",
    "clicks": 2,
-   "impressions": 71,
-   "ctr": 0.0282,
+   "impressions": 72,
+   "ctr": 0.0278,
    "position": 5.9
   },
   {
@@ -7177,9 +7331,9 @@
   {
    "page": "https://riyadhmetro.fyi/destinations/al-qasr-mall/",
    "clicks": 2,
-   "impressions": 61,
-   "ctr": 0.0328,
-   "position": 4.5
+   "impressions": 60,
+   "ctr": 0.0333,
+   "position": 4.4
   },
   {
    "page": "https://riyadhmetro.fyi/destinations/diriyah/",
@@ -7191,30 +7345,30 @@
   {
    "page": "https://riyadhmetro.fyi/destinations/kafd/",
    "clicks": 2,
-   "impressions": 49,
-   "ctr": 0.0408,
-   "position": 9.6
+   "impressions": 50,
+   "ctr": 0.04,
+   "position": 10.8
   },
   {
    "page": "https://riyadhmetro.fyi/destinations/kingdom-centre/",
    "clicks": 2,
-   "impressions": 60,
-   "ctr": 0.0333,
-   "position": 4.3
+   "impressions": 62,
+   "ctr": 0.0323,
+   "position": 6.7
   },
   {
    "page": "https://riyadhmetro.fyi/destinations/prince-sultan-military-medical-city/",
    "clicks": 2,
-   "impressions": 18,
-   "ctr": 0.1111,
-   "position": 7.2
+   "impressions": 19,
+   "ctr": 0.1053,
+   "position": 7.3
   },
   {
    "page": "https://riyadhmetro.fyi/districts/al-arid/",
    "clicks": 2,
-   "impressions": 18,
-   "ctr": 0.1111,
-   "position": 5.1
+   "impressions": 19,
+   "ctr": 0.1053,
+   "position": 5.2
   },
   {
    "page": "https://riyadhmetro.fyi/districts/al-quds/",
@@ -7282,9 +7436,9 @@
   {
    "page": "https://riyadhmetro.fyi/ar/destinations/imam-university/",
    "clicks": 1,
-   "impressions": 74,
-   "ctr": 0.0135,
-   "position": 4.2
+   "impressions": 75,
+   "ctr": 0.0133,
+   "position": 4.7
   },
   {
    "page": "https://riyadhmetro.fyi/ar/destinations/jawazat/",
@@ -7322,13 +7476,6 @@
    "position": 6.9
   },
   {
-   "page": "https://riyadhmetro.fyi/ar/destinations/riyadh-park-mall/",
-   "clicks": 1,
-   "impressions": 63,
-   "ctr": 0.0159,
-   "position": 4.8
-  },
-  {
    "page": "https://riyadhmetro.fyi/ar/destinations/via-riyadh/",
    "clicks": 1,
    "impressions": 12,
@@ -7352,9 +7499,9 @@
   {
    "page": "https://riyadhmetro.fyi/ar/districts/al-khalidiyah/",
    "clicks": 1,
-   "impressions": 24,
-   "ctr": 0.0417,
-   "position": 4.1
+   "impressions": 25,
+   "ctr": 0.04,
+   "position": 4.0
   },
   {
    "page": "https://riyadhmetro.fyi/ar/districts/al-maseef/",
@@ -7380,9 +7527,9 @@
   {
    "page": "https://riyadhmetro.fyi/ar/districts/al-muruj/",
    "clicks": 1,
-   "impressions": 21,
-   "ctr": 0.0476,
-   "position": 4.6
+   "impressions": 22,
+   "ctr": 0.0455,
+   "position": 8.6
   },
   {
    "page": "https://riyadhmetro.fyi/ar/districts/al-nada/",
@@ -7390,13 +7537,6 @@
    "impressions": 35,
    "ctr": 0.0286,
    "position": 7.7
-  },
-  {
-   "page": "https://riyadhmetro.fyi/ar/districts/al-nasiriyah/",
-   "clicks": 1,
-   "impressions": 19,
-   "ctr": 0.0526,
-   "position": 4.2
   },
   {
    "page": "https://riyadhmetro.fyi/ar/districts/al-olaya/",
@@ -7415,9 +7555,9 @@
   {
    "page": "https://riyadhmetro.fyi/ar/districts/al-rawdah/",
    "clicks": 1,
-   "impressions": 69,
-   "ctr": 0.0145,
-   "position": 5.3
+   "impressions": 70,
+   "ctr": 0.0143,
+   "position": 5.2
   },
   {
    "page": "https://riyadhmetro.fyi/ar/districts/al-sharafiyah/",
@@ -7436,9 +7576,9 @@
   {
    "page": "https://riyadhmetro.fyi/ar/districts/ghobairah/",
    "clicks": 1,
-   "impressions": 18,
-   "ctr": 0.0556,
-   "position": 3.8
+   "impressions": 17,
+   "ctr": 0.0588,
+   "position": 3.9
   },
   {
    "page": "https://riyadhmetro.fyi/ar/districts/ishbiliyah/",
@@ -7457,9 +7597,9 @@
   {
    "page": "https://riyadhmetro.fyi/ar/districts/north-mathar/",
    "clicks": 1,
-   "impressions": 13,
-   "ctr": 0.0769,
-   "position": 3.7
+   "impressions": 14,
+   "ctr": 0.0714,
+   "position": 3.5
   },
   {
    "page": "https://riyadhmetro.fyi/ar/districts/tuwaiq/",
@@ -7485,7 +7625,7 @@
   {
    "page": "https://riyadhmetro.fyi/ar/map/",
    "clicks": 1,
-   "impressions": 285,
+   "impressions": 284,
    "ctr": 0.0035,
    "position": 3.3
   },
@@ -7527,8 +7667,8 @@
   {
    "page": "https://riyadhmetro.fyi/ar/stations/khashm-al-an/",
    "clicks": 1,
-   "impressions": 28,
-   "ctr": 0.0357,
+   "impressions": 29,
+   "ctr": 0.0345,
    "position": 4.7
   },
   {
@@ -7639,9 +7779,9 @@
   {
    "page": "https://riyadhmetro.fyi/destinations/riyadh-care-hospital/",
    "clicks": 1,
-   "impressions": 7,
-   "ctr": 0.1429,
-   "position": 6.6
+   "impressions": 8,
+   "ctr": 0.125,
+   "position": 5.9
   },
   {
    "page": "https://riyadhmetro.fyi/destinations/riyadh-front/",
@@ -7660,16 +7800,16 @@
   {
    "page": "https://riyadhmetro.fyi/districts/al-fayha/",
    "clicks": 1,
-   "impressions": 5,
-   "ctr": 0.2,
-   "position": 5.8
+   "impressions": 6,
+   "ctr": 0.1667,
+   "position": 5.2
   },
   {
    "page": "https://riyadhmetro.fyi/districts/al-ghadeer/",
    "clicks": 1,
-   "impressions": 6,
-   "ctr": 0.1667,
-   "position": 2.7
+   "impressions": 5,
+   "ctr": 0.2,
+   "position": 2.6
   },
   {
    "page": "https://riyadhmetro.fyi/districts/al-malqa/",
@@ -7751,8 +7891,8 @@
   {
    "page": "https://riyadhmetro.fyi/rules/",
    "clicks": 1,
-   "impressions": 46,
-   "ctr": 0.0217,
+   "impressions": 45,
+   "ctr": 0.0222,
    "position": 6.2
   },
   {
@@ -7786,9 +7926,9 @@
   {
    "page": "https://riyadhmetro.fyi/",
    "clicks": 0,
-   "impressions": 403,
+   "impressions": 430,
    "ctr": 0,
-   "position": 28.1
+   "position": 30.3
   },
   {
    "page": "https://riyadhmetro.fyi/ar/destinations/ad-douh-park/",
@@ -7926,9 +8066,9 @@
   {
    "page": "https://riyadhmetro.fyi/ar/destinations/arab-open-university/",
    "clicks": 0,
-   "impressions": 9,
+   "impressions": 7,
    "ctr": 0,
-   "position": 5.2
+   "position": 5.6
   },
   {
    "page": "https://riyadhmetro.fyi/ar/destinations/atyaf-mall/",
@@ -8309,6 +8449,13 @@
    "position": 4
   },
   {
+   "page": "https://riyadhmetro.fyi/ar/destinations/riyadh-park-mall/",
+   "clicks": 0,
+   "impressions": 60,
+   "ctr": 0,
+   "position": 5.0
+  },
+  {
    "page": "https://riyadhmetro.fyi/ar/destinations/royal-mall/",
    "clicks": 0,
    "impressions": 33,
@@ -8409,9 +8556,9 @@
   {
    "page": "https://riyadhmetro.fyi/ar/districts/al-awaly/",
    "clicks": 0,
-   "impressions": 28,
+   "impressions": 29,
    "ctr": 0,
-   "position": 3.2
+   "position": 3.3
   },
   {
    "page": "https://riyadhmetro.fyi/ar/districts/al-badiah/",
@@ -8465,9 +8612,9 @@
   {
    "page": "https://riyadhmetro.fyi/ar/districts/al-fakhiriyah/",
    "clicks": 0,
-   "impressions": 5,
+   "impressions": 8,
    "ctr": 0,
-   "position": 12.6
+   "position": 8.4
   },
   {
    "page": "https://riyadhmetro.fyi/ar/districts/al-fayha/",
@@ -8514,9 +8661,9 @@
   {
    "page": "https://riyadhmetro.fyi/ar/districts/al-maizalah/",
    "clicks": 0,
-   "impressions": 31,
+   "impressions": 32,
    "ctr": 0,
-   "position": 8.8
+   "position": 8.6
   },
   {
    "page": "https://riyadhmetro.fyi/ar/districts/al-malaz/",
@@ -8549,9 +8696,9 @@
   {
    "page": "https://riyadhmetro.fyi/ar/districts/al-murabba/",
    "clicks": 0,
-   "impressions": 24,
+   "impressions": 25,
    "ctr": 0,
-   "position": 5.8
+   "position": 5.7
   },
   {
    "page": "https://riyadhmetro.fyi/ar/districts/al-nafel/",
@@ -8577,7 +8724,7 @@
   {
    "page": "https://riyadhmetro.fyi/ar/districts/al-namudhajiyah/",
    "clicks": 0,
-   "impressions": 4,
+   "impressions": 6,
    "ctr": 0,
    "position": 2.2
   },
@@ -8626,9 +8773,9 @@
   {
    "page": "https://riyadhmetro.fyi/ar/districts/al-sahafah/",
    "clicks": 0,
-   "impressions": 13,
+   "impressions": 14,
    "ctr": 0,
-   "position": 4
+   "position": 3.9
   },
   {
    "page": "https://riyadhmetro.fyi/ar/districts/al-shohda/",
@@ -8677,7 +8824,7 @@
    "clicks": 0,
    "impressions": 13,
    "ctr": 0,
-   "position": 2.6
+   "position": 2.4
   },
   {
    "page": "https://riyadhmetro.fyi/ar/districts/al-woroud/",
@@ -8685,13 +8832,6 @@
    "impressions": 18,
    "ctr": 0,
    "position": 7
-  },
-  {
-   "page": "https://riyadhmetro.fyi/ar/districts/al-yamamah/",
-   "clicks": 0,
-   "impressions": 26,
-   "ctr": 0,
-   "position": 5.8
   },
   {
    "page": "https://riyadhmetro.fyi/ar/districts/al-yarmuk/",
@@ -8773,9 +8913,9 @@
   {
    "page": "https://riyadhmetro.fyi/ar/districts/king-faisal/",
    "clicks": 0,
-   "impressions": 3,
+   "impressions": 4,
    "ctr": 0,
-   "position": 1.3
+   "position": 1.5
   },
   {
    "page": "https://riyadhmetro.fyi/ar/districts/manfuha-al-jadidah/",
@@ -8797,6 +8937,13 @@
    "impressions": 3,
    "ctr": 0,
    "position": 4.3
+  },
+  {
+   "page": "https://riyadhmetro.fyi/ar/districts/siyah/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 5
   },
   {
    "page": "https://riyadhmetro.fyi/ar/districts/skirinah/",
@@ -8829,7 +8976,7 @@
   {
    "page": "https://riyadhmetro.fyi/ar/districts/west-oraija/",
    "clicks": 0,
-   "impressions": 25,
+   "impressions": 26,
    "ctr": 0,
    "position": 4.6
   },
@@ -9354,9 +9501,9 @@
   {
    "page": "https://riyadhmetro.fyi/ar/stations/ministry-of-finance/",
    "clicks": 0,
-   "impressions": 9,
+   "impressions": 10,
    "ctr": 0,
-   "position": 8.2
+   "position": 8.9
   },
   {
    "page": "https://riyadhmetro.fyi/ar/stations/ministry-of-interior/",
@@ -9459,9 +9606,9 @@
   {
    "page": "https://riyadhmetro.fyi/ar/timings/",
    "clicks": 0,
-   "impressions": 353,
+   "impressions": 354,
    "ctr": 0,
-   "position": 8.3
+   "position": 8.4
   },
   {
    "page": "https://riyadhmetro.fyi/bn.html",
@@ -9501,9 +9648,9 @@
   {
    "page": "https://riyadhmetro.fyi/destinations/al-hammadi-hospital/",
    "clicks": 0,
-   "impressions": 1,
+   "impressions": 2,
    "ctr": 0,
-   "position": 1
+   "position": 19.5
   },
   {
    "page": "https://riyadhmetro.fyi/destinations/al-iman-general-hospital/",
@@ -9648,9 +9795,9 @@
   {
    "page": "https://riyadhmetro.fyi/destinations/jawazat/",
    "clicks": 0,
-   "impressions": 17,
+   "impressions": 18,
    "ctr": 0,
-   "position": 13.5
+   "position": 18.2
   },
   {
    "page": "https://riyadhmetro.fyi/destinations/kacst/",
@@ -9767,9 +9914,9 @@
   {
    "page": "https://riyadhmetro.fyi/destinations/masmak-fortress/",
    "clicks": 0,
-   "impressions": 4,
+   "impressions": 2,
    "ctr": 0,
-   "position": 6.2
+   "position": 2.5
   },
   {
    "page": "https://riyadhmetro.fyi/destinations/ministry-of-hajj-and-umrah/",
@@ -9970,9 +10117,9 @@
   {
    "page": "https://riyadhmetro.fyi/destinations/via-riyadh/",
    "clicks": 0,
-   "impressions": 5,
+   "impressions": 6,
    "ctr": 0,
-   "position": 58.6
+   "position": 49
   },
   {
    "page": "https://riyadhmetro.fyi/destinations/wadi-namar-park/",
@@ -10012,9 +10159,9 @@
   {
    "page": "https://riyadhmetro.fyi/districts/al-aziziyah/",
    "clicks": 0,
-   "impressions": 28,
+   "impressions": 29,
    "ctr": 0,
-   "position": 6.9
+   "position": 9.8
   },
   {
    "page": "https://riyadhmetro.fyi/districts/al-badiah/",
@@ -10061,9 +10208,9 @@
   {
    "page": "https://riyadhmetro.fyi/districts/al-falah/",
    "clicks": 0,
-   "impressions": 10,
+   "impressions": 11,
    "ctr": 0,
-   "position": 4.6
+   "position": 4.4
   },
   {
    "page": "https://riyadhmetro.fyi/districts/al-farooq/",
@@ -10106,6 +10253,13 @@
    "impressions": 4,
    "ctr": 0,
    "position": 6.8
+  },
+  {
+   "page": "https://riyadhmetro.fyi/districts/al-maizalah/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 94
   },
   {
    "page": "https://riyadhmetro.fyi/districts/al-malaz/",
@@ -10250,9 +10404,9 @@
   {
    "page": "https://riyadhmetro.fyi/districts/al-rawdah/",
    "clicks": 0,
-   "impressions": 18,
+   "impressions": 19,
    "ctr": 0,
-   "position": 5.6
+   "position": 5.4
   },
   {
    "page": "https://riyadhmetro.fyi/districts/al-saadah/",
@@ -10264,7 +10418,7 @@
   {
    "page": "https://riyadhmetro.fyi/districts/al-safa/",
    "clicks": 0,
-   "impressions": 11,
+   "impressions": 12,
    "ctr": 0,
    "position": 4.9
   },
@@ -10411,9 +10565,9 @@
   {
    "page": "https://riyadhmetro.fyi/districts/ar-rabwah/",
    "clicks": 0,
-   "impressions": 10,
+   "impressions": 11,
    "ctr": 0,
-   "position": 4.3
+   "position": 4.5
   },
   {
    "page": "https://riyadhmetro.fyi/districts/ar-rahmaniyah/",
@@ -10621,9 +10775,9 @@
   {
    "page": "https://riyadhmetro.fyi/lines/orange-line/",
    "clicks": 0,
-   "impressions": 36,
+   "impressions": 39,
    "ctr": 0,
-   "position": 6.6
+   "position": 8.5
   },
   {
    "page": "https://riyadhmetro.fyi/lines/purple-line/",
@@ -10782,9 +10936,9 @@
   {
    "page": "https://riyadhmetro.fyi/stations/",
    "clicks": 0,
-   "impressions": 156,
+   "impressions": 160,
    "ctr": 0,
-   "position": 13.7
+   "position": 14.8
   },
   {
    "page": "https://riyadhmetro.fyi/stations/abu-dhabi-square/",
@@ -10810,9 +10964,9 @@
   {
    "page": "https://riyadhmetro.fyi/stations/ad-douh/",
    "clicks": 0,
-   "impressions": 6,
+   "impressions": 5,
    "ctr": 0,
-   "position": 5.7
+   "position": 4.4
   },
   {
    "page": "https://riyadhmetro.fyi/stations/airport-t1-2/",
@@ -10852,9 +11006,9 @@
   {
    "page": "https://riyadhmetro.fyi/stations/al-bat-ha/",
    "clicks": 0,
-   "impressions": 11,
+   "impressions": 12,
    "ctr": 0,
-   "position": 7.5
+   "position": 14.8
   },
   {
    "page": "https://riyadhmetro.fyi/stations/al-hamra/",
@@ -10866,9 +11020,9 @@
   {
    "page": "https://riyadhmetro.fyi/stations/al-hilla/",
    "clicks": 0,
-   "impressions": 5,
+   "impressions": 4,
    "ctr": 0,
-   "position": 3.2
+   "position": 2
   },
   {
    "page": "https://riyadhmetro.fyi/stations/al-iman-hospital/",
@@ -10943,9 +11097,9 @@
   {
    "page": "https://riyadhmetro.fyi/stations/alinma-bank/",
    "clicks": 0,
-   "impressions": 7,
+   "impressions": 8,
    "ctr": 0,
-   "position": 8.1
+   "position": 8.6
   },
   {
    "page": "https://riyadhmetro.fyi/stations/an-naseem/",
@@ -10971,9 +11125,9 @@
   {
    "page": "https://riyadhmetro.fyi/stations/as-salam/",
    "clicks": 0,
-   "impressions": 25,
+   "impressions": 26,
    "ctr": 0,
-   "position": 4.8
+   "position": 7.7
   },
   {
    "page": "https://riyadhmetro.fyi/stations/as-salhiyah/",
@@ -11013,9 +11167,9 @@
   {
    "page": "https://riyadhmetro.fyi/stations/courts-complex/",
    "clicks": 0,
-   "impressions": 9,
+   "impressions": 8,
    "ctr": 0,
-   "position": 5.7
+   "position": 5.1
   },
   {
    "page": "https://riyadhmetro.fyi/stations/dhahrat-al-badiah/",
@@ -11174,9 +11328,9 @@
   {
    "page": "https://riyadhmetro.fyi/stations/ministry-of-interior/",
    "clicks": 0,
-   "impressions": 14,
+   "impressions": 15,
    "ctr": 0,
-   "position": 18.5
+   "position": 20.7
   },
   {
    "page": "https://riyadhmetro.fyi/stations/national-museum/",
@@ -11324,8 +11478,8 @@
    "query": "riyadh metro map",
    "page": "https://riyadhmetro.fyi/map/",
    "clicks": 2,
-   "impressions": 106,
-   "ctr": 0.0189,
+   "impressions": 96,
+   "ctr": 0.0208,
    "position": 1.2
   },
   {
@@ -11649,20 +11803,20 @@
    "position": 4.3
   },
   {
+   "query": "al hammadi hospital olaya",
+   "page": "https://riyadhmetro.fyi/destinations/al-hammadi-hospital/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 38
+  },
+  {
    "query": "al hamra station",
    "page": "https://riyadhmetro.fyi/stations/al-hamra/",
    "clicks": 0,
    "impressions": 2,
    "ctr": 0,
    "position": 7.5
-  },
-  {
-   "query": "al hilla metro station",
-   "page": "https://riyadhmetro.fyi/stations/al-hilla/",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 8
   },
   {
    "query": "al iman hospital",
@@ -11679,6 +11833,14 @@
    "impressions": 3,
    "ctr": 0,
    "position": 11
+  },
+  {
+   "query": "al iman hospital metro station",
+   "page": "https://riyadhmetro.fyi/stations/ministry-of-interior/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 51
   },
   {
    "query": "al jaradiyah metro station",
@@ -12340,9 +12502,9 @@
    "query": "court complex metro station",
    "page": "https://riyadhmetro.fyi/stations/courts-complex/",
    "clicks": 0,
-   "impressions": 3,
+   "impressions": 2,
    "ctr": 0,
-   "position": 6.3
+   "position": 4.5
   },
   {
    "query": "dar al baida metro station",
@@ -12868,9 +13030,9 @@
    "query": "kafd metro station",
    "page": "https://riyadhmetro.fyi/destinations/kafd/",
    "clicks": 0,
-   "impressions": 1,
+   "impressions": 2,
    "ctr": 0,
-   "position": 7
+   "position": 38
   },
   {
    "query": "kafd metro station order",
@@ -13113,6 +13275,14 @@
    "position": 3
   },
   {
+   "query": "location batha",
+   "page": "https://riyadhmetro.fyi/stations/al-bat-ha/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 95
+  },
+  {
    "query": "lulu hypermarket murabba",
    "page": "https://riyadhmetro.fyi/destinations/lulu-hypermarket-murabba/",
    "clicks": 0,
@@ -13223,6 +13393,14 @@
    "impressions": 2,
    "ctr": 0,
    "position": 5.5
+  },
+  {
+   "query": "mall road authority nearest metro station",
+   "page": "https://riyadhmetro.fyi/destinations/riyadh-gallery-mall/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 91
   },
   {
    "query": "malls in blue line metro",
@@ -13545,6 +13723,14 @@
    "position": 1
   },
   {
+   "query": "metro location",
+   "page": "https://riyadhmetro.fyi/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 87
+  },
+  {
    "query": "metro location near me",
    "page": "https://riyadhmetro.fyi/nearest-station/",
    "clicks": 0,
@@ -13833,6 +14019,22 @@
    "position": 1
   },
   {
+   "query": "metro riyadh map pdf",
+   "page": "https://riyadhmetro.fyi/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 64
+  },
+  {
+   "query": "metro riyadh near me",
+   "page": "https://riyadhmetro.fyi/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 82
+  },
+  {
    "query": "metro route",
    "page": "https://riyadhmetro.fyi/",
    "clicks": 0,
@@ -13970,6 +14172,14 @@
   },
   {
    "query": "metro station near riyadh gallery",
+   "page": "https://riyadhmetro.fyi/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 88
+  },
+  {
+   "query": "metro station near riyadh gallery",
    "page": "https://riyadhmetro.fyi/destinations/riyadh-gallery-mall/",
    "clicks": 0,
    "impressions": 2,
@@ -13991,6 +14201,14 @@
    "impressions": 1,
    "ctr": 0,
    "position": 84
+  },
+  {
+   "query": "metro station riyadh near me",
+   "page": "https://riyadhmetro.fyi/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 88
   },
   {
    "query": "metro station route",
@@ -14108,7 +14326,7 @@
    "query": "metro train map riyadh",
    "page": "https://riyadhmetro.fyi/",
    "clicks": 0,
-   "impressions": 2,
+   "impressions": 1,
    "ctr": 0,
    "position": 1
   },
@@ -14666,6 +14884,14 @@
   },
   {
    "query": "purple line metro stations",
+   "page": "https://riyadhmetro.fyi/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 77
+  },
+  {
+   "query": "purple line metro stations",
    "page": "https://riyadhmetro.fyi/lines/purple-line/",
    "clicks": 0,
    "impressions": 1,
@@ -14817,6 +15043,14 @@
    "position": 3
   },
   {
+   "query": "riyadh bus 150 route map",
+   "page": "https://riyadhmetro.fyi/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 47
+  },
+  {
    "query": "riyadh bus 380 route map",
    "page": "https://riyadhmetro.fyi/",
    "clicks": 0,
@@ -14825,12 +15059,28 @@
    "position": 62
   },
   {
+   "query": "riyadh bus 680 route map",
+   "page": "https://riyadhmetro.fyi/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 53
+  },
+  {
    "query": "riyadh exhibition center metro station",
    "page": "https://riyadhmetro.fyi/stations/riyadh-exhibition-center/",
    "clicks": 0,
    "impressions": 1,
    "ctr": 0,
    "position": 12
+  },
+  {
+   "query": "riyadh gallery mall metro station",
+   "page": "https://riyadhmetro.fyi/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 68
   },
   {
    "query": "riyadh gallery near metro station",
@@ -14905,6 +15155,14 @@
    "position": 1
   },
   {
+   "query": "riyadh metro blue line stations",
+   "page": "https://riyadhmetro.fyi/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 79
+  },
+  {
    "query": "riyadh metro blue line stations list",
    "page": "https://riyadhmetro.fyi/",
    "clicks": 0,
@@ -14918,7 +15176,7 @@
    "clicks": 0,
    "impressions": 1,
    "ctr": 0,
-   "position": 1
+   "position": 66
   },
   {
    "query": "riyadh metro green line map",
@@ -14943,6 +15201,30 @@
    "impressions": 1,
    "ctr": 0,
    "position": 11
+  },
+  {
+   "query": "riyadh metro line 7 map",
+   "page": "https://riyadhmetro.fyi/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 77
+  },
+  {
+   "query": "riyadh metro line map",
+   "page": "https://riyadhmetro.fyi/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 85
+  },
+  {
+   "query": "riyadh metro line map",
+   "page": "https://riyadhmetro.fyi/stations/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 1
   },
   {
    "query": "riyadh metro lines",
@@ -14999,6 +15281,14 @@
    "impressions": 1,
    "ctr": 0,
    "position": 96
+  },
+  {
+   "query": "riyadh metro map high resolution pdf download",
+   "page": "https://riyadhmetro.fyi/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 60
   },
   {
    "query": "riyadh metro map pdf",
@@ -15281,20 +15571,12 @@
    "position": 3
   },
   {
-   "query": "riyadh subway map",
-   "page": "https://riyadhmetro.fyi/",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 1
-  },
-  {
    "query": "riyadh train map",
    "page": "https://riyadhmetro.fyi/",
    "clicks": 0,
-   "impressions": 2,
+   "impressions": 3,
    "ctr": 0,
-   "position": 82.5
+   "position": 55.3
   },
   {
    "query": "riyadh transportation center",
@@ -15407,6 +15689,14 @@
    "impressions": 6,
    "ctr": 0,
    "position": 4.5
+  },
+  {
+   "query": "saudi arabia metro map",
+   "page": "https://riyadhmetro.fyi/map/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 1
   },
   {
    "query": "saudi arabia reddit",
@@ -15527,6 +15817,14 @@
    "impressions": 2,
    "ctr": 0,
    "position": 4.5
+  },
+  {
+   "query": "skirinah metro station riyadh",
+   "page": "https://riyadhmetro.fyi/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 90
   },
   {
    "query": "smc hospital location",
@@ -15697,6 +15995,14 @@
    "position": 2
   },
   {
+   "query": "takhassusi metro station",
+   "page": "https://riyadhmetro.fyi/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 97
+  },
+  {
    "query": "terminal 5 airport",
    "page": "https://riyadhmetro.fyi/stations/airport-t5/",
    "clicks": 0,
@@ -15799,6 +16105,14 @@
    "impressions": 1,
    "ctr": 0,
    "position": 8
+  },
+  {
+   "query": "tuwaiq metro station riyadh",
+   "page": "https://riyadhmetro.fyi/stations/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 75
   },
   {
    "query": "uthman bin affan metro station",
@@ -17113,6 +17427,14 @@
    "position": 6
   },
   {
+   "query": "الرياض حي المروج",
+   "page": "https://riyadhmetro.fyi/ar/districts/al-muruj/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 93
+  },
+  {
    "query": "الساعه كم يشتغل مترو الرياض",
    "page": "https://riyadhmetro.fyi/ar/timings/",
    "clicks": 0,
@@ -17841,14 +18163,6 @@
    "position": 6
   },
   {
-   "query": "خريطة مترو الرياض المسار الأزرق",
-   "page": "https://riyadhmetro.fyi/ar/map/",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 2
-  },
-  {
    "query": "خريطة مترو الرياض بالتفصيل",
    "page": "https://riyadhmetro.fyi/ar/map/",
    "clicks": 0,
@@ -17948,7 +18262,7 @@
    "query": "خط المترو الازرق",
    "page": "https://riyadhmetro.fyi/ar/lines/",
    "clicks": 0,
-   "impressions": 3,
+   "impressions": 4,
    "ctr": 0,
    "position": 1
   },
@@ -18047,6 +18361,14 @@
    "impressions": 1,
    "ctr": 0,
    "position": 11
+  },
+  {
+   "query": "شارع الامام محمد بن سعود",
+   "page": "https://riyadhmetro.fyi/ar/destinations/imam-university/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 45
   },
   {
    "query": "شارع اليمامة",
@@ -18217,6 +18539,14 @@
    "position": 3
   },
   {
+   "query": "قرطبة",
+   "page": "https://riyadhmetro.fyi/ar/districts/qurtubah/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 14
+  },
+  {
    "query": "قطار",
    "page": "https://riyadhmetro.fyi/ar/districts/ar-rabwah/",
    "clicks": 0,
@@ -18273,6 +18603,14 @@
    "position": 4
   },
   {
+   "query": "كل المحطات",
+   "page": "https://riyadhmetro.fyi/ar/map/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 1
+  },
+  {
    "query": "كم المده",
    "page": "https://riyadhmetro.fyi/ar/lines/orange-line/",
    "clicks": 0,
@@ -18308,9 +18646,9 @@
    "query": "كيف اروح الرياض بارك بالمترو",
    "page": "https://riyadhmetro.fyi/ar/destinations/riyadh-park-mall/",
    "clicks": 0,
-   "impressions": 6,
+   "impressions": 5,
    "ctr": 0,
-   "position": 3.7
+   "position": 4.2
   },
   {
    "query": "كيف اروح بانوراما مول بالمترو",
@@ -18348,9 +18686,9 @@
    "query": "مترو",
    "page": "https://riyadhmetro.fyi/ar/districts/al-yamamah/",
    "clicks": 0,
-   "impressions": 1,
+   "impressions": 2,
    "ctr": 0,
-   "position": 5
+   "position": 10.5
   },
   {
    "query": "مترو",
@@ -18735,6 +19073,14 @@
    "impressions": 1,
    "ctr": 0,
    "position": 2
+  },
+  {
+   "query": "متى يقفل المترو",
+   "page": "https://riyadhmetro.fyi/ar/timings/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 15
   },
   {
    "query": "مجمع المحاكم",
@@ -19127,214 +19473,22 @@
    "impressions": 1,
    "ctr": 0,
    "position": 3
-  },
-  {
-   "query": "محطة السليمانيه",
-   "page": "https://riyadhmetro.fyi/ar/stations/as-sulimaniyah/",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 9
-  },
-  {
-   "query": "محطة السويدي",
-   "page": "https://riyadhmetro.fyi/ar/districts/al-suwaidi/",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 4
-  },
-  {
-   "query": "محطة العارض",
-   "page": "https://riyadhmetro.fyi/ar/districts/al-arid/",
-   "clicks": 0,
-   "impressions": 2,
-   "ctr": 0,
-   "position": 3.5
-  },
-  {
-   "query": "محطة العارض مترو",
-   "page": "https://riyadhmetro.fyi/ar/districts/al-arid/",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 2
-  },
-  {
-   "query": "محطة العرب",
-   "page": "https://riyadhmetro.fyi/ar/stations/western-station/",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 20
-  },
-  {
-   "query": "محطة العزيزية",
-   "page": "https://riyadhmetro.fyi/ar/stations/al-aziziah/",
-   "clicks": 0,
-   "impressions": 6,
-   "ctr": 0,
-   "position": 7.3
-  },
-  {
-   "query": "محطة العليا",
-   "page": "https://riyadhmetro.fyi/ar/destinations/olaya-mall/",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 10
-  },
-  {
-   "query": "محطة العليا",
-   "page": "https://riyadhmetro.fyi/ar/districts/al-olaya/",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 4
-  },
-  {
-   "query": "محطة الغربيه",
-   "page": "https://riyadhmetro.fyi/ar/stations/western-station/",
-   "clicks": 0,
-   "impressions": 2,
-   "ctr": 0,
-   "position": 12
-  },
-  {
-   "query": "محطة الفيصل",
-   "page": "https://riyadhmetro.fyi/ar/destinations/alfaisal-university/",
-   "clicks": 0,
-   "impressions": 3,
-   "ctr": 0,
-   "position": 8.3
-  },
-  {
-   "query": "محطة الفيصلية",
-   "page": "https://riyadhmetro.fyi/ar/destinations/al-faisaliah-tower/",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 6
-  },
-  {
-   "query": "محطة الفيصلية مترو",
-   "page": "https://riyadhmetro.fyi/ar/destinations/al-faisaliah-tower/",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 5
-  },
-  {
-   "query": "محطة المتحف",
-   "page": "https://riyadhmetro.fyi/ar/stations/national-museum/",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 10
-  },
-  {
-   "query": "محطة المتحف الوطني",
-   "page": "https://riyadhmetro.fyi/ar/stations/national-museum/",
-   "clicks": 0,
-   "impressions": 10,
-   "ctr": 0,
-   "position": 9
-  },
-  {
-   "query": "محطة المحاكم",
-   "page": "https://riyadhmetro.fyi/ar/stations/courts-complex/",
-   "clicks": 0,
-   "impressions": 5,
-   "ctr": 0,
-   "position": 7
-  },
-  {
-   "query": "محطة المروج",
-   "page": "https://riyadhmetro.fyi/ar/districts/al-muruj/",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 9
-  },
-  {
-   "query": "محطة المعارض",
-   "page": "https://riyadhmetro.fyi/ar/stations/riyadh-exhibition-center/",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 7
-  },
-  {
-   "query": "محطة المعيقلية",
-   "page": "https://riyadhmetro.fyi/ar/destinations/al-maigliah-market/",
-   "clicks": 0,
-   "impressions": 2,
-   "ctr": 0,
-   "position": 3
-  },
-  {
-   "query": "محطة الملك سلمان",
-   "page": "https://riyadhmetro.fyi/destinations/king-salman-park/",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 1
-  },
-  {
-   "query": "محطة النزهة",
-   "page": "https://riyadhmetro.fyi/ar/districts/al-nuzha/",
-   "clicks": 0,
-   "impressions": 5,
-   "ctr": 0,
-   "position": 6.4
-  },
-  {
-   "query": "محطة النزهة مترو",
-   "page": "https://riyadhmetro.fyi/ar/districts/al-nuzha/",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 5
-  },
-  {
-   "query": "محطة بالقرب مني",
-   "page": "https://riyadhmetro.fyi/ar/nearest-station/",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 45
-  },
-  {
-   "query": "محطة برج المملكة مترو",
-   "page": "https://riyadhmetro.fyi/ar/routes/riyadh-airport-to-kingdom-centre/",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 7
-  },
-  {
-   "query": "محطة بنك البلاد - غرب الرياض",
-   "page": "https://riyadhmetro.fyi/ar/stations/bank-albilad/",
-   "clicks": 0,
-   "impressions": 2,
-   "ctr": 0,
-   "position": 5.5
   }
  ],
  "countries": [
   {
    "country": "sau",
    "clicks": 199,
-   "impressions": 11325,
-   "ctr": 0.0176,
-   "position": 6.7
+   "impressions": 11376,
+   "ctr": 0.0175,
+   "position": 6.8
   },
   {
    "country": "gbr",
    "clicks": 2,
-   "impressions": 35,
-   "ctr": 0.0571,
-   "position": 5.6
+   "impressions": 34,
+   "ctr": 0.0588,
+   "position": 7.8
   },
   {
    "country": "are",
@@ -19346,9 +19500,9 @@
   {
    "country": "egy",
    "clicks": 1,
-   "impressions": 60,
-   "ctr": 0.0167,
-   "position": 6.4
+   "impressions": 61,
+   "ctr": 0.0164,
+   "position": 7.3
   },
   {
    "country": "fra",
@@ -19381,9 +19535,9 @@
   {
    "country": "arg",
    "clicks": 0,
-   "impressions": 5,
+   "impressions": 7,
    "ctr": 0,
-   "position": 71
+   "position": 65.3
   },
   {
    "country": "aus",
@@ -19444,9 +19598,9 @@
   {
    "country": "bra",
    "clicks": 0,
-   "impressions": 32,
+   "impressions": 34,
    "ctr": 0,
-   "position": 43.2
+   "position": 45.7
   },
   {
    "country": "can",
@@ -19465,16 +19619,16 @@
   {
    "country": "chn",
    "clicks": 0,
-   "impressions": 3,
+   "impressions": 2,
    "ctr": 0,
-   "position": 1.7
+   "position": 2
   },
   {
    "country": "col",
    "clicks": 0,
-   "impressions": 5,
+   "impressions": 7,
    "ctr": 0,
-   "position": 39.4
+   "position": 47.1
   },
   {
    "country": "cyp",
@@ -19577,9 +19731,9 @@
   {
    "country": "ind",
    "clicks": 0,
-   "impressions": 82,
+   "impressions": 80,
    "ctr": 0,
-   "position": 7.1
+   "position": 7
   },
   {
    "country": "irl",
@@ -19631,6 +19785,13 @@
    "position": 34.7
   },
   {
+   "country": "kgz",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 73
+  },
+  {
    "country": "kor",
    "clicks": 0,
    "impressions": 2,
@@ -19664,29 +19825,22 @@
    "impressions": 1,
    "ctr": 0,
    "position": 3
-  },
-  {
-   "country": "mar",
-   "clicks": 0,
-   "impressions": 5,
-   "ctr": 0,
-   "position": 30.4
   }
  ],
  "devices": [
   {
    "device": "MOBILE",
    "clicks": 189,
-   "impressions": 10761,
-   "ctr": 0.0176,
-   "position": 6.2
+   "impressions": 10811,
+   "ctr": 0.0175,
+   "position": 6.3
   },
   {
    "device": "DESKTOP",
    "clicks": 17,
-   "impressions": 1195,
-   "ctr": 0.0142,
-   "position": 15.4
+   "impressions": 1210,
+   "ctr": 0.014,
+   "position": 16.5
   },
   {
    "device": "TABLET",
@@ -19698,7 +19852,7 @@
  ],
  "totals": {
   "clicks": 206,
-  "impressions": 12013
+  "impressions": 12078
  },
  "sitemaps": [
   {
