@@ -1,72 +1,72 @@
 # Search opportunities: riyadhmetro.fyi
 
-Updated 2026-12-02. Search data 2026-11-04 to 2026-12-02 (about 2 days behind). Index statuses checked up to 2026-12-02.
+Updated 2026-12-04. Search data 2026-11-06 to 2026-12-04 (about 2 days behind). Index statuses checked up to 2026-12-04.
 
 ## 1. Fewer clicks than the position should bring
 Improve the title or description of the page, or the page itself.
 
 | Query | Impr. | Clicks | Pos. | Page |
 |---|---|---|---|---|
-| اقرب محطه | 188 | 0 | 6.8 | /ar/nearest-station/ |
-| اقرب محطه من موقعي | 144 | 0 | 6.9 | /ar/nearest-station/ |
-| خريطة المترو | 60 | 0 | 4.6 | /ar/map/ |
+| خريطة مترو الرياض | 36 | 1 | 1.3 | /ar/map/ |
+| خريطة المترو | 56 | 0 | 3.3 | /ar/map/ |
+| اقرب محطه | 129 | 0 | 6.8 | /ar/nearest-station/ |
+| اقرب محطه من موقعي | 101 | 0 | 7.3 | /ar/nearest-station/ |
 | riyadh metro station | sab | 10 | 0 | 1.0 | /lines/blue-line/ |
-| خريطة مترو الرياض | 52 | 1 | 3.7 | /ar/map/ |
-| اقرب محطه مترو | 48 | 1 | 4.3 | /ar/nearest-station/ |
-| مسارات المترو | 8 | 0 | 1.0 | / |
-| أقرب محطة مترو | 7 | 0 | 1.0 | /ar/nearest-station/ |
-| batha metro station | 26 | 0 | 4.5 | /destinations/al-batha/ |
-| al batha metro station | 17 | 0 | 3.5 | /destinations/al-batha/ |
+| اقرب محطه مترو | 35 | 0 | 4.5 | /ar/nearest-station/ |
 | جدول مترو الرياض | 6 | 0 | 1.0 | /ar/lines/ |
 | صوره المترو | 6 | 0 | 1.0 | /ar/map/ |
-| خريطه المترو | 5 | 0 | 1.2 | /ar/map/ |
-| خطوط مترو الرياض | 5 | 0 | 1.0 | /ar/lines/ |
+| أقرب محطة مترو | 5 | 0 | 1.0 | /ar/nearest-station/ |
 | محطات المسار البرتقالي | 5 | 0 | 1.0 | /ar/lines/orange-line/ |
-| مترو الرياض خريطة | 8 | 0 | 2.5 | /ar/map/ |
-| riyadh metro map | 105 | 2 | 6.1 | /map/ |
-| اقرب محطة | 38 | 0 | 6.1 | /ar/nearest-station/ |
-| riyadh metro map 2026 | 4 | 0 | 1.0 | /map/ |
+| مسارات المترو | 5 | 0 | 1.0 | /ar/map/ |
+| اقرب محطة | 24 | 0 | 5.0 | /ar/nearest-station/ |
+| riyadh metro map 2026 | 4 | 0 | 1.0 | / |
 | خريطه مترو الرياض | 4 | 0 | 1.0 | /ar/map/ |
+| batha metro station | 14 | 0 | 4.1 | /destinations/al-batha/ |
+| اقرب محطه مترو لموقعي | 3 | 0 | 1.0 | /ar/nearest-station/ |
+| ترتيب محطات المسار البرتقالي | 3 | 0 | 1.0 | /ar/lines/orange-line/ |
+| خريطه المترو | 3 | 0 | 1.3 | /ar/map/ |
+| خط المترو الازرق | 3 | 0 | 1.0 | /ar/lines/ |
+| محطه سلطانه مترو الرياض | 3 | 0 | 1.0 | /stations/sultanah/ |
 
 ## 2. Just below page 1 (positions 11-20)
 
 | Query | Impr. | Pos. | Page |
 |---|---|---|---|
-| al murabba metro station | 16 | 11.7 | /stations/al-muorabba/ |
-| منتزة مناخ الملك عبدالعزيز | 14 | 11.4 | / |
-| sultana metro station | 13 | 13.9 | /districts/sultanah/ |
+| منتزة مناخ الملك عبدالعزيز | 14 | 11.4 | /ar/destinations/king-abdulaziz-manakh-park/ |
+| al murabba metro station | 13 | 13.7 | /stations/al-muorabba/ |
 | al murooj metro station | 11 | 16.2 | /stations/al-murooj/ |
-| metro map riyadh | 9 | 19.8 | /map/ |
-| granada metro station riyadh | 8 | 15.2 | /stations/granada/ |
+| national museum metro station | 11 | 11.6 | /destinations/national-museum/ |
+| محطة مركز النقل العام | 10 | 12.1 | /ar/destinations/transportation-center/ |
+| riyadh metro station map | 9 | 10.6 | / |
 | riyadh metro | 7 | 15.6 | /fr.html |
-| metro route riyadh | 6 | 12.5 | / |
+| sultana metro station | 7 | 19.1 | /districts/sultanah/ |
+| granada metro station riyadh | 6 | 17.7 | /stations/granada/ |
 | riyadh metro map pdf | 6 | 11.8 | / |
-| محطة قصر الحكم | 6 | 11.0 | / |
+| محطة قصر الحكم | 6 | 11.0 | /ar/stations/qasr-al-hokm/ |
 | qasr al hokm metro station | 5 | 11.4 | /stations/qasr-al-hokm/ |
-| uthman bin affan road | 5 | 13.0 | /stations/uthman-bin-affan-road/ |
 | rawdah traffic department | 4 | 13.8 | /districts/al-rawdah/ |
-| اقرب محطة مترو من موقعي الرياض | 4 | 10.8 | /ar/nearest-station/ |
 | king saud medical city shumaisi | 3 | 12.0 | /destinations/king-saud-medical-city/ |
+| malaz jawazat | 3 | 12.0 | /destinations/jawazat/ |
 
 ## 3. Pages seen but never clicked
 
 | Page | Impr. | Pos. |
 |---|---|---|
-| / | 430 | 30.3 |
-| /ar/timings/ | 354 | 8.4 |
-| /timings/ | 229 | 6.8 |
-| /stations/ | 160 | 14.8 |
-| /ar/destinations/sahara-mall/ | 94 | 5.2 |
-| /ar/lines/blue-line/ | 81 | 7.8 |
-| /stations/stc/ | 75 | 8.9 |
-| /ar/stations/king-fahad-stadium/ | 69 | 7.3 |
-| /ar/destinations/riyadh-park-mall/ | 60 | 5.0 |
-| /ar/destinations/granada-mall/ | 56 | 6.9 |
-| /ar/districts/al-aqeeq/ | 56 | 6.4 |
-| /ar/districts/al-rawabi/ | 56 | 4.7 |
-| /ar/routes/kafd-to-diriyah/ | 56 | 7.9 |
-| /destinations/national-museum/ | 56 | 10.5 |
-| /destinations/riyadh-gallery-mall/ | 55 | 10.6 |
+| / | 391 | 34.0 |
+| /ar/timings/ | 245 | 8.3 |
+| /timings/ | 167 | 6.2 |
+| /stations/ | 128 | 16.6 |
+| /destinations/al-batha/ | 116 | 6.3 |
+| /lines/blue-line/ | 98 | 6.6 |
+| /ar/districts/ | 84 | 8.4 |
+| /ar/destinations/sahara-mall/ | 59 | 5.5 |
+| /ar/destinations/king-fahad-medical-city/ | 56 | 5.9 |
+| /ar/lines/blue-line/ | 56 | 7.6 |
+| /ar/destinations/al-faisaliah-tower/ | 53 | 4.8 |
+| /stations/stc/ | 52 | 9.5 |
+| /ar/districts/al-aqeeq/ | 45 | 7.0 |
+| /ar/routes/kafd-to-kingdom-centre/ | 44 | 5.6 |
+| /ar/stations/king-fahad-stadium/ | 41 | 6.6 |
 
 ## 4. Index
 
@@ -97,15 +97,15 @@ Improve the title or description of the page, or the page itself.
 Request indexing by hand today (Search Console, URL inspection; skip any that already show as indexed):
 
 ```
-https://riyadhmetro.fyi/ar/stations/al-muorabba/
-https://riyadhmetro.fyi/districts/siyah/
-https://riyadhmetro.fyi/ar/districts/al-aziziyah/
-https://riyadhmetro.fyi/ar/districts/ar-rabie/
+https://riyadhmetro.fyi/ar/stations/king-abdulaziz-road/
+https://riyadhmetro.fyi/ar/districts/al-dirah/
+https://riyadhmetro.fyi/ar/districts/al-farooq/
+https://riyadhmetro.fyi/ar/districts/al-marqab/
 ```
 
 ## 5. English and Arabic searches
 
 | | Impressions | Clicks |
 |---|---|---|
-| English (top queries) | 1288 | 6 |
-| Arabic (top queries) | 1674 | 15 |
+| English (top queries) | 993 | 5 |
+| Arabic (top queries) | 1208 | 9 |
