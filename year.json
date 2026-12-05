@@ -1,12 +1,12 @@
 {
  "site": "https://riyadhmetro.goatcounter.com",
- "generated": "2026-12-05T09:09:47Z",
+ "generated": "2026-12-05T11:12:18Z",
  "start": "2025-12-05",
  "end": "2026-12-06",
  "total": {
-  "total": 4903,
+  "total": 4904,
   "total_events": 1980,
-  "total_utc": 4903,
+  "total_utc": 4904,
   "stats": [
    {
     "day": "2025-12-05",
@@ -10878,7 +10878,7 @@
      1
     ],
     "daily": 13,
-    "monthly": 108
+    "monthly": 109
    },
    {
     "day": "2026-12-02",
@@ -10969,7 +10969,7 @@
      0
     ],
     "daily": 23,
-    "weekly": 26
+    "weekly": 27
    },
    {
     "day": "2026-12-05",
@@ -10988,7 +10988,7 @@
      0,
      0,
      0,
-     0,
+     1,
      0,
      0,
      0,
@@ -10999,7 +10999,7 @@
      0,
      0
     ],
-    "daily": 3
+    "daily": 4
    },
    {
     "day": "2026-12-06",
@@ -12463,6 +12463,21 @@
    }
   },
   {
+   "path": "/destinations/al-qasr-mall",
+   "path_id": 112303146,
+   "title": "Al Qasr Mall Metro Station: Sultanah (Orange Line)",
+   "event": false,
+   "count": 7,
+   "daily": {
+    "2026-10-16": 2,
+    "2026-10-31": 1,
+    "2026-11-01": 1,
+    "2026-11-04": 1,
+    "2026-11-24": 1,
+    "2026-12-05": 1
+   }
+  },
+  {
    "path": "/ar/districts/al-malqa",
    "path_id": 111993666,
    "title": "أقرب محطة مترو لحي الملقا في الرياض: محطة د. سليمان الحبيب، 3.2 كم",
@@ -12783,20 +12798,6 @@
     "2026-10-23": 1,
     "2026-10-29": 1,
     "2026-11-27": 1
-   }
-  },
-  {
-   "path": "/destinations/al-qasr-mall",
-   "path_id": 112303146,
-   "title": "Al Qasr Mall Metro Station: Sultanah (Orange Line)",
-   "event": false,
-   "count": 6,
-   "daily": {
-    "2026-10-16": 2,
-    "2026-10-31": 1,
-    "2026-11-01": 1,
-    "2026-11-04": 1,
-    "2026-11-24": 1
    }
   },
   {
@@ -25505,9 +25506,9 @@
  ],
  "summary": {
   "_about": "visits = page loads only (events excluded; GoatCounter's own total adds them). visitor_days = visit/new + visit/return, one per browser per day, counted since the visit events exist; only the map page sends them, so people who opened just a station or district page are not in it. events_total = actions inside the map.",
-  "visits": 2923,
+  "visits": 2924,
   "events_total": 1980,
-  "goatcounter_total_with_events": 4903,
+  "goatcounter_total_with_events": 4904,
   "page_loads_by_day": {
    "2026-10-02": 2,
    "2026-10-03": 9,
@@ -25573,7 +25574,7 @@
    "2026-12-02": 30,
    "2026-12-03": 30,
    "2026-12-04": 19,
-   "2026-12-05": 3
+   "2026-12-05": 4
   },
   "visitor_days_by_day": {
    "2026-10-08": 96,
@@ -26974,6 +26975,12 @@
     "count": 2
    }
   ],
+  "/destinations/al-qasr-mall": [
+   {
+    "name": "Google",
+    "count": 7
+   }
+  ],
   "/ar/districts/al-malqa": [
    {
     "name": "Google",
@@ -27006,12 +27013,6 @@
    {
     "name": "chatgpt.com",
     "count": 2
-   }
-  ],
-  "/ar/districts/al-awaly": [
-   {
-    "name": "Google",
-    "count": 7
    }
   ]
  },
@@ -27284,7 +27285,7 @@
     "count": 7
    },
    {
-    "path": "/ar/districts/al-awaly",
+    "path": "/destinations/al-qasr-mall",
     "count": 7
    },
    {
@@ -28122,7 +28123,7 @@
   {
    "id": "Google",
    "name": "Google",
-   "count": 1109,
+   "count": 1110,
    "ref_scheme": "g"
   },
   {
@@ -28418,7 +28419,7 @@
   {
    "id": "eng",
    "name": "English",
-   "count": 3404
+   "count": 3405
   },
   {
    "id": "ara",
@@ -28505,7 +28506,7 @@
   {
    "id": "SA",
    "name": "Saudi Arabia",
-   "count": 4106
+   "count": 4107
   },
   {
    "id": "US",
@@ -28757,7 +28758,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 3884
+   "count": 3885
   },
   {
    "id": "tablet",
@@ -28784,7 +28785,7 @@
   {
    "id": "Chrome",
    "name": "Chrome",
-   "count": 2656
+   "count": 2657
   },
   {
    "id": "Safari",
@@ -28810,7 +28811,7 @@
   {
    "id": "Android",
    "name": "Android",
-   "count": 1800
+   "count": 1801
   },
   {
    "id": "Windows",

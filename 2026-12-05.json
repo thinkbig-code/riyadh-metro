@@ -1,12 +1,12 @@
 {
  "site": "https://riyadhmetro.goatcounter.com",
- "generated": "2026-12-05T09:08:41Z",
+ "generated": "2026-12-05T11:11:09Z",
  "start": "2026-11-05",
  "end": "2026-12-06",
  "total": {
-  "total": 1106,
+  "total": 1107,
   "total_events": 267,
-  "total_utc": 1097,
+  "total_utc": 1098,
   "stats": [
    {
     "day": "2026-11-05",
@@ -822,7 +822,7 @@
      1
     ],
     "daily": 13,
-    "monthly": 108
+    "monthly": 109
    },
    {
     "day": "2026-12-02",
@@ -883,7 +883,7 @@
      2
     ],
     "daily": 37,
-    "weekly": 63
+    "weekly": 64
    },
    {
     "day": "2026-12-04",
@@ -932,7 +932,7 @@
      0,
      0,
      0,
-     0,
+     1,
      0,
      0,
      0,
@@ -943,7 +943,7 @@
      0,
      0
     ],
-    "daily": 3
+    "daily": 4
    },
    {
     "day": "2026-12-06",
@@ -2727,6 +2727,17 @@
    "daily": {
     "2026-11-15": 1,
     "2026-11-18": 1
+   }
+  },
+  {
+   "path": "/destinations/al-qasr-mall",
+   "path_id": 112303146,
+   "title": "Al Qasr Mall Metro Station: Sultanah (Orange Line)",
+   "event": false,
+   "count": 2,
+   "daily": {
+    "2026-11-24": 1,
+    "2026-12-05": 1
    }
   },
   {
@@ -5222,16 +5233,6 @@
    }
   },
   {
-   "path": "/destinations/al-qasr-mall",
-   "path_id": 112303146,
-   "title": "Al Qasr Mall Metro Station: Sultanah (Orange Line)",
-   "event": false,
-   "count": 1,
-   "daily": {
-    "2026-11-24": 1
-   }
-  },
-  {
    "path": "/ar/stations/jeddah-road",
    "path_id": 112221462,
    "title": "محطة طريق جدة، مترو الرياض: المسار البرتقالي (رقم 40)",
@@ -5754,9 +5755,9 @@
  ],
  "summary": {
   "_about": "visits = page loads only (events excluded; GoatCounter's own total adds them). visitor_days = visit/new + visit/return, one per browser per day, counted since the visit events exist; only the map page sends them, so people who opened just a station or district page are not in it. events_total = actions inside the map.",
-  "visits": 839,
+  "visits": 840,
   "events_total": 267,
-  "goatcounter_total_with_events": 1106,
+  "goatcounter_total_with_events": 1107,
   "page_loads_by_day": {
    "2026-11-05": 48,
    "2026-11-06": 19,
@@ -5788,7 +5789,7 @@
    "2026-12-02": 30,
    "2026-12-03": 30,
    "2026-12-04": 19,
-   "2026-12-05": 3
+   "2026-12-05": 4
   },
   "visitor_days_by_day": {
    "2026-11-05": 16,
@@ -7585,7 +7586,7 @@
   {
    "id": "Google",
    "name": "Google",
-   "count": 208,
+   "count": 209,
    "ref_scheme": "g"
   },
   {
@@ -7839,7 +7840,7 @@
   {
    "id": "eng",
    "name": "English",
-   "count": 708
+   "count": 709
   },
   {
    "id": "ara",
@@ -7881,7 +7882,7 @@
   {
    "id": "SA",
    "name": "Saudi Arabia",
-   "count": 908
+   "count": 909
   },
   {
    "id": "US",
@@ -8073,7 +8074,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 796
+   "count": 797
   },
   {
    "id": "tablet",
@@ -8100,7 +8101,7 @@
   {
    "id": "Chrome",
    "name": "Chrome",
-   "count": 648
+   "count": 649
   },
   {
    "id": "Safari",
@@ -8126,7 +8127,7 @@
   {
    "id": "Android",
    "name": "Android",
-   "count": 366
+   "count": 367
   },
   {
    "id": "Windows",
