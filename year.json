@@ -1,12 +1,12 @@
 {
  "site": "https://riyadhmetro.goatcounter.com",
- "generated": "2026-12-06T01:16:02Z",
+ "generated": "2026-12-06T09:30:05Z",
  "start": "2025-12-06",
  "end": "2026-12-07",
  "total": {
-  "total": 4931,
+  "total": 4933,
   "total_events": 1984,
-  "total_utc": 4931,
+  "total_utc": 4933,
   "stats": [
    {
     "day": "2025-12-06",
@@ -10849,7 +10849,7 @@
      1
     ],
     "daily": 13,
-    "monthly": 136
+    "monthly": 138
    },
    {
     "day": "2026-12-02",
@@ -10970,7 +10970,7 @@
      7
     ],
     "daily": 24,
-    "weekly": 31
+    "weekly": 33
    },
    {
     "day": "2026-12-06",
@@ -10981,10 +10981,10 @@
      4,
      0,
      0,
+     1,
      0,
      0,
-     0,
-     0,
+     1,
      0,
      0,
      0,
@@ -11000,7 +11000,7 @@
      0,
      0
     ],
-    "daily": 7
+    "daily": 9
    },
    {
     "day": "2026-12-07",
@@ -11868,6 +11868,24 @@
    }
   },
   {
+   "path": "/ar/districts/al-rayan",
+   "path_id": 114059743,
+   "title": "أقرب محطة مترو لحي الريان في الرياض: محطة طريق هارون الرشيد، 3.4 كم",
+   "event": false,
+   "count": 11,
+   "daily": {
+    "2026-10-22": 1,
+    "2026-10-23": 1,
+    "2026-10-25": 1,
+    "2026-10-31": 3,
+    "2026-11-01": 1,
+    "2026-11-07": 1,
+    "2026-11-12": 1,
+    "2026-12-05": 1,
+    "2026-12-06": 1
+   }
+  },
+  {
    "path": "/ar/rules",
    "path_id": 113228104,
    "title": "قواعد وغرامات مترو الرياض 2026: التذاكر وبطاقة درب والأخطاء الشائعة",
@@ -12023,23 +12041,6 @@
     "2026-10-31": 2,
     "2026-11-01": 2,
     "2026-11-03": 1
-   }
-  },
-  {
-   "path": "/ar/districts/al-rayan",
-   "path_id": 114059743,
-   "title": "أقرب محطة مترو لحي الريان في الرياض: محطة طريق هارون الرشيد، 3.4 كم",
-   "event": false,
-   "count": 10,
-   "daily": {
-    "2026-10-22": 1,
-    "2026-10-23": 1,
-    "2026-10-25": 1,
-    "2026-10-31": 3,
-    "2026-11-01": 1,
-    "2026-11-07": 1,
-    "2026-11-12": 1,
-    "2026-12-05": 1
    }
   },
   {
@@ -12645,6 +12646,20 @@
    }
   },
   {
+   "path": "/districts/al-malqa",
+   "path_id": 116254618,
+   "title": "Nearest Metro Station to Al Malqa, Riyadh: Dr Sulaiman Al Habib, 3.2 km",
+   "event": false,
+   "count": 6,
+   "daily": {
+    "2026-10-29": 1,
+    "2026-11-07": 1,
+    "2026-11-10": 1,
+    "2026-11-11": 1,
+    "2026-12-06": 2
+   }
+  },
+  {
    "path": "/ar/destinations/via-riyadh",
    "path_id": 114708731,
    "title": "محطة مترو ڤيا رياض: محطة جامعة الملك سعود (المسار الأحمر)",
@@ -13033,20 +13048,6 @@
     "2026-11-01": 2,
     "2026-11-02": 1,
     "2026-11-11": 1
-   }
-  },
-  {
-   "path": "/districts/al-malqa",
-   "path_id": 116254618,
-   "title": "Nearest Metro Station to Al Malqa, Riyadh: Dr Sulaiman Al Habib, 3.2 km",
-   "event": false,
-   "count": 5,
-   "daily": {
-    "2026-10-29": 1,
-    "2026-11-07": 1,
-    "2026-11-10": 1,
-    "2026-11-11": 1,
-    "2026-12-06": 1
    }
   },
   {
@@ -25577,9 +25578,9 @@
  ],
  "summary": {
   "_about": "visits = page loads only (events excluded; GoatCounter's own total adds them). visitor_days = visit/new + visit/return, one per browser per day, counted since the visit events exist; only the map page sends them, so people who opened just a station or district page are not in it. events_total = actions inside the map.",
-  "visits": 2947,
+  "visits": 2949,
   "events_total": 1984,
-  "goatcounter_total_with_events": 4931,
+  "goatcounter_total_with_events": 4933,
   "page_loads_by_day": {
    "2026-10-02": 2,
    "2026-10-03": 9,
@@ -25646,7 +25647,7 @@
    "2026-12-03": 30,
    "2026-12-04": 19,
    "2026-12-05": 20,
-   "2026-12-06": 7
+   "2026-12-06": 9
   },
   "visitor_days_by_day": {
    "2026-10-08": 96,
@@ -26654,6 +26655,20 @@
     "count": 2
    }
   ],
+  "/ar/districts/al-rayan": [
+   {
+    "name": "Google",
+    "count": 5
+   },
+   {
+    "name": "(direct or unknown)",
+    "count": 3
+   },
+   {
+    "name": "chatgpt.com",
+    "count": 3
+   }
+  ],
   "/ar/rules": [
    {
     "name": "www.bing.com",
@@ -26764,20 +26779,6 @@
    {
     "name": "(direct or unknown)",
     "count": 1
-   }
-  ],
-  "/ar/districts/al-rayan": [
-   {
-    "name": "Google",
-    "count": 5
-   },
-   {
-    "name": "(direct or unknown)",
-    "count": 3
-   },
-   {
-    "name": "chatgpt.com",
-    "count": 2
    }
   ],
   "/districts/al-qadisiyah": [
@@ -27410,11 +27411,11 @@
     "count": 5
    },
    {
-    "path": "/ar/districts/al-sahafah",
+    "path": "/ar/districts/al-rayan",
     "count": 5
    },
    {
-    "path": "/ar/districts/al-rayan",
+    "path": "/ar/districts/al-sahafah",
     "count": 5
    },
    {
@@ -27568,6 +27569,10 @@
     "count": 3
    },
    {
+    "path": "/ar/districts/al-rayan",
+    "count": 3
+   },
+   {
     "path": "/ar/districts/al-mansurah",
     "count": 3
    },
@@ -27589,10 +27594,6 @@
    },
    {
     "path": "/ar/districts/al-aqeeq",
-    "count": 2
-   },
-   {
-    "path": "/ar/districts/al-rayan",
     "count": 2
    },
    {
@@ -28236,7 +28237,7 @@
   {
    "id": "chatgpt.com",
    "name": "chatgpt.com",
-   "count": 415,
+   "count": 417,
    "ref_scheme": "c"
   },
   {
@@ -28531,7 +28532,7 @@
   {
    "id": "ara",
    "name": "Arabic",
-   "count": 1380
+   "count": 1381
   },
   {
    "id": "(unknown)",
@@ -28546,7 +28547,7 @@
   {
    "id": "fra",
    "name": "French",
-   "count": 21
+   "count": 22
   },
   {
    "id": "ind",
@@ -28613,7 +28614,7 @@
   {
    "id": "SA",
    "name": "Saudi Arabia",
-   "count": 4130
+   "count": 4132
   },
   {
    "id": "US",
@@ -28865,7 +28866,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 3899
+   "count": 3901
   },
   {
    "id": "tablet",
@@ -28897,7 +28898,7 @@
   {
    "id": "Safari",
    "name": "Safari",
-   "count": 2137
+   "count": 2139
   },
   {
    "name": "",
@@ -28913,7 +28914,7 @@
   {
    "id": "iOS",
    "name": "iOS",
-   "count": 2127
+   "count": 2129
   },
   {
    "id": "Android",
