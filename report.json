@@ -1,11 +1,11 @@
 {
  "host": "riyadhmetro.fyi",
- "generated": "2026-12-05",
+ "generated": "2026-12-06",
  "gsc_period": [
-  "2026-11-07",
-  "2026-12-05"
+  "2026-11-08",
+  "2026-12-06"
  ],
- "index_checked": "2026-12-05T09:11:25Z",
+ "index_checked": "2026-12-06T08:55:44Z",
  "low_ctr_queries": [
   {
    "query": "خريطة مترو الرياض",
@@ -72,19 +72,19 @@
    "lost_clicks": 1.68
   },
   {
+   "query": "محطات المسار البرتقالي",
+   "impressions": 6,
+   "clicks": 0,
+   "position": 1,
+   "page": "/ar/lines/orange-line/",
+   "lost_clicks": 1.68
+  },
+  {
    "query": "أقرب محطة مترو",
    "impressions": 5,
    "clicks": 0,
    "position": 1,
    "page": "/ar/nearest-station/",
-   "lost_clicks": 1.4
-  },
-  {
-   "query": "محطات المسار البرتقالي",
-   "impressions": 5,
-   "clicks": 0,
-   "position": 1,
-   "page": "/ar/lines/orange-line/",
    "lost_clicks": 1.4
   },
   {
@@ -224,12 +224,6 @@
    "page": "/stations/granada/"
   },
   {
-   "query": "riyadh metro map pdf",
-   "impressions": 6,
-   "position": 11.8,
-   "page": "/"
-  },
-  {
    "query": "riyadh railway station location",
    "impressions": 6,
    "position": 14,
@@ -254,6 +248,12 @@
    "page": "/districts/al-rawdah/"
   },
   {
+   "query": "riyadh metro map pdf",
+   "impressions": 4,
+   "position": 17.2,
+   "page": "/"
+  },
+  {
    "query": "king saud medical city shumaisi",
    "impressions": 3,
    "position": 12,
@@ -263,8 +263,8 @@
  "pages_no_clicks": [
   {
    "page": "/",
-   "impressions": 417,
-   "position": 36.3
+   "impressions": 435,
+   "position": 38.7
   },
   {
    "page": "/ar/timings/",
@@ -278,8 +278,8 @@
   },
   {
    "page": "/stations/",
-   "impressions": 129,
-   "position": 16.5
+   "impressions": 130,
+   "position": 16.4
   },
   {
    "page": "/destinations/al-batha/",
@@ -288,7 +288,7 @@
   },
   {
    "page": "/lines/blue-line/",
-   "impressions": 95,
+   "impressions": 96,
    "position": 6.8
   },
   {
@@ -328,8 +328,8 @@
   },
   {
    "page": "/ar/routes/kafd-to-kingdom-centre/",
-   "impressions": 44,
-   "position": 5.6
+   "impressions": 43,
+   "position": 5.7
   },
   {
    "page": "/ar/stations/king-fahad-stadium/",
@@ -445,15 +445,15 @@
   }
  },
  "request_today": [
-  "https://riyadhmetro.fyi/ar/districts/al-salam/"
+  "https://riyadhmetro.fyi/ar/districts/al-sinaiyah/"
  ],
  "languages": {
   "en": {
-   "impressions": 1012,
+   "impressions": 1024,
    "clicks": 5
   },
   "ar": {
-   "impressions": 1215,
+   "impressions": 1220,
    "clicks": 9
   }
  },
@@ -476,7 +476,7 @@
   "https://riyadhmetro.fyi/ar/districts/al-farooq/": "2026-12-04",
   "https://riyadhmetro.fyi/ar/districts/al-marqab/": "2026-12-04",
   "https://riyadhmetro.fyi/ar/districts/al-salam/": "2026-12-05",
-  "https://riyadhmetro.fyi/ar/districts/al-sinaiyah/": "2026-11-22",
+  "https://riyadhmetro.fyi/ar/districts/al-sinaiyah/": "2026-12-06",
   "https://riyadhmetro.fyi/ar/districts/king-abdullah/": "2026-11-23",
   "https://riyadhmetro.fyi/ar/districts/olaishah/": "2026-11-23",
   "https://riyadhmetro.fyi/ar/districts/al-wizarat/": "2026-11-26",

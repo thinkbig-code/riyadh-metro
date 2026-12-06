@@ -1,6 +1,6 @@
 # Search opportunities: riyadhmetro.fyi
 
-Updated 2026-12-05. Search data 2026-11-07 to 2026-12-05 (about 2 days behind). Index statuses checked up to 2026-12-05.
+Updated 2026-12-06. Search data 2026-11-08 to 2026-12-06 (about 2 days behind). Index statuses checked up to 2026-12-06.
 
 ## 1. Fewer clicks than the position should bring
 Improve the title or description of the page, or the page itself.
@@ -15,8 +15,8 @@ Improve the title or description of the page, or the page itself.
 | اقرب محطه مترو | 35 | 0 | 4.5 | /ar/nearest-station/ |
 | جدول مترو الرياض | 6 | 0 | 1.0 | /ar/lines/ |
 | صوره المترو | 6 | 0 | 1.0 | /ar/map/ |
+| محطات المسار البرتقالي | 6 | 0 | 1.0 | /ar/lines/orange-line/ |
 | أقرب محطة مترو | 5 | 0 | 1.0 | /ar/nearest-station/ |
-| محطات المسار البرتقالي | 5 | 0 | 1.0 | /ar/lines/orange-line/ |
 | مسارات المترو | 5 | 0 | 1.0 | /ar/map/ |
 | اقرب محطة | 24 | 0 | 5.0 | /ar/nearest-station/ |
 | riyadh metro map 2026 | 4 | 0 | 1.0 | / |
@@ -41,23 +41,23 @@ Improve the title or description of the page, or the page itself.
 | riyadh metro | 7 | 15.6 | /fr.html |
 | sultana metro station | 7 | 19.1 | /districts/sultanah/ |
 | granada metro station riyadh | 6 | 17.7 | /stations/granada/ |
-| riyadh metro map pdf | 6 | 11.8 | / |
 | riyadh railway station location | 6 | 14.0 | /destinations/riyadh-railway-station/ |
 | محطة قصر الحكم | 6 | 11.0 | /ar/stations/qasr-al-hokm/ |
 | qasr al hokm metro station | 5 | 11.4 | /stations/qasr-al-hokm/ |
 | rawdah traffic department | 4 | 13.8 | /districts/al-rawdah/ |
+| riyadh metro map pdf | 4 | 17.2 | / |
 | king saud medical city shumaisi | 3 | 12.0 | /destinations/king-saud-medical-city/ |
 
 ## 3. Pages seen but never clicked
 
 | Page | Impr. | Pos. |
 |---|---|---|
-| / | 417 | 36.3 |
+| / | 435 | 38.7 |
 | /ar/timings/ | 245 | 8.3 |
 | /timings/ | 167 | 6.2 |
-| /stations/ | 129 | 16.5 |
+| /stations/ | 130 | 16.4 |
 | /destinations/al-batha/ | 116 | 6.3 |
-| /lines/blue-line/ | 95 | 6.8 |
+| /lines/blue-line/ | 96 | 6.8 |
 | /ar/districts/ | 84 | 8.4 |
 | /ar/destinations/sahara-mall/ | 59 | 5.5 |
 | /ar/destinations/king-fahad-medical-city/ | 56 | 5.9 |
@@ -65,7 +65,7 @@ Improve the title or description of the page, or the page itself.
 | /ar/destinations/al-faisaliah-tower/ | 53 | 4.8 |
 | /stations/stc/ | 52 | 9.5 |
 | /ar/districts/al-aqeeq/ | 45 | 7.0 |
-| /ar/routes/kafd-to-kingdom-centre/ | 44 | 5.6 |
+| /ar/routes/kafd-to-kingdom-centre/ | 43 | 5.7 |
 | /ar/stations/king-fahad-stadium/ | 43 | 6.7 |
 
 ## 4. Index
@@ -97,12 +97,12 @@ Improve the title or description of the page, or the page itself.
 Request indexing by hand today (Search Console, URL inspection; skip any that already show as indexed):
 
 ```
-https://riyadhmetro.fyi/ar/districts/al-salam/
+https://riyadhmetro.fyi/ar/districts/al-sinaiyah/
 ```
 
 ## 5. English and Arabic searches
 
 | | Impressions | Clicks |
 |---|---|---|
-| English (top queries) | 1012 | 5 |
-| Arabic (top queries) | 1215 | 9 |
+| English (top queries) | 1024 | 5 |
+| Arabic (top queries) | 1220 | 9 |
