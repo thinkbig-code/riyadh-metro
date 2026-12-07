@@ -1,6 +1,6 @@
 # Search opportunities: riyadhmetro.fyi
 
-Updated 2026-12-06. Search data 2026-11-08 to 2026-12-06 (about 2 days behind). Index statuses checked up to 2026-12-06.
+Updated 2026-12-07. Search data 2026-11-09 to 2026-12-07 (about 2 days behind). Index statuses checked up to 2026-12-07.
 
 ## 1. Fewer clicks than the position should bring
 Improve the title or description of the page, or the page itself.
@@ -10,33 +10,34 @@ Improve the title or description of the page, or the page itself.
 | خريطة مترو الرياض | 36 | 1 | 1.3 | /ar/map/ |
 | اقرب محطه | 129 | 0 | 6.8 | /ar/nearest-station/ |
 | اقرب محطه من موقعي | 101 | 0 | 7.3 | /ar/nearest-station/ |
-| خريطة المترو | 57 | 0 | 4.9 | /ar/map/ |
 | riyadh metro station | sab | 10 | 0 | 1.0 | /lines/blue-line/ |
-| اقرب محطه مترو | 35 | 0 | 4.5 | /ar/nearest-station/ |
+| خريطة المترو | 53 | 0 | 5.2 | /ar/map/ |
+| اقرب محطه مترو | 36 | 0 | 4.5 | /ar/nearest-station/ |
 | جدول مترو الرياض | 6 | 0 | 1.0 | /ar/lines/ |
 | صوره المترو | 6 | 0 | 1.0 | /ar/map/ |
 | محطات المسار البرتقالي | 6 | 0 | 1.0 | /ar/lines/orange-line/ |
 | أقرب محطة مترو | 5 | 0 | 1.0 | /ar/nearest-station/ |
-| مسارات المترو | 5 | 0 | 1.0 | /ar/map/ |
+| مسارات المترو | 5 | 0 | 1.0 | / |
 | اقرب محطة | 24 | 0 | 5.0 | /ar/nearest-station/ |
 | riyadh metro map 2026 | 4 | 0 | 1.0 | / |
 | خريطه مترو الرياض | 4 | 0 | 1.0 | /ar/map/ |
 | batha metro station | 14 | 0 | 4.1 | /destinations/al-batha/ |
+| map | 3 | 0 | 1.0 | /map/ |
 | اقرب محطه مترو لموقعي | 3 | 0 | 1.0 | /ar/nearest-station/ |
 | ترتيب محطات المسار البرتقالي | 3 | 0 | 1.0 | /ar/lines/orange-line/ |
 | خريطه المترو | 3 | 0 | 1.3 | /ar/map/ |
 | خط المترو الازرق | 3 | 0 | 1.0 | /ar/lines/ |
-| محطه سلطانه مترو الرياض | 3 | 0 | 1.0 | /stations/sultanah/ |
 
 ## 2. Just below page 1 (positions 11-20)
 
 | Query | Impr. | Pos. | Page |
 |---|---|---|---|
-| منتزة مناخ الملك عبدالعزيز | 14 | 11.4 | /ar/destinations/king-abdulaziz-manakh-park/ |
+| منتزة مناخ الملك عبدالعزيز | 14 | 11.4 | / |
 | al murabba metro station | 13 | 13.7 | /stations/al-muorabba/ |
 | al murooj metro station | 11 | 16.2 | /stations/al-murooj/ |
 | national museum metro station | 11 | 11.6 | /destinations/national-museum/ |
 | محطة مركز النقل العام | 10 | 12.1 | /ar/destinations/transportation-center/ |
+| al batha metro station | 9 | 11.3 | /destinations/al-batha/ |
 | riyadh metro station map | 9 | 10.6 | / |
 | riyadh metro | 7 | 15.6 | /fr.html |
 | sultana metro station | 7 | 19.1 | /districts/sultanah/ |
@@ -46,24 +47,23 @@ Improve the title or description of the page, or the page itself.
 | qasr al hokm metro station | 5 | 11.4 | /stations/qasr-al-hokm/ |
 | rawdah traffic department | 4 | 13.8 | /districts/al-rawdah/ |
 | riyadh metro map pdf | 4 | 17.2 | / |
-| king saud medical city shumaisi | 3 | 12.0 | /destinations/king-saud-medical-city/ |
 
 ## 3. Pages seen but never clicked
 
 | Page | Impr. | Pos. |
 |---|---|---|
-| / | 435 | 38.7 |
+| / | 442 | 39.2 |
 | /ar/timings/ | 245 | 8.3 |
 | /timings/ | 167 | 6.2 |
-| /stations/ | 130 | 16.4 |
-| /destinations/al-batha/ | 116 | 6.3 |
+| /stations/ | 135 | 17.9 |
+| /destinations/al-batha/ | 115 | 5.9 |
 | /lines/blue-line/ | 96 | 6.8 |
-| /ar/districts/ | 84 | 8.4 |
+| /ar/districts/ | 83 | 8.4 |
 | /ar/destinations/sahara-mall/ | 59 | 5.5 |
 | /ar/destinations/king-fahad-medical-city/ | 56 | 5.9 |
 | /ar/lines/blue-line/ | 56 | 7.6 |
 | /ar/destinations/al-faisaliah-tower/ | 53 | 4.8 |
-| /stations/stc/ | 52 | 9.5 |
+| /stations/stc/ | 53 | 11.0 |
 | /ar/districts/al-aqeeq/ | 45 | 7.0 |
 | /ar/routes/kafd-to-kingdom-centre/ | 43 | 5.7 |
 | /ar/stations/king-fahad-stadium/ | 43 | 6.7 |
@@ -97,12 +97,14 @@ Improve the title or description of the page, or the page itself.
 Request indexing by hand today (Search Console, URL inspection; skip any that already show as indexed):
 
 ```
-https://riyadhmetro.fyi/ar/districts/al-sinaiyah/
+https://riyadhmetro.fyi/destinations/al-fouta-garden/
+https://riyadhmetro.fyi/ar/districts/king-abdullah/
+https://riyadhmetro.fyi/ar/districts/olaishah/
 ```
 
 ## 5. English and Arabic searches
 
 | | Impressions | Clicks |
 |---|---|---|
-| English (top queries) | 1024 | 5 |
-| Arabic (top queries) | 1220 | 9 |
+| English (top queries) | 1035 | 5 |
+| Arabic (top queries) | 1219 | 9 |

@@ -1,12 +1,12 @@
 {
  "site": "https://riyadhmetro.goatcounter.com",
- "generated": "2026-12-07T00:40:42Z",
+ "generated": "2026-12-07T09:54:03Z",
  "start": "2025-12-07",
  "end": "2026-12-08",
  "total": {
-  "total": 4954,
-  "total_events": 1985,
-  "total_utc": 4954,
+  "total": 4957,
+  "total_events": 1986,
+  "total_utc": 4957,
   "stats": [
    {
     "day": "2025-12-07",
@@ -10819,7 +10819,7 @@
      1
     ],
     "daily": 13,
-    "monthly": 159
+    "monthly": 162
    },
    {
     "day": "2026-12-02",
@@ -10970,7 +10970,7 @@
      7
     ],
     "daily": 30,
-    "weekly": 30
+    "weekly": 33
    },
    {
     "day": "2026-12-07",
@@ -10982,13 +10982,13 @@
      0,
      0,
      0,
+     1,
+     1,
      0,
      0,
      0,
      0,
-     0,
-     0,
-     0,
+     1,
      0,
      0,
      0,
@@ -11000,7 +11000,7 @@
      0,
      0
     ],
-    "daily": 0
+    "daily": 3
    },
    {
     "day": "2026-12-08",
@@ -11113,7 +11113,7 @@
    "path_id": 110432364,
    "title": "en",
    "event": true,
-   "count": 665,
+   "count": 666,
    "daily": {
     "2026-10-08": 96,
     "2026-10-09": 47,
@@ -11171,7 +11171,8 @@
     "2026-12-03": 3,
     "2026-12-04": 2,
     "2026-12-05": 1,
-    "2026-12-06": 1
+    "2026-12-06": 1,
+    "2026-12-07": 1
    }
   },
   {
@@ -14197,6 +14198,18 @@
    }
   },
   {
+   "path": "/ar/stations/al-murooj",
+   "path_id": 119212248,
+   "title": "محطة المروج، مترو الرياض: المسار الأزرق (رقم 4)",
+   "event": false,
+   "count": 3,
+   "daily": {
+    "2026-11-05": 1,
+    "2026-11-12": 1,
+    "2026-12-07": 1
+   }
+  },
+  {
    "path": "/destinations/al-suwaidi-park",
    "path_id": 118324925,
    "title": "Al Suwaidi Park Metro Station: Sultanah (Orange Line)",
@@ -15544,17 +15557,6 @@
    }
   },
   {
-   "path": "/ar/stations/al-murooj",
-   "path_id": 119212248,
-   "title": "محطة المروج، مترو الرياض: المسار الأزرق (رقم 4)",
-   "event": false,
-   "count": 2,
-   "daily": {
-    "2026-11-05": 1,
-    "2026-11-12": 1
-   }
-  },
-  {
    "path": "/ar/districts/manfuhah",
    "path_id": 118321970,
    "title": "أقرب محطة مترو لحي منفوحة في الرياض: محطة منفوحة (داخل الحي)",
@@ -15956,6 +15958,17 @@
    "daily": {
     "2026-10-26": 1,
     "2026-11-25": 1
+   }
+  },
+  {
+   "path": "/ar/routes/riyadh-airport-to-al-batha",
+   "path_id": 115310771,
+   "title": "من مطار الرياض إلى البطحاء بالمترو: الوقت والسعر والخطوات",
+   "event": false,
+   "count": 2,
+   "daily": {
+    "2026-10-26": 1,
+    "2026-12-07": 1
    }
   },
   {
@@ -19698,16 +19711,6 @@
    "path_id": 115381111,
    "title": "ar|search|ok",
    "event": true,
-   "count": 1,
-   "daily": {
-    "2026-10-26": 1
-   }
-  },
-  {
-   "path": "/ar/routes/riyadh-airport-to-al-batha",
-   "path_id": 115310771,
-   "title": "من مطار الرياض إلى البطحاء بالمترو: الوقت والسعر والخطوات",
-   "event": false,
    "count": 1,
    "daily": {
     "2026-10-26": 1
@@ -25606,9 +25609,9 @@
  ],
  "summary": {
   "_about": "visits = page loads only (events excluded; GoatCounter's own total adds them). visitor_days = visit/new + visit/return, one per browser per day, counted since the visit events exist; only the map page sends them, so people who opened just a station or district page are not in it. events_total = actions inside the map.",
-  "visits": 2969,
-  "events_total": 1985,
-  "goatcounter_total_with_events": 4954,
+  "visits": 2971,
+  "events_total": 1986,
+  "goatcounter_total_with_events": 4957,
   "page_loads_by_day": {
    "2026-10-02": 2,
    "2026-10-03": 9,
@@ -25675,7 +25678,8 @@
    "2026-12-03": 30,
    "2026-12-04": 19,
    "2026-12-05": 20,
-   "2026-12-06": 29
+   "2026-12-06": 29,
+   "2026-12-07": 2
   },
   "visitor_days_by_day": {
    "2026-10-08": 96,
@@ -25736,9 +25740,10 @@
    "2026-12-03": 4,
    "2026-12-04": 2,
    "2026-12-05": 1,
-   "2026-12-06": 1
+   "2026-12-06": 1,
+   "2026-12-07": 1
   },
-  "visitor_days": 790,
+  "visitor_days": 791,
   "return_rate": 0.158,
   "routes": 525,
   "routes_not_found": 0,
@@ -25879,7 +25884,7 @@
    "outside": 3
   },
   "visitors_new_return": {
-   "new": 665,
+   "new": 666,
    "return": 125
   },
   "top_routes": [
@@ -28276,7 +28281,7 @@
  "toprefs": [
   {
    "name": "",
-   "count": 2199,
+   "count": 2201,
    "ref_scheme": "o"
   },
   {
@@ -28288,7 +28293,7 @@
   {
    "id": "chatgpt.com",
    "name": "chatgpt.com",
-   "count": 421,
+   "count": 422,
    "ref_scheme": "c"
   },
   {
@@ -28578,12 +28583,12 @@
   {
    "id": "eng",
    "name": "English",
-   "count": 3434
+   "count": 3435
   },
   {
    "id": "ara",
    "name": "Arabic",
-   "count": 1385
+   "count": 1387
   },
   {
    "id": "(unknown)",
@@ -28665,7 +28670,7 @@
   {
    "id": "SA",
    "name": "Saudi Arabia",
-   "count": 4151
+   "count": 4154
   },
   {
    "id": "US",
@@ -28917,7 +28922,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 3910
+   "count": 3913
   },
   {
    "id": "tablet",
@@ -28949,7 +28954,7 @@
   {
    "id": "Safari",
    "name": "Safari",
-   "count": 2143
+   "count": 2146
   },
   {
    "name": "",
@@ -28965,7 +28970,7 @@
   {
    "id": "iOS",
    "name": "iOS",
-   "count": 2133
+   "count": 2136
   },
   {
    "id": "Android",

@@ -1,12 +1,12 @@
 {
  "site": "https://riyadhmetro.goatcounter.com",
- "generated": "2026-12-07T00:39:40Z",
+ "generated": "2026-12-07T09:52:42Z",
  "start": "2026-11-07",
  "end": "2026-12-08",
  "total": {
-  "total": 1049,
-  "total_events": 233,
-  "total_utc": 1048,
+  "total": 1052,
+  "total_events": 234,
+  "total_utc": 1051,
   "stats": [
    {
     "day": "2026-11-07",
@@ -762,7 +762,7 @@
      1
     ],
     "daily": 13,
-    "monthly": 159
+    "monthly": 162
    },
    {
     "day": "2026-12-02",
@@ -883,7 +883,7 @@
      7
     ],
     "daily": 24,
-    "weekly": 54
+    "weekly": 57
    },
    {
     "day": "2026-12-06",
@@ -925,13 +925,13 @@
      0,
      0,
      0,
+     1,
+     1,
      0,
      0,
      0,
      0,
-     0,
-     0,
-     0,
+     1,
      0,
      0,
      0,
@@ -943,7 +943,7 @@
      0,
      0
     ],
-    "daily": 0
+    "daily": 3
    },
    {
     "day": "2026-12-08",
@@ -1020,7 +1020,7 @@
    "path_id": 110432364,
    "title": "en",
    "event": true,
-   "count": 75,
+   "count": 76,
    "daily": {
     "2026-11-08": 5,
     "2026-11-09": 3,
@@ -1048,7 +1048,8 @@
     "2026-12-03": 3,
     "2026-12-04": 2,
     "2026-12-05": 1,
-    "2026-12-06": 1
+    "2026-12-06": 1,
+    "2026-12-07": 1
    }
   },
   {
@@ -2352,6 +2353,17 @@
    "daily": {
     "2026-11-08": 1,
     "2026-11-25": 1
+   }
+  },
+  {
+   "path": "/ar/stations/al-murooj",
+   "path_id": 119212248,
+   "title": "محطة المروج، مترو الرياض: المسار الأزرق (رقم 4)",
+   "event": false,
+   "count": 2,
+   "daily": {
+    "2026-11-12": 1,
+    "2026-12-07": 1
    }
   },
   {
@@ -4387,16 +4399,6 @@
    }
   },
   {
-   "path": "/ar/stations/al-murooj",
-   "path_id": 119212248,
-   "title": "محطة المروج، مترو الرياض: المسار الأزرق (رقم 4)",
-   "event": false,
-   "count": 1,
-   "daily": {
-    "2026-11-12": 1
-   }
-  },
-  {
    "path": "/ar/districts/manfuhah",
    "path_id": 118321970,
    "title": "أقرب محطة مترو لحي منفوحة في الرياض: محطة منفوحة (داخل الحي)",
@@ -4684,6 +4686,16 @@
    "count": 1,
    "daily": {
     "2026-11-25": 1
+   }
+  },
+  {
+   "path": "/ar/routes/riyadh-airport-to-al-batha",
+   "path_id": 115310771,
+   "title": "من مطار الرياض إلى البطحاء بالمترو: الوقت والسعر والخطوات",
+   "event": false,
+   "count": 1,
+   "daily": {
+    "2026-12-07": 1
    }
   },
   {
@@ -5599,9 +5611,9 @@
  ],
  "summary": {
   "_about": "visits = page loads only (events excluded; GoatCounter's own total adds them). visitor_days = visit/new + visit/return, one per browser per day, counted since the visit events exist; only the map page sends them, so people who opened just a station or district page are not in it. events_total = actions inside the map.",
-  "visits": 816,
-  "events_total": 233,
-  "goatcounter_total_with_events": 1049,
+  "visits": 818,
+  "events_total": 234,
+  "goatcounter_total_with_events": 1052,
   "page_loads_by_day": {
    "2026-11-07": 13,
    "2026-11-08": 24,
@@ -5632,7 +5644,8 @@
    "2026-12-03": 30,
    "2026-12-04": 19,
    "2026-12-05": 20,
-   "2026-12-06": 29
+   "2026-12-06": 29,
+   "2026-12-07": 2
   },
   "visitor_days_by_day": {
    "2026-11-07": 1,
@@ -5663,10 +5676,11 @@
    "2026-12-03": 4,
    "2026-12-04": 2,
    "2026-12-05": 1,
-   "2026-12-06": 1
+   "2026-12-06": 1,
+   "2026-12-07": 1
   },
-  "visitor_days": 105,
-  "return_rate": 0.286,
+  "visitor_days": 106,
+  "return_rate": 0.283,
   "routes": 60,
   "routes_not_found": 0,
   "routes_per_visit": 0.07,
@@ -5710,7 +5724,7 @@
    "ok": 2
   },
   "visitors_new_return": {
-   "new": 75,
+   "new": 76,
    "return": 30
   },
   "top_routes": [
@@ -7451,13 +7465,13 @@
  "toprefs": [
   {
    "name": "",
-   "count": 351,
+   "count": 353,
    "ref_scheme": "o"
   },
   {
    "id": "chatgpt.com",
    "name": "chatgpt.com",
-   "count": 226,
+   "count": 227,
    "ref_scheme": "c"
   },
   {
@@ -7735,12 +7749,12 @@
   {
    "id": "eng",
    "name": "English",
-   "count": 668
+   "count": 669
   },
   {
    "id": "ara",
    "name": "Arabic",
-   "count": 359
+   "count": 361
   },
   {
    "id": "rus",
@@ -7782,7 +7796,7 @@
   {
    "id": "SA",
    "name": "Saudi Arabia",
-   "count": 860
+   "count": 863
   },
   {
    "id": "US",
@@ -7979,7 +7993,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 748
+   "count": 751
   },
   {
    "id": "tablet",
@@ -8011,7 +8025,7 @@
   {
    "id": "Safari",
    "name": "Safari",
-   "count": 388
+   "count": 391
   },
   {
    "id": "Firefox",
@@ -8027,7 +8041,7 @@
   {
    "id": "iOS",
    "name": "iOS",
-   "count": 395
+   "count": 398
   },
   {
    "id": "Android",

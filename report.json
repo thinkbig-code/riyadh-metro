@@ -1,11 +1,11 @@
 {
  "host": "riyadhmetro.fyi",
- "generated": "2026-12-06",
+ "generated": "2026-12-07",
  "gsc_period": [
-  "2026-11-08",
-  "2026-12-06"
+  "2026-11-09",
+  "2026-12-07"
  ],
- "index_checked": "2026-12-06T08:55:44Z",
+ "index_checked": "2026-12-07T09:56:05Z",
  "low_ctr_queries": [
   {
    "query": "خريطة مترو الرياض",
@@ -32,14 +32,6 @@
    "lost_clicks": 3.03
   },
   {
-   "query": "خريطة المترو",
-   "impressions": 57,
-   "clicks": 0,
-   "position": 4.9,
-   "page": "/ar/map/",
-   "lost_clicks": 2.85
-  },
-  {
    "query": "riyadh metro station | sab",
    "impressions": 10,
    "clicks": 0,
@@ -48,12 +40,20 @@
    "lost_clicks": 2.8
   },
   {
+   "query": "خريطة المترو",
+   "impressions": 53,
+   "clicks": 0,
+   "position": 5.2,
+   "page": "/ar/map/",
+   "lost_clicks": 2.65
+  },
+  {
    "query": "اقرب محطه مترو",
-   "impressions": 35,
+   "impressions": 36,
    "clicks": 0,
    "position": 4.5,
    "page": "/ar/nearest-station/",
-   "lost_clicks": 2.45
+   "lost_clicks": 2.52
   },
   {
    "query": "جدول مترو الرياض",
@@ -92,7 +92,7 @@
    "impressions": 5,
    "clicks": 0,
    "position": 1,
-   "page": "/ar/map/",
+   "page": "/",
    "lost_clicks": 1.4
   },
   {
@@ -128,6 +128,14 @@
    "lost_clicks": 0.98
   },
   {
+   "query": "map",
+   "impressions": 3,
+   "clicks": 0,
+   "position": 1,
+   "page": "/map/",
+   "lost_clicks": 0.84
+  },
+  {
    "query": "اقرب محطه مترو لموقعي",
    "impressions": 3,
    "clicks": 0,
@@ -158,14 +166,6 @@
    "position": 1,
    "page": "/ar/lines/",
    "lost_clicks": 0.84
-  },
-  {
-   "query": "محطه سلطانه مترو الرياض",
-   "impressions": 3,
-   "clicks": 0,
-   "position": 1,
-   "page": "/stations/sultanah/",
-   "lost_clicks": 0.84
   }
  ],
  "near_page_one": [
@@ -173,7 +173,7 @@
    "query": "منتزة مناخ الملك عبدالعزيز",
    "impressions": 14,
    "position": 11.4,
-   "page": "/ar/destinations/king-abdulaziz-manakh-park/"
+   "page": "/"
   },
   {
    "query": "al murabba metro station",
@@ -198,6 +198,12 @@
    "impressions": 10,
    "position": 12.1,
    "page": "/ar/destinations/transportation-center/"
+  },
+  {
+   "query": "al batha metro station",
+   "impressions": 9,
+   "position": 11.3,
+   "page": "/destinations/al-batha/"
   },
   {
    "query": "riyadh metro station map",
@@ -252,19 +258,13 @@
    "impressions": 4,
    "position": 17.2,
    "page": "/"
-  },
-  {
-   "query": "king saud medical city shumaisi",
-   "impressions": 3,
-   "position": 12,
-   "page": "/destinations/king-saud-medical-city/"
   }
  ],
  "pages_no_clicks": [
   {
    "page": "/",
-   "impressions": 435,
-   "position": 38.7
+   "impressions": 442,
+   "position": 39.2
   },
   {
    "page": "/ar/timings/",
@@ -278,13 +278,13 @@
   },
   {
    "page": "/stations/",
-   "impressions": 130,
-   "position": 16.4
+   "impressions": 135,
+   "position": 17.9
   },
   {
    "page": "/destinations/al-batha/",
-   "impressions": 116,
-   "position": 6.3
+   "impressions": 115,
+   "position": 5.9
   },
   {
    "page": "/lines/blue-line/",
@@ -293,7 +293,7 @@
   },
   {
    "page": "/ar/districts/",
-   "impressions": 84,
+   "impressions": 83,
    "position": 8.4
   },
   {
@@ -318,8 +318,8 @@
   },
   {
    "page": "/stations/stc/",
-   "impressions": 52,
-   "position": 9.5
+   "impressions": 53,
+   "position": 11.0
   },
   {
    "page": "/ar/districts/al-aqeeq/",
@@ -445,20 +445,22 @@
   }
  },
  "request_today": [
-  "https://riyadhmetro.fyi/ar/districts/al-sinaiyah/"
+  "https://riyadhmetro.fyi/destinations/al-fouta-garden/",
+  "https://riyadhmetro.fyi/ar/districts/king-abdullah/",
+  "https://riyadhmetro.fyi/ar/districts/olaishah/"
  ],
  "languages": {
   "en": {
-   "impressions": 1024,
+   "impressions": 1035,
    "clicks": 5
   },
   "ar": {
-   "impressions": 1220,
+   "impressions": 1219,
    "clicks": 9
   }
  },
  "suggested_history": {
-  "https://riyadhmetro.fyi/destinations/al-fouta-garden/": "2026-11-23",
+  "https://riyadhmetro.fyi/destinations/al-fouta-garden/": "2026-12-07",
   "https://riyadhmetro.fyi/destinations/shola-mall/": "2026-11-12",
   "https://riyadhmetro.fyi/ar/stations/ad-douh/": "2026-11-28",
   "https://riyadhmetro.fyi/stations/khurais-road/": "2026-11-29",
@@ -477,8 +479,8 @@
   "https://riyadhmetro.fyi/ar/districts/al-marqab/": "2026-12-04",
   "https://riyadhmetro.fyi/ar/districts/al-salam/": "2026-12-05",
   "https://riyadhmetro.fyi/ar/districts/al-sinaiyah/": "2026-12-06",
-  "https://riyadhmetro.fyi/ar/districts/king-abdullah/": "2026-11-23",
-  "https://riyadhmetro.fyi/ar/districts/olaishah/": "2026-11-23",
+  "https://riyadhmetro.fyi/ar/districts/king-abdullah/": "2026-12-07",
+  "https://riyadhmetro.fyi/ar/districts/olaishah/": "2026-12-07",
   "https://riyadhmetro.fyi/ar/districts/al-wizarat/": "2026-11-26",
   "https://riyadhmetro.fyi/ar/districts/al-wusayta/": "2026-11-26",
   "https://riyadhmetro.fyi/ar/districts/ar-rabie/": "2026-12-02",
