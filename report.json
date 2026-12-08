@@ -1,11 +1,11 @@
 {
  "host": "riyadhmetro.fyi",
- "generated": "2026-12-07",
+ "generated": "2026-12-08",
  "gsc_period": [
-  "2026-11-09",
-  "2026-12-07"
+  "2026-11-10",
+  "2026-12-08"
  ],
- "index_checked": "2026-12-07T09:56:05Z",
+ "index_checked": "2026-12-08T11:53:19Z",
  "low_ctr_queries": [
   {
    "query": "خريطة مترو الرياض",
@@ -41,11 +41,11 @@
   },
   {
    "query": "خريطة المترو",
-   "impressions": 53,
+   "impressions": 54,
    "clicks": 0,
-   "position": 5.2,
+   "position": 5.1,
    "page": "/ar/map/",
-   "lost_clicks": 2.65
+   "lost_clicks": 2.7
   },
   {
    "query": "اقرب محطه مترو",
@@ -254,17 +254,17 @@
    "page": "/districts/al-rawdah/"
   },
   {
-   "query": "riyadh metro map pdf",
-   "impressions": 4,
-   "position": 17.2,
-   "page": "/"
+   "query": "king saud medical city shumaisi",
+   "impressions": 3,
+   "position": 12,
+   "page": "/destinations/king-saud-medical-city/"
   }
  ],
  "pages_no_clicks": [
   {
    "page": "/",
-   "impressions": 442,
-   "position": 39.2
+   "impressions": 444,
+   "position": 39.5
   },
   {
    "page": "/ar/timings/",
@@ -278,8 +278,8 @@
   },
   {
    "page": "/stations/",
-   "impressions": 135,
-   "position": 17.9
+   "impressions": 136,
+   "position": 18.4
   },
   {
    "page": "/destinations/al-batha/",
@@ -445,17 +445,15 @@
   }
  },
  "request_today": [
-  "https://riyadhmetro.fyi/destinations/al-fouta-garden/",
-  "https://riyadhmetro.fyi/ar/districts/king-abdullah/",
-  "https://riyadhmetro.fyi/ar/districts/olaishah/"
+  "https://riyadhmetro.fyi/ar/stations/city-centre-ishbiliyah/"
  ],
  "languages": {
   "en": {
-   "impressions": 1035,
+   "impressions": 1034,
    "clicks": 5
   },
   "ar": {
-   "impressions": 1219,
+   "impressions": 1221,
    "clicks": 9
   }
  },
@@ -484,7 +482,8 @@
   "https://riyadhmetro.fyi/ar/districts/al-wizarat/": "2026-11-26",
   "https://riyadhmetro.fyi/ar/districts/al-wusayta/": "2026-11-26",
   "https://riyadhmetro.fyi/ar/districts/ar-rabie/": "2026-12-02",
-  "https://riyadhmetro.fyi/ar/stations/al-muorabba/": "2026-12-02"
+  "https://riyadhmetro.fyi/ar/stations/al-muorabba/": "2026-12-02",
+  "https://riyadhmetro.fyi/ar/stations/city-centre-ishbiliyah/": "2026-12-08"
  },
  "_about": "Built by tools/gsc_report.py from gsc.json and gsc_index.json. Positions are averages over the period; lost_clicks = impressions x typical CTR for that position - clicks (a ranking aid, not a forecast)."
 }

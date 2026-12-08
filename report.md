@@ -1,6 +1,6 @@
 # Search opportunities: riyadhmetro.fyi
 
-Updated 2026-12-07. Search data 2026-11-09 to 2026-12-07 (about 2 days behind). Index statuses checked up to 2026-12-07.
+Updated 2026-12-08. Search data 2026-11-10 to 2026-12-08 (about 2 days behind). Index statuses checked up to 2026-12-08.
 
 ## 1. Fewer clicks than the position should bring
 Improve the title or description of the page, or the page itself.
@@ -11,7 +11,7 @@ Improve the title or description of the page, or the page itself.
 | اقرب محطه | 129 | 0 | 6.8 | /ar/nearest-station/ |
 | اقرب محطه من موقعي | 101 | 0 | 7.3 | /ar/nearest-station/ |
 | riyadh metro station | sab | 10 | 0 | 1.0 | /lines/blue-line/ |
-| خريطة المترو | 53 | 0 | 5.2 | /ar/map/ |
+| خريطة المترو | 54 | 0 | 5.1 | /ar/map/ |
 | اقرب محطه مترو | 36 | 0 | 4.5 | /ar/nearest-station/ |
 | جدول مترو الرياض | 6 | 0 | 1.0 | /ar/lines/ |
 | صوره المترو | 6 | 0 | 1.0 | /ar/map/ |
@@ -46,16 +46,16 @@ Improve the title or description of the page, or the page itself.
 | محطة قصر الحكم | 6 | 11.0 | /ar/stations/qasr-al-hokm/ |
 | qasr al hokm metro station | 5 | 11.4 | /stations/qasr-al-hokm/ |
 | rawdah traffic department | 4 | 13.8 | /districts/al-rawdah/ |
-| riyadh metro map pdf | 4 | 17.2 | / |
+| king saud medical city shumaisi | 3 | 12.0 | /destinations/king-saud-medical-city/ |
 
 ## 3. Pages seen but never clicked
 
 | Page | Impr. | Pos. |
 |---|---|---|
-| / | 442 | 39.2 |
+| / | 444 | 39.5 |
 | /ar/timings/ | 245 | 8.3 |
 | /timings/ | 167 | 6.2 |
-| /stations/ | 135 | 17.9 |
+| /stations/ | 136 | 18.4 |
 | /destinations/al-batha/ | 115 | 5.9 |
 | /lines/blue-line/ | 96 | 6.8 |
 | /ar/districts/ | 83 | 8.4 |
@@ -97,14 +97,12 @@ Improve the title or description of the page, or the page itself.
 Request indexing by hand today (Search Console, URL inspection; skip any that already show as indexed):
 
 ```
-https://riyadhmetro.fyi/destinations/al-fouta-garden/
-https://riyadhmetro.fyi/ar/districts/king-abdullah/
-https://riyadhmetro.fyi/ar/districts/olaishah/
+https://riyadhmetro.fyi/ar/stations/city-centre-ishbiliyah/
 ```
 
 ## 5. English and Arabic searches
 
 | | Impressions | Clicks |
 |---|---|---|
-| English (top queries) | 1035 | 5 |
-| Arabic (top queries) | 1219 | 9 |
+| English (top queries) | 1034 | 5 |
+| Arabic (top queries) | 1221 | 9 |
