@@ -1,20 +1,12 @@
 {
  "host": "riyadhmetro.fyi",
- "generated": "2026-12-09",
+ "generated": "2026-12-10",
  "gsc_period": [
-  "2026-11-11",
-  "2026-12-09"
+  "2026-11-12",
+  "2026-12-10"
  ],
- "index_checked": "2026-12-09T12:50:55Z",
+ "index_checked": "2026-12-10T15:25:28Z",
  "low_ctr_queries": [
-  {
-   "query": "خريطة مترو الرياض",
-   "impressions": 23,
-   "clicks": 1,
-   "position": 1.4,
-   "page": "/ar/map/",
-   "lost_clicks": 5.44
-  },
   {
    "query": "محطات المسار البرتقالي",
    "impressions": 9,
@@ -22,70 +14,6 @@
    "position": 1,
    "page": "/ar/lines/orange-line/",
    "lost_clicks": 2.52
-  },
-  {
-   "query": "اقرب محطه",
-   "impressions": 77,
-   "clicks": 0,
-   "position": 6.4,
-   "page": "/ar/nearest-station/",
-   "lost_clicks": 2.31
-  },
-  {
-   "query": "اقرب محطه مترو",
-   "impressions": 14,
-   "clicks": 0,
-   "position": 2.2,
-   "page": "/ar/nearest-station/",
-   "lost_clicks": 2.1
-  },
-  {
-   "query": "جدول مترو الرياض",
-   "impressions": 6,
-   "clicks": 0,
-   "position": 1,
-   "page": "/ar/lines/",
-   "lost_clicks": 1.68
-  },
-  {
-   "query": "صوره المترو",
-   "impressions": 6,
-   "clicks": 0,
-   "position": 1,
-   "page": "/ar/map/",
-   "lost_clicks": 1.68
-  },
-  {
-   "query": "خريطة المترو",
-   "impressions": 33,
-   "clicks": 0,
-   "position": 4.7,
-   "page": "/ar/map/",
-   "lost_clicks": 1.65
-  },
-  {
-   "query": "اقرب محطه من موقعي",
-   "impressions": 45,
-   "clicks": 0,
-   "position": 7.7,
-   "page": "/ar/nearest-station/",
-   "lost_clicks": 1.35
-  },
-  {
-   "query": "riyadh metro map 2026",
-   "impressions": 4,
-   "clicks": 0,
-   "position": 1,
-   "page": "/",
-   "lost_clicks": 1.12
-  },
-  {
-   "query": "خريطه مترو الرياض",
-   "impressions": 4,
-   "clicks": 0,
-   "position": 1,
-   "page": "/ar/map/",
-   "lost_clicks": 1.12
   },
   {
    "query": "map",
@@ -96,19 +24,11 @@
    "lost_clicks": 0.84
   },
   {
-   "query": "أقرب محطة مترو",
+   "query": "riyadh metro map 2026",
    "impressions": 3,
    "clicks": 0,
    "position": 1,
-   "page": "/ar/nearest-station/",
-   "lost_clicks": 0.84
-  },
-  {
-   "query": "ترتيب محطات المسار البرتقالي",
-   "impressions": 3,
-   "clicks": 0,
-   "position": 1,
-   "page": "/ar/lines/orange-line/",
+   "page": "/",
    "lost_clicks": 0.84
   },
   {
@@ -120,114 +40,56 @@
    "lost_clicks": 0.84
   },
   {
-   "query": "مسارات المترو",
-   "impressions": 3,
+   "query": "خريطة المترو",
+   "impressions": 14,
    "clicks": 0,
-   "position": 1,
+   "position": 7.6,
    "page": "/ar/map/",
-   "lost_clicks": 0.84
+   "lost_clicks": 0.42
   },
   {
-   "query": "المسار البرتقالي",
-   "impressions": 24,
+   "query": "riyadh metro map",
+   "impressions": 20,
    "clicks": 0,
-   "position": 8,
-   "page": "/ar/lines/orange-line/",
-   "lost_clicks": 0.72
+   "position": 18.1,
+   "page": "/map/",
+   "lost_clicks": 0.2
   },
   {
-   "query": "اقرب محطة",
-   "impressions": 10,
+   "query": "\"dar al uloom university\"",
+   "impressions": 6,
    "clicks": 0,
-   "position": 3.8,
-   "page": "/ar/nearest-station/",
-   "lost_clicks": 0.7
+   "position": 8.7,
+   "page": "/destinations/shola-mall/",
+   "lost_clicks": 0.18
   },
   {
-   "query": "king salman oasis metro station",
-   "impressions": 4,
+   "query": "riyadh metro station map",
+   "impressions": 9,
    "clicks": 0,
-   "position": 2.2,
-   "page": "/stations/king-salman-oasis/",
-   "lost_clicks": 0.6
-  },
-  {
-   "query": "محطه اسكرينه المنفوحه",
-   "impressions": 4,
-   "clicks": 0,
-   "position": 1.8,
-   "page": "/ar/stations/skirinah/",
-   "lost_clicks": 0.6
-  },
-  {
-   "query": "transportation center",
-   "impressions": 5,
-   "clicks": 0,
-   "position": 3.4,
-   "page": "/stations/transportation-center/",
-   "lost_clicks": 0.5
+   "position": 10.6,
+   "page": "/",
+   "lost_clicks": 0.09
   }
  ],
  "near_page_one": [
   {
-   "query": "اقرب مترو من موقعي",
-   "impressions": 12,
-   "position": 11.2,
-   "page": "/ar/nearest-station/"
-  },
-  {
-   "query": "محطة مركز النقل العام",
-   "impressions": 10,
-   "position": 12.1,
-   "page": "/ar/destinations/transportation-center/"
-  },
-  {
-   "query": "transportation center riyadh",
-   "impressions": 9,
-   "position": 10.6,
-   "page": "/stations/transportation-center/"
-  },
-  {
-   "query": "al batha metro station",
-   "impressions": 8,
-   "position": 12.6,
-   "page": "/destinations/al-batha/"
+   "query": "riyadh metro map",
+   "impressions": 20,
+   "position": 18.1,
+   "page": "/map/"
   },
   {
    "query": "riyadh metro station map",
-   "impressions": 8,
-   "position": 11.8,
+   "impressions": 9,
+   "position": 10.6,
    "page": "/"
   },
   {
-   "query": "أقرب محطة مترو من موقعي الرياض",
-   "impressions": 8,
-   "position": 10.8,
-   "page": "/ar/nearest-station/"
-  },
-  {
-   "query": "riyadh metro",
-   "impressions": 6,
-   "position": 17.3,
-   "page": "/fr.html"
-  },
-  {
-   "query": "riyadh railway station location",
-   "impressions": 6,
+   "query": "riyadh metro map pdf",
+   "impressions": 5,
    "position": 14,
-   "page": "/destinations/riyadh-railway-station/"
-  },
-  {
-   "query": "national museum metro station",
-   "impressions": 4,
-   "position": 10.8,
-   "page": "/destinations/national-museum/"
-  },
-  {
-   "query": "qasr al hokm metro station",
-   "impressions": 4,
-   "position": 11.2,
-   "page": "/stations/qasr-al-hokm/"
+   "page": "/"
   },
   {
    "query": "rawdah traffic department",
@@ -236,105 +98,83 @@
    "page": "/districts/al-rawdah/"
   },
   {
-   "query": "طريق هارون الرشيد",
-   "impressions": 3,
-   "position": 10.7,
-   "page": "/ar/stations/harun-ar-rashid-road/"
-  },
-  {
    "query": "مترو",
    "impressions": 3,
    "position": 11,
    "page": "/ar/districts/al-yamamah/"
   },
   {
-   "query": "محطة قطار الرياض (سابك) تحميل وتنزيل ركاب",
-   "impressions": 3,
-   "position": 11,
-   "page": "/ar/stations/sabic/"
-  },
-  {
-   "query": "منتزة مناخ الملك عبدالعزيز",
-   "impressions": 3,
-   "position": 11.3,
-   "page": "/ar/destinations/king-abdulaziz-manakh-park/"
+   "query": "abu dhabi square",
+   "impressions": 2,
+   "position": 12,
+   "page": "/stations/abu-dhabi-square/"
   }
  ],
  "pages_no_clicks": [
   {
    "page": "/",
-   "impressions": 385,
-   "position": 45.2
+   "impressions": 330,
+   "position": 55.0
   },
   {
-   "page": "/ar/timings/",
-   "impressions": 114,
-   "position": 8.3
+   "page": "/map/",
+   "impressions": 63,
+   "position": 11.9
   },
   {
-   "page": "/destinations/al-batha/",
-   "impressions": 78,
-   "position": 6.1
+   "page": "/ar/map/",
+   "impressions": 52,
+   "position": 2.6
   },
   {
    "page": "/stations/",
-   "impressions": 72,
-   "position": 21.4
+   "impressions": 33,
+   "position": 45.9
   },
   {
-   "page": "/timings/",
-   "impressions": 67,
-   "position": 6.0
+   "page": "/ar/districts/west-oraija/",
+   "impressions": 17,
+   "position": 8.6
   },
   {
-   "page": "/lines/blue-line/",
-   "impressions": 44,
-   "position": 6.9
+   "page": "/ar/lines/",
+   "impressions": 16,
+   "position": 2.7
   },
   {
-   "page": "/ar/districts/",
-   "impressions": 39,
-   "position": 8.3
+   "page": "/lines/yellow-line/",
+   "impressions": 14,
+   "position": 7.4
   },
   {
-   "page": "/ar/lines/blue-line/",
-   "impressions": 35,
-   "position": 7.7
+   "page": "/destinations/smc-hospital/",
+   "impressions": 11,
+   "position": 11.5
+  },
+  {
+   "page": "/districts/al-rawdah/",
+   "impressions": 11,
+   "position": 6.5
+  },
+  {
+   "page": "/lines/orange-line/",
+   "impressions": 11,
+   "position": 10.3
   },
   {
    "page": "/ar/destinations/haraj-bin-qasim/",
-   "impressions": 32,
-   "position": 6.4
+   "impressions": 10,
+   "position": 8.2
   },
   {
-   "page": "/ar/destinations/al-faisaliah-tower/",
-   "impressions": 30,
-   "position": 4.8
+   "page": "/destinations/al-nakheel-mall/",
+   "impressions": 10,
+   "position": 4.4
   },
   {
-   "page": "/ar/destinations/sahara-mall/",
-   "impressions": 30,
-   "position": 5.3
-  },
-  {
-   "page": "/ar/destinations/king-fahad-medical-city/",
-   "impressions": 29,
-   "position": 6.4
-  },
-  {
-   "page": "/destinations/riyadh-gallery-mall/",
-   "impressions": 28,
-   "position": 16.8
-  },
-  {
-   "page": "/ar/districts/al-olaya/",
-   "impressions": 27,
-   "position": 4.9
-  },
-  {
-   "page": "/stations/stc/",
-   "impressions": 26,
-   "position": 13.3
+   "page": "/stations/al-bat-ha/",
+   "impressions": 10,
+   "position": 51.9
   }
  ],
  "index_by_type": {
@@ -444,15 +284,18 @@
    "not_checked": 0
   }
  },
- "request_today": [],
+ "request_today": [
+  "https://riyadhmetro.fyi/ar/districts/al-wizarat/",
+  "https://riyadhmetro.fyi/ar/districts/al-wusayta/"
+ ],
  "languages": {
   "en": {
-   "impressions": 670,
-   "clicks": 2
+   "impressions": 319,
+   "clicks": 0
   },
   "ar": {
-   "impressions": 672,
-   "clicks": 4
+   "impressions": 121,
+   "clicks": 1
   }
  },
  "suggested_history": {
@@ -477,8 +320,8 @@
   "https://riyadhmetro.fyi/ar/districts/al-sinaiyah/": "2026-12-06",
   "https://riyadhmetro.fyi/ar/districts/king-abdullah/": "2026-12-07",
   "https://riyadhmetro.fyi/ar/districts/olaishah/": "2026-12-07",
-  "https://riyadhmetro.fyi/ar/districts/al-wizarat/": "2026-11-26",
-  "https://riyadhmetro.fyi/ar/districts/al-wusayta/": "2026-11-26",
+  "https://riyadhmetro.fyi/ar/districts/al-wizarat/": "2026-12-10",
+  "https://riyadhmetro.fyi/ar/districts/al-wusayta/": "2026-12-10",
   "https://riyadhmetro.fyi/ar/districts/ar-rabie/": "2026-12-02",
   "https://riyadhmetro.fyi/ar/stations/al-muorabba/": "2026-12-02",
   "https://riyadhmetro.fyi/ar/stations/city-centre-ishbiliyah/": "2026-12-08"

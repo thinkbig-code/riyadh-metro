@@ -1,72 +1,49 @@
 # Search opportunities: riyadhmetro.fyi
 
-Updated 2026-12-09. Search data 2026-11-11 to 2026-12-09 (about 2 days behind). Index statuses checked up to 2026-12-09.
+Updated 2026-12-10. Search data 2026-11-12 to 2026-12-10 (about 2 days behind). Index statuses checked up to 2026-12-10.
 
 ## 1. Fewer clicks than the position should bring
 Improve the title or description of the page, or the page itself.
 
 | Query | Impr. | Clicks | Pos. | Page |
 |---|---|---|---|---|
-| خريطة مترو الرياض | 23 | 1 | 1.4 | /ar/map/ |
 | محطات المسار البرتقالي | 9 | 0 | 1.0 | /ar/lines/orange-line/ |
-| اقرب محطه | 77 | 0 | 6.4 | /ar/nearest-station/ |
-| اقرب محطه مترو | 14 | 0 | 2.2 | /ar/nearest-station/ |
-| جدول مترو الرياض | 6 | 0 | 1.0 | /ar/lines/ |
-| صوره المترو | 6 | 0 | 1.0 | /ar/map/ |
-| خريطة المترو | 33 | 0 | 4.7 | /ar/map/ |
-| اقرب محطه من موقعي | 45 | 0 | 7.7 | /ar/nearest-station/ |
-| riyadh metro map 2026 | 4 | 0 | 1.0 | / |
-| خريطه مترو الرياض | 4 | 0 | 1.0 | /ar/map/ |
 | map | 3 | 0 | 1.0 | /map/ |
-| أقرب محطة مترو | 3 | 0 | 1.0 | /ar/nearest-station/ |
-| ترتيب محطات المسار البرتقالي | 3 | 0 | 1.0 | /ar/lines/orange-line/ |
+| riyadh metro map 2026 | 3 | 0 | 1.0 | / |
 | خط المترو الازرق | 3 | 0 | 1.0 | /ar/lines/ |
-| مسارات المترو | 3 | 0 | 1.0 | /ar/map/ |
-| المسار البرتقالي | 24 | 0 | 8.0 | /ar/lines/orange-line/ |
-| اقرب محطة | 10 | 0 | 3.8 | /ar/nearest-station/ |
-| king salman oasis metro station | 4 | 0 | 2.2 | /stations/king-salman-oasis/ |
-| محطه اسكرينه المنفوحه | 4 | 0 | 1.8 | /ar/stations/skirinah/ |
-| transportation center | 5 | 0 | 3.4 | /stations/transportation-center/ |
+| خريطة المترو | 14 | 0 | 7.6 | /ar/map/ |
+| riyadh metro map | 20 | 0 | 18.1 | /map/ |
+| "dar al uloom university" | 6 | 0 | 8.7 | /destinations/shola-mall/ |
+| riyadh metro station map | 9 | 0 | 10.6 | / |
 
 ## 2. Just below page 1 (positions 11-20)
 
 | Query | Impr. | Pos. | Page |
 |---|---|---|---|
-| اقرب مترو من موقعي | 12 | 11.2 | /ar/nearest-station/ |
-| محطة مركز النقل العام | 10 | 12.1 | /ar/destinations/transportation-center/ |
-| transportation center riyadh | 9 | 10.6 | /stations/transportation-center/ |
-| al batha metro station | 8 | 12.6 | /destinations/al-batha/ |
-| riyadh metro station map | 8 | 11.8 | / |
-| أقرب محطة مترو من موقعي الرياض | 8 | 10.8 | /ar/nearest-station/ |
-| riyadh metro | 6 | 17.3 | /fr.html |
-| riyadh railway station location | 6 | 14.0 | /destinations/riyadh-railway-station/ |
-| national museum metro station | 4 | 10.8 | /destinations/national-museum/ |
-| qasr al hokm metro station | 4 | 11.2 | /stations/qasr-al-hokm/ |
+| riyadh metro map | 20 | 18.1 | /map/ |
+| riyadh metro station map | 9 | 10.6 | / |
+| riyadh metro map pdf | 5 | 14.0 | / |
 | rawdah traffic department | 4 | 13.8 | /districts/al-rawdah/ |
-| طريق هارون الرشيد | 3 | 10.7 | /ar/stations/harun-ar-rashid-road/ |
 | مترو | 3 | 11.0 | /ar/districts/al-yamamah/ |
-| محطة قطار الرياض (سابك) تحميل وتنزيل ركاب | 3 | 11.0 | /ar/stations/sabic/ |
-| منتزة مناخ الملك عبدالعزيز | 3 | 11.3 | /ar/destinations/king-abdulaziz-manakh-park/ |
+| abu dhabi square | 2 | 12.0 | /stations/abu-dhabi-square/ |
 
 ## 3. Pages seen but never clicked
 
 | Page | Impr. | Pos. |
 |---|---|---|
-| / | 385 | 45.2 |
-| /ar/timings/ | 114 | 8.3 |
-| /destinations/al-batha/ | 78 | 6.1 |
-| /stations/ | 72 | 21.4 |
-| /timings/ | 67 | 6.0 |
-| /lines/blue-line/ | 44 | 6.9 |
-| /ar/districts/ | 39 | 8.3 |
-| /ar/lines/blue-line/ | 35 | 7.7 |
-| /ar/destinations/haraj-bin-qasim/ | 32 | 6.4 |
-| /ar/destinations/al-faisaliah-tower/ | 30 | 4.8 |
-| /ar/destinations/sahara-mall/ | 30 | 5.3 |
-| /ar/destinations/king-fahad-medical-city/ | 29 | 6.4 |
-| /destinations/riyadh-gallery-mall/ | 28 | 16.8 |
-| /ar/districts/al-olaya/ | 27 | 4.9 |
-| /stations/stc/ | 26 | 13.3 |
+| / | 330 | 55.0 |
+| /map/ | 63 | 11.9 |
+| /ar/map/ | 52 | 2.6 |
+| /stations/ | 33 | 45.9 |
+| /ar/districts/west-oraija/ | 17 | 8.6 |
+| /ar/lines/ | 16 | 2.7 |
+| /lines/yellow-line/ | 14 | 7.4 |
+| /destinations/smc-hospital/ | 11 | 11.5 |
+| /districts/al-rawdah/ | 11 | 6.5 |
+| /lines/orange-line/ | 11 | 10.3 |
+| /ar/destinations/haraj-bin-qasim/ | 10 | 8.2 |
+| /destinations/al-nakheel-mall/ | 10 | 4.4 |
+| /stations/al-bat-ha/ | 10 | 51.9 |
 
 ## 4. Index
 
@@ -97,11 +74,13 @@ Improve the title or description of the page, or the page itself.
 Request indexing by hand today (Search Console, URL inspection; skip any that already show as indexed):
 
 ```
+https://riyadhmetro.fyi/ar/districts/al-wizarat/
+https://riyadhmetro.fyi/ar/districts/al-wusayta/
 ```
 
 ## 5. English and Arabic searches
 
 | | Impressions | Clicks |
 |---|---|---|
-| English (top queries) | 670 | 2 |
-| Arabic (top queries) | 672 | 4 |
+| English (top queries) | 319 | 0 |
+| Arabic (top queries) | 121 | 1 |
