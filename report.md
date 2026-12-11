@@ -1,6 +1,6 @@
 # Search opportunities: riyadhmetro.fyi
 
-Updated 2026-12-10. Search data 2026-11-12 to 2026-12-10 (about 2 days behind). Index statuses checked up to 2026-12-10.
+Updated 2026-12-11. Search data 2026-11-13 to 2026-12-11 (about 2 days behind). Index statuses checked up to 2026-12-11.
 
 ## 1. Fewer clicks than the position should bring
 Improve the title or description of the page, or the page itself.
@@ -12,17 +12,19 @@ Improve the title or description of the page, or the page itself.
 | riyadh metro map 2026 | 3 | 0 | 1.0 | / |
 | خط المترو الازرق | 3 | 0 | 1.0 | /ar/lines/ |
 | خريطة المترو | 14 | 0 | 7.6 | /ar/map/ |
-| riyadh metro map | 20 | 0 | 18.1 | /map/ |
+| riyadh metro map | 21 | 0 | 17.3 | /map/ |
 | "dar al uloom university" | 6 | 0 | 8.7 | /destinations/shola-mall/ |
 | riyadh metro station map | 9 | 0 | 10.6 | / |
+| riyadh metro map pdf | 6 | 0 | 11.8 | / |
+| riyadh metro route map | 11 | 0 | 23.1 | / |
 
 ## 2. Just below page 1 (positions 11-20)
 
 | Query | Impr. | Pos. | Page |
 |---|---|---|---|
-| riyadh metro map | 20 | 18.1 | /map/ |
+| riyadh metro map | 21 | 17.3 | /map/ |
 | riyadh metro station map | 9 | 10.6 | / |
-| riyadh metro map pdf | 5 | 14.0 | / |
+| riyadh metro map pdf | 6 | 11.8 | / |
 | rawdah traffic department | 4 | 13.8 | /districts/al-rawdah/ |
 | مترو | 3 | 11.0 | /ar/districts/al-yamamah/ |
 | abu dhabi square | 2 | 12.0 | /stations/abu-dhabi-square/ |
@@ -31,19 +33,21 @@ Improve the title or description of the page, or the page itself.
 
 | Page | Impr. | Pos. |
 |---|---|---|
-| / | 330 | 55.0 |
-| /map/ | 63 | 11.9 |
-| /ar/map/ | 52 | 2.6 |
-| /stations/ | 33 | 45.9 |
-| /ar/districts/west-oraija/ | 17 | 8.6 |
+| / | 339 | 54.5 |
+| /map/ | 62 | 12.0 |
+| /ar/districts/al-qadisiyah/ | 53 | 3.2 |
+| /ar/map/ | 50 | 2.6 |
+| /stations/ | 38 | 46.9 |
+| /ar/districts/west-oraija/ | 18 | 8.3 |
 | /ar/lines/ | 16 | 2.7 |
+| /ar/districts/al-shohda/ | 14 | 2.4 |
 | /lines/yellow-line/ | 14 | 7.4 |
+| /districts/al-rawdah/ | 13 | 6.3 |
 | /destinations/smc-hospital/ | 11 | 11.5 |
-| /districts/al-rawdah/ | 11 | 6.5 |
-| /lines/orange-line/ | 11 | 10.3 |
 | /ar/destinations/haraj-bin-qasim/ | 10 | 8.2 |
 | /destinations/al-nakheel-mall/ | 10 | 4.4 |
-| /stations/al-bat-ha/ | 10 | 51.9 |
+| /destinations/al-othaim-mall/ | 10 | 33.9 |
+| /lines/orange-line/ | 10 | 11.1 |
 
 ## 4. Index
 
@@ -68,19 +72,17 @@ Improve the title or description of the page, or the page itself.
 | en nearest-station | 1 | 0 | 0 |
 | en routes | 27 | 0 | 0 |
 | en rules | 1 | 0 | 0 |
-| en stations | 82 | 2 | 0 |
+| en stations | 83 | 1 | 0 |
 | en timings | 1 | 0 | 0 |
 
 Request indexing by hand today (Search Console, URL inspection; skip any that already show as indexed):
 
 ```
-https://riyadhmetro.fyi/ar/districts/al-wizarat/
-https://riyadhmetro.fyi/ar/districts/al-wusayta/
 ```
 
 ## 5. English and Arabic searches
 
 | | Impressions | Clicks |
 |---|---|---|
-| English (top queries) | 319 | 0 |
-| Arabic (top queries) | 121 | 1 |
+| English (top queries) | 337 | 0 |
+| Arabic (top queries) | 122 | 1 |
