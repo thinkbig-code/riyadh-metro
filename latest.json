@@ -1,12 +1,12 @@
 {
  "site": "https://riyadhmetro.goatcounter.com",
- "generated": "2026-12-12T11:30:07Z",
+ "generated": "2026-12-12T15:37:55Z",
  "start": "2026-11-12",
  "end": "2026-12-13",
  "total": {
-  "total": 885,
-  "total_events": 217,
-  "total_utc": 883,
+  "total": 888,
+  "total_events": 218,
+  "total_utc": 886,
   "stats": [
    {
     "day": "2026-11-12",
@@ -611,7 +611,7 @@
      1
     ],
     "daily": 13,
-    "monthly": 308
+    "monthly": 311
    },
    {
     "day": "2026-12-02",
@@ -883,7 +883,7 @@
      0
     ],
     "daily": 25,
-    "weekly": 75
+    "weekly": 78
    },
    {
     "day": "2026-12-11",
@@ -933,9 +933,9 @@
      1,
      0,
      4,
-     2,
+     4,
      0,
-     0,
+     1,
      0,
      0,
      0,
@@ -943,7 +943,7 @@
      0,
      0
     ],
-    "daily": 15
+    "daily": 18
    },
    {
     "day": "2026-12-13",
@@ -1117,7 +1117,7 @@
    "path_id": 110284017,
    "title": "خريطة مترو الرياض ومخطط الرحلات: المسارات الستة",
    "event": false,
-   "count": 15,
+   "count": 16,
    "daily": {
     "2026-11-14": 1,
     "2026-11-22": 1,
@@ -1130,7 +1130,8 @@
     "2026-12-03": 2,
     "2026-12-06": 1,
     "2026-12-07": 1,
-    "2026-12-11": 1
+    "2026-12-11": 1,
+    "2026-12-12": 1
    }
   },
   {
@@ -2521,6 +2522,17 @@
    }
   },
   {
+   "path": "/stations/stc",
+   "path_id": 111871403,
+   "title": "stc Metro Station, Riyadh: Blue/Red lines, No. 7",
+   "event": false,
+   "count": 2,
+   "daily": {
+    "2026-11-22": 1,
+    "2026-12-12": 1
+   }
+  },
+  {
    "path": "/destinations/jawazat",
    "path_id": 111853560,
    "title": "Jawazat (Passports Office) Metro Station: Passport Department, 4 min walk",
@@ -2637,6 +2649,16 @@
    "daily": {
     "2026-11-24": 1,
     "2026-11-29": 1
+   }
+  },
+  {
+   "path": "route/p_king_khalid_airport_terminals_1_2/p_riyadh_care_hospital",
+   "path_id": 135064410,
+   "title": "ar|link|ok",
+   "event": true,
+   "count": 1,
+   "daily": {
+    "2026-12-12": 1
    }
   },
   {
@@ -4950,16 +4972,6 @@
    }
   },
   {
-   "path": "/stations/stc",
-   "path_id": 111871403,
-   "title": "stc Metro Station, Riyadh: Blue/Red lines, No. 7",
-   "event": false,
-   "count": 1,
-   "daily": {
-    "2026-11-22": 1
-   }
-  },
-  {
    "path": "/ar/districts/al-duraihemiyah",
    "path_id": 111560480,
    "title": "أقرب محطة مترو لحي الدريهمية في الرياض: محطة سلطانة، 3.0 كم",
@@ -5312,9 +5324,9 @@
  ],
  "summary": {
   "_about": "visits = page loads only (events excluded; GoatCounter's own total adds them). visitor_days = visit/new + visit/return, one per browser per day, counted since the visit events exist; only the map page sends them, so people who opened just a station or district page are not in it. events_total = actions inside the map.",
-  "visits": 668,
-  "events_total": 217,
-  "goatcounter_total_with_events": 885,
+  "visits": 670,
+  "events_total": 218,
+  "goatcounter_total_with_events": 888,
   "page_loads_by_day": {
    "2026-11-12": 31,
    "2026-11-13": 15,
@@ -5346,7 +5358,7 @@
    "2026-12-09": 23,
    "2026-12-10": 21,
    "2026-12-11": 18,
-   "2026-12-12": 11
+   "2026-12-12": 13
   },
   "visitor_days_by_day": {
    "2026-11-12": 2,
@@ -5382,11 +5394,11 @@
   },
   "visitor_days": 101,
   "return_rate": 0.287,
-  "routes": 57,
+  "routes": 58,
   "routes_not_found": 0,
   "routes_per_visit": 0.09,
-  "routes_per_visitor_day": 0.56,
-  "share_rate": 0.035,
+  "routes_per_visitor_day": 0.57,
+  "share_rate": 0.034,
   "shares": {
    "copy": 1,
    "send": 1
@@ -5448,6 +5460,10 @@
     "count": 2
    },
    {
+    "name": "p_king_khalid_airport_terminals_1_2 > p_riyadh_care_hospital",
+    "count": 1
+   },
+   {
     "name": "manfouhah > uthman",
     "count": 1
    },
@@ -5482,10 +5498,6 @@
    {
     "name": "nuzhah > kaaroad",
     "count": 1
-   },
-   {
-    "name": "nuzhah > sportcity",
-    "count": 1
    }
   ],
   "top_origins": [
@@ -5503,6 +5515,10 @@
    },
    {
     "name": "sultanah",
+    "count": 3
+   },
+   {
+    "name": "p_king_khalid_airport_terminals_1_2",
     "count": 3
    },
    {
@@ -5524,10 +5540,6 @@
    {
     "name": "baida",
     "count": 3
-   },
-   {
-    "name": "gosi",
-    "count": 2
    }
   ],
   "top_destinations": [
@@ -5693,6 +5705,10 @@
    },
    {
     "name": "riyadhmetro.fyi/ar/lines/red-line",
+    "count": 1
+   },
+   {
+    "name": "riyadhmetro.fyi/ar/destinations/riyadh-care-hospital",
     "count": 1
    }
   ],
@@ -6886,6 +6902,12 @@
     "count": 1
    }
   ],
+  "riyadhmetro.fyi/ar/destinations/riyadh-care-hospital": [
+   {
+    "path": "/ar.html",
+    "count": 1
+   }
+  ],
   "riyadhmetro.fyi/ar/stations": [
    {
     "path": "/ar/map",
@@ -6968,7 +6990,7 @@
   {
    "id": "www.bing.com",
    "name": "www.bing.com",
-   "count": 106,
+   "count": 107,
    "ref_scheme": "h"
   },
   {
@@ -7098,6 +7120,12 @@
    "ref_scheme": "h"
   },
   {
+   "id": "riyadhmetro.fyi/ar/destinations/riyadh-care-hospital",
+   "name": "riyadhmetro.fyi/ar/destinations/riyadh-care-hospital",
+   "count": 2,
+   "ref_scheme": "h"
+  },
+  {
    "id": "www.petalsearch.com",
    "name": "www.petalsearch.com",
    "count": 1,
@@ -7186,12 +7214,12 @@
   {
    "id": "eng",
    "name": "English",
-   "count": 593
+   "count": 594
   },
   {
    "id": "ara",
    "name": "Arabic",
-   "count": 268
+   "count": 270
   },
   {
    "id": "(unknown)",
@@ -7233,7 +7261,7 @@
   {
    "id": "SA",
    "name": "Saudi Arabia",
-   "count": 693
+   "count": 696
   },
   {
    "id": "US",
@@ -7440,7 +7468,7 @@
   {
    "id": "desktop",
    "name": "",
-   "count": 277
+   "count": 280
   },
   {
    "id": "desktophd",
@@ -7457,7 +7485,7 @@
   {
    "id": "Chrome",
    "name": "Chrome",
-   "count": 560
+   "count": 563
   },
   {
    "id": "Safari",
@@ -7488,7 +7516,7 @@
   {
    "id": "Windows",
    "name": "Windows",
-   "count": 252
+   "count": 255
   },
   {
    "id": "Linux",

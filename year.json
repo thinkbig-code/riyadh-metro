@@ -1,12 +1,12 @@
 {
  "site": "https://riyadhmetro.goatcounter.com",
- "generated": "2026-12-12T11:31:12Z",
+ "generated": "2026-12-12T15:39:12Z",
  "start": "2025-12-12",
  "end": "2026-12-13",
  "total": {
-  "total": 5103,
-  "total_events": 2028,
-  "total_utc": 5103,
+  "total": 5106,
+  "total_events": 2029,
+  "total_utc": 5106,
   "stats": [
    {
     "day": "2025-12-12",
@@ -10668,7 +10668,7 @@
      1
     ],
     "daily": 13,
-    "monthly": 308
+    "monthly": 311
    },
    {
     "day": "2026-12-02",
@@ -10970,7 +10970,7 @@
      1
     ],
     "daily": 35,
-    "weekly": 50
+    "weekly": 53
    },
    {
     "day": "2026-12-12",
@@ -10990,9 +10990,9 @@
      1,
      0,
      4,
-     2,
+     4,
      0,
-     0,
+     1,
      0,
      0,
      0,
@@ -11000,7 +11000,7 @@
      0,
      0
     ],
-    "daily": 15
+    "daily": 18
    },
    {
     "day": "2026-12-13",
@@ -11353,7 +11353,7 @@
    "path_id": 110284017,
    "title": "خريطة مترو الرياض ومخطط الرحلات: المسارات الستة",
    "event": false,
-   "count": 81,
+   "count": 82,
    "daily": {
     "2026-10-07": 1,
     "2026-10-10": 1,
@@ -11392,7 +11392,8 @@
     "2026-12-03": 2,
     "2026-12-06": 1,
     "2026-12-07": 1,
-    "2026-12-11": 1
+    "2026-12-11": 1,
+    "2026-12-12": 1
    }
   },
   {
@@ -14145,6 +14146,19 @@
    }
   },
   {
+   "path": "/stations/stc",
+   "path_id": 111871403,
+   "title": "stc Metro Station, Riyadh: Blue/Red lines, No. 7",
+   "event": false,
+   "count": 4,
+   "daily": {
+    "2026-10-13": 1,
+    "2026-11-09": 1,
+    "2026-11-22": 1,
+    "2026-12-12": 1
+   }
+  },
+  {
    "path": "/destinations/jawazat",
    "path_id": 111853560,
    "title": "Jawazat (Passports Office) Metro Station: Passport Department, 4 min walk",
@@ -15060,18 +15074,6 @@
    "daily": {
     "2026-10-13": 2,
     "2026-10-18": 1
-   }
-  },
-  {
-   "path": "/stations/stc",
-   "path_id": 111871403,
-   "title": "stc Metro Station, Riyadh: Blue/Red lines, No. 7",
-   "event": false,
-   "count": 3,
-   "daily": {
-    "2026-10-13": 1,
-    "2026-11-09": 1,
-    "2026-11-22": 1
    }
   },
   {
@@ -17538,6 +17540,16 @@
    "daily": {
     "2026-10-07": 1,
     "2026-10-09": 1
+   }
+  },
+  {
+   "path": "route/p_king_khalid_airport_terminals_1_2/p_riyadh_care_hospital",
+   "path_id": 135064410,
+   "title": "ar|link|ok",
+   "event": true,
+   "count": 1,
+   "daily": {
+    "2026-12-12": 1
    }
   },
   {
@@ -25953,9 +25965,9 @@
  ],
  "summary": {
   "_about": "visits = page loads only (events excluded; GoatCounter's own total adds them). visitor_days = visit/new + visit/return, one per browser per day, counted since the visit events exist; only the map page sends them, so people who opened just a station or district page are not in it. events_total = actions inside the map.",
-  "visits": 3075,
-  "events_total": 2028,
-  "goatcounter_total_with_events": 5103,
+  "visits": 3077,
+  "events_total": 2029,
+  "goatcounter_total_with_events": 5106,
   "page_loads_by_day": {
    "2026-10-02": 2,
    "2026-10-03": 9,
@@ -26028,7 +26040,7 @@
    "2026-12-09": 23,
    "2026-12-10": 21,
    "2026-12-11": 18,
-   "2026-12-12": 11
+   "2026-12-12": 13
   },
   "visitor_days_by_day": {
    "2026-10-08": 96,
@@ -26099,9 +26111,9 @@
   },
   "visitor_days": 813,
   "return_rate": 0.161,
-  "routes": 538,
+  "routes": 539,
   "routes_not_found": 0,
-  "routes_per_visit": 0.17,
+  "routes_per_visit": 0.18,
   "routes_per_visitor_day": 0.63,
   "share_rate": 0.033,
   "shares": {
@@ -26310,7 +26322,7 @@
    },
    {
     "name": "p_king_khalid_airport_terminals_1_2",
-    "count": 22
+    "count": 23
    },
    {
     "name": "sab",
@@ -28667,7 +28679,7 @@
   {
    "id": "www.bing.com",
    "name": "www.bing.com",
-   "count": 153,
+   "count": 154,
    "ref_scheme": "h"
   },
   {
@@ -28945,12 +28957,12 @@
   {
    "id": "eng",
    "name": "English",
-   "count": 3529
+   "count": 3530
   },
   {
    "id": "ara",
    "name": "Arabic",
-   "count": 1432
+   "count": 1434
   },
   {
    "id": "(unknown)",
@@ -29032,7 +29044,7 @@
   {
    "id": "SA",
    "name": "Saudi Arabia",
-   "count": 4260
+   "count": 4263
   },
   {
    "id": "US",
@@ -29294,7 +29306,7 @@
   {
    "id": "desktop",
    "name": "",
-   "count": 889
+   "count": 892
   },
   {
    "id": "desktophd",
@@ -29311,7 +29323,7 @@
   {
    "id": "Chrome",
    "name": "Chrome",
-   "count": 2789
+   "count": 2792
   },
   {
    "id": "Safari",
@@ -29342,7 +29354,7 @@
   {
    "id": "Windows",
    "name": "Windows",
-   "count": 793
+   "count": 796
   },
   {
    "id": "macOS",
