@@ -1,12 +1,12 @@
 {
  "site": "https://riyadhmetro.goatcounter.com",
- "generated": "2026-12-13T14:28:56Z",
+ "generated": "2026-12-13T18:28:22Z",
  "start": "2026-11-13",
  "end": "2026-12-14",
  "total": {
-  "total": 866,
-  "total_events": 205,
-  "total_utc": 864,
+  "total": 870,
+  "total_events": 206,
+  "total_utc": 868,
   "stats": [
    {
     "day": "2026-11-13",
@@ -581,7 +581,7 @@
      1
     ],
     "daily": 13,
-    "monthly": 339
+    "monthly": 343
    },
    {
     "day": "2026-12-02",
@@ -883,7 +883,7 @@
      1
     ],
     "daily": 35,
-    "weekly": 81
+    "weekly": 85
    },
    {
     "day": "2026-12-12",
@@ -937,13 +937,13 @@
      3,
      5,
      0,
+     3,
      0,
      0,
-     0,
-     0,
+     1,
      0
     ],
-    "daily": 22
+    "daily": 26
    },
    {
     "day": "2026-12-14",
@@ -983,7 +983,7 @@
    "path_id": 109278741,
    "title": "Interactive Riyadh Metro Map: all 6 lines",
    "event": false,
-   "count": 90,
+   "count": 91,
    "daily": {
     "2026-11-14": 2,
     "2026-11-15": 5,
@@ -1012,7 +1012,7 @@
     "2026-12-10": 2,
     "2026-12-11": 7,
     "2026-12-12": 4,
-    "2026-12-13": 4
+    "2026-12-13": 5
    }
   },
   {
@@ -1020,7 +1020,7 @@
    "path_id": 110432364,
    "title": "en",
    "event": true,
-   "count": 74,
+   "count": 75,
    "daily": {
     "2026-11-14": 2,
     "2026-11-15": 4,
@@ -1048,7 +1048,7 @@
     "2026-12-10": 2,
     "2026-12-11": 6,
     "2026-12-12": 4,
-    "2026-12-13": 4
+    "2026-12-13": 5
    }
   },
   {
@@ -2626,6 +2626,16 @@
    "daily": {
     "2026-11-24": 1,
     "2026-11-29": 1
+   }
+  },
+  {
+   "path": "/ar/districts/olaishah",
+   "path_id": 135517395,
+   "title": "أقرب محطة مترو لحي عليشة في الرياض: محطة سلطانة، 1.9 كم",
+   "event": false,
+   "count": 1,
+   "daily": {
+    "2026-12-13": 1
    }
   },
   {
@@ -4739,6 +4749,16 @@
    }
   },
   {
+   "path": "/ar/districts/al-malaz",
+   "path_id": 112035044,
+   "title": "أقرب محطة مترو لحي الملز في الرياض: محطة الملز (داخل الحي)",
+   "event": false,
+   "count": 1,
+   "daily": {
+    "2026-12-13": 1
+   }
+  },
+  {
    "path": "/routes/kafd-to-national-museum",
    "path_id": 112008710,
    "title": "KAFD to National Museum by metro: Time, Fare and Steps",
@@ -5111,9 +5131,9 @@
  ],
  "summary": {
   "_about": "visits = page loads only (events excluded; GoatCounter's own total adds them). visitor_days = visit/new + visit/return, one per browser per day, counted since the visit events exist; only the map page sends them, so people who opened just a station or district page are not in it. events_total = actions inside the map.",
-  "visits": 661,
-  "events_total": 205,
-  "goatcounter_total_with_events": 866,
+  "visits": 664,
+  "events_total": 206,
+  "goatcounter_total_with_events": 870,
   "page_loads_by_day": {
    "2026-11-13": 13,
    "2026-11-14": 29,
@@ -5145,7 +5165,7 @@
    "2026-12-10": 21,
    "2026-12-11": 18,
    "2026-12-12": 19,
-   "2026-12-13": 18
+   "2026-12-13": 21
   },
   "visitor_days_by_day": {
    "2026-11-14": 3,
@@ -5176,10 +5196,10 @@
    "2026-12-10": 3,
    "2026-12-11": 8,
    "2026-12-12": 4,
-   "2026-12-13": 4
+   "2026-12-13": 5
   },
-  "visitor_days": 102,
-  "return_rate": 0.275,
+  "visitor_days": 103,
+  "return_rate": 0.272,
   "routes": 51,
   "routes_not_found": 0,
   "routes_per_visit": 0.08,
@@ -5205,7 +5225,7 @@
    "ok": 2
   },
   "visitors_new_return": {
-   "new": 74,
+   "new": 75,
    "return": 28
   },
   "top_routes": [
@@ -5363,7 +5383,7 @@
    },
    {
     "name": "riyadhmetro.fyi/map",
-    "count": 7
+    "count": 8
    },
    {
     "name": "Google",
@@ -6223,7 +6243,7 @@
   "riyadhmetro.fyi/map": [
    {
     "path": "/",
-    "count": 7
+    "count": 8
    },
    {
     "path": "/lines/orange-line",
@@ -6782,13 +6802,13 @@
  "toprefs": [
   {
    "name": "",
-   "count": 363,
+   "count": 364,
    "ref_scheme": "o"
   },
   {
    "id": "chatgpt.com",
    "name": "chatgpt.com",
-   "count": 185,
+   "count": 186,
    "ref_scheme": "c"
   },
   {
@@ -6806,7 +6826,7 @@
   {
    "id": "riyadhmetro.fyi/map",
    "name": "riyadhmetro.fyi/map",
-   "count": 24,
+   "count": 26,
    "ref_scheme": "h"
   },
   {
@@ -7018,12 +7038,12 @@
   {
    "id": "eng",
    "name": "English",
-   "count": 578
+   "count": 581
   },
   {
    "id": "ara",
    "name": "Arabic",
-   "count": 260
+   "count": 261
   },
   {
    "id": "(unknown)",
@@ -7065,7 +7085,7 @@
   {
    "id": "SA",
    "name": "Saudi Arabia",
-   "count": 676
+   "count": 680
   },
   {
    "id": "US",
@@ -7252,7 +7272,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 562
+   "count": 566
   },
   {
    "id": "tablet",
@@ -7279,12 +7299,12 @@
   {
    "id": "Chrome",
    "name": "Chrome",
-   "count": 560
+   "count": 563
   },
   {
    "id": "Safari",
    "name": "Safari",
-   "count": 281
+   "count": 282
   },
   {
    "id": "Firefox",
@@ -7298,14 +7318,14 @@
  ],
  "systems": [
   {
-   "id": "iOS",
-   "name": "iOS",
-   "count": 284
-  },
-  {
    "id": "Android",
    "name": "Android",
-   "count": 283
+   "count": 286
+  },
+  {
+   "id": "iOS",
+   "name": "iOS",
+   "count": 285
   },
   {
    "id": "Windows",
