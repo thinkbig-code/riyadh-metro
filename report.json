@@ -1,11 +1,11 @@
 {
  "host": "riyadhmetro.fyi",
- "generated": "2026-12-13",
+ "generated": "2026-12-14",
  "gsc_period": [
-  "2026-11-15",
-  "2026-12-13"
+  "2026-11-16",
+  "2026-12-14"
  ],
- "index_checked": "2026-12-13T14:32:15Z",
+ "index_checked": "2026-12-14T15:43:04Z",
  "low_ctr_queries": [
   {
    "query": "محطات المسار البرتقالي",
@@ -14,6 +14,14 @@
    "position": 1,
    "page": "/ar/lines/orange-line/",
    "lost_clicks": 2.52
+  },
+  {
+   "query": "riyadh metro map",
+   "impressions": 30,
+   "clicks": 0,
+   "position": 9.5,
+   "page": "/map/",
+   "lost_clicks": 0.9
   },
   {
    "query": "map",
@@ -41,27 +49,19 @@
   },
   {
    "query": "خريطة المترو",
-   "impressions": 12,
+   "impressions": 13,
    "clicks": 0,
-   "position": 8.8,
+   "position": 8.5,
    "page": "/ar/map/",
-   "lost_clicks": 0.36
-  },
-  {
-   "query": "riyadh metro map",
-   "impressions": 23,
-   "clicks": 0,
-   "position": 12.1,
-   "page": "/map/",
-   "lost_clicks": 0.23
+   "lost_clicks": 0.39
   },
   {
    "query": "riyadh metro map pdf",
-   "impressions": 7,
+   "impressions": 8,
    "clicks": 0,
-   "position": 10.3,
+   "position": 9.1,
    "page": "/",
-   "lost_clicks": 0.21
+   "lost_clicks": 0.24
   },
   {
    "query": "\"dar al uloom university\"",
@@ -72,6 +72,14 @@
    "lost_clicks": 0.18
   },
   {
+   "query": "metro riyadh map",
+   "impressions": 14,
+   "clicks": 0,
+   "position": 13.3,
+   "page": "/map/",
+   "lost_clicks": 0.14
+  },
+  {
    "query": "riyadh metro route map",
    "impressions": 10,
    "clicks": 0,
@@ -80,27 +88,27 @@
    "lost_clicks": 0.1
   },
   {
-   "query": "metro riyadh map",
-   "impressions": 9,
-   "clicks": 0,
-   "position": 20.1,
-   "page": "/map/",
-   "lost_clicks": 0.09
-  },
-  {
    "query": "riyadh metro station map",
    "impressions": 8,
    "clicks": 0,
    "position": 11.8,
    "page": "/",
    "lost_clicks": 0.08
+  },
+  {
+   "query": "metro map riyadh",
+   "impressions": 7,
+   "clicks": 0,
+   "position": 13.3,
+   "page": "/",
+   "lost_clicks": 0.07
   }
  ],
  "near_page_one": [
   {
-   "query": "riyadh metro map",
-   "impressions": 23,
-   "position": 12.1,
+   "query": "metro riyadh map",
+   "impressions": 14,
+   "position": 13.3,
    "page": "/map/"
   },
   {
@@ -110,15 +118,21 @@
    "page": "/"
   },
   {
-   "query": "metro riyadh map",
-   "impressions": 9,
-   "position": 20.1,
-   "page": "/map/"
-  },
-  {
    "query": "riyadh metro station map",
    "impressions": 8,
    "position": 11.8,
+   "page": "/"
+  },
+  {
+   "query": "metro map riyadh",
+   "impressions": 7,
+   "position": 13.3,
+   "page": "/"
+  },
+  {
+   "query": "metro route riyadh",
+   "impressions": 5,
+   "position": 18.6,
    "page": "/"
   },
   {
@@ -143,13 +157,13 @@
  "pages_no_clicks": [
   {
    "page": "/map/",
-   "impressions": 74,
-   "position": 11.0
+   "impressions": 94,
+   "position": 8.9
   },
   {
    "page": "/ar/districts/al-qadisiyah/",
-   "impressions": 56,
-   "position": 3.3
+   "impressions": 58,
+   "position": 3.4
   },
   {
    "page": "/ar/map/",
@@ -158,8 +172,8 @@
   },
   {
    "page": "/stations/",
-   "impressions": 44,
-   "position": 46.7
+   "impressions": 45,
+   "position": 45.7
   },
   {
    "page": "/ar/districts/west-oraija/",
@@ -167,14 +181,14 @@
    "position": 8.3
   },
   {
-   "page": "/ar/lines/",
-   "impressions": 16,
-   "position": 2.7
-  },
-  {
    "page": "/ar/districts/al-shohda/",
    "impressions": 15,
    "position": 3.3
+  },
+  {
+   "page": "/ar/lines/",
+   "impressions": 15,
+   "position": 2.7
   },
   {
    "page": "/districts/al-rawdah/",
@@ -192,6 +206,11 @@
    "position": 7.8
   },
   {
+   "page": "/lines/blue-line/",
+   "impressions": 12,
+   "position": 7.5
+  },
+  {
    "page": "/lines/orange-line/",
    "impressions": 12,
    "position": 15.6
@@ -202,19 +221,14 @@
    "position": 30.9
   },
   {
-   "page": "/destinations/smc-hospital/",
-   "impressions": 11,
-   "position": 11.5
-  },
-  {
-   "page": "/ar/districts/al-rawdah/",
-   "impressions": 10,
-   "position": 3.7
-  },
-  {
    "page": "/ar/districts/al-taawun/",
    "impressions": 10,
    "position": 2.6
+  },
+  {
+   "page": "/destinations/smc-hospital/",
+   "impressions": 10,
+   "position": 12.1
   }
  ],
  "index_by_type": {
@@ -325,15 +339,15 @@
   }
  },
  "request_today": [
-  "https://riyadhmetro.fyi/stations/khurais-road/"
+  "https://riyadhmetro.fyi/ar/stations/al-jarradiyah/"
  ],
  "languages": {
   "en": {
-   "impressions": 351,
+   "impressions": 375,
    "clicks": 0
   },
   "ar": {
-   "impressions": 123,
+   "impressions": 120,
    "clicks": 1
   }
  },
@@ -342,7 +356,7 @@
   "https://riyadhmetro.fyi/ar/stations/ad-douh/": "2026-11-28",
   "https://riyadhmetro.fyi/stations/khurais-road/": "2026-12-13",
   "https://riyadhmetro.fyi/stations/king-fahad-district-2/": "2026-11-29",
-  "https://riyadhmetro.fyi/ar/stations/al-jarradiyah/": "2026-11-30",
+  "https://riyadhmetro.fyi/ar/stations/al-jarradiyah/": "2026-12-14",
   "https://riyadhmetro.fyi/ar/stations/al-rajhi-grand-mosque/": "2026-12-01",
   "https://riyadhmetro.fyi/districts/al-dirah/": "2026-12-01",
   "https://riyadhmetro.fyi/districts/al-mursalat/": "2026-12-01",
