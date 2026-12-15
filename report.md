@@ -1,6 +1,6 @@
 # Search opportunities: riyadhmetro.fyi
 
-Updated 2026-12-14. Search data 2026-11-16 to 2026-12-14 (about 2 days behind). Index statuses checked up to 2026-12-14.
+Updated 2026-12-15. Search data 2026-11-17 to 2026-12-15 (about 2 days behind). Index statuses checked up to 2026-12-15.
 
 ## 1. Fewer clicks than the position should bring
 Improve the title or description of the page, or the page itself.
@@ -8,48 +8,47 @@ Improve the title or description of the page, or the page itself.
 | Query | Impr. | Clicks | Pos. | Page |
 |---|---|---|---|---|
 | محطات المسار البرتقالي | 9 | 0 | 1.0 | /ar/lines/orange-line/ |
-| riyadh metro map | 30 | 0 | 9.5 | /map/ |
+| riyadh metro map | 34 | 0 | 8.5 | /map/ |
 | map | 3 | 0 | 1.0 | /map/ |
-| riyadh metro map 2026 | 3 | 0 | 1.0 | / |
+| riyadh metro map 2026 | 3 | 0 | 1.0 | /map/ |
 | خط المترو الازرق | 3 | 0 | 1.0 | /ar/lines/ |
-| خريطة المترو | 13 | 0 | 8.5 | /ar/map/ |
-| riyadh metro map pdf | 8 | 0 | 9.1 | / |
+| خريطة المترو | 12 | 0 | 9.2 | /ar/map/ |
+| metro map riyadh | 11 | 0 | 8.8 | /map/ |
+| riyadh metro map pdf | 10 | 0 | 7.5 | / |
+| riyadh metro station map | 10 | 0 | 9.6 | / |
 | "dar al uloom university" | 6 | 0 | 8.7 | /destinations/shola-mall/ |
 | metro riyadh map | 14 | 0 | 13.3 | /map/ |
-| riyadh metro route map | 10 | 0 | 17.4 | / |
-| riyadh metro station map | 8 | 0 | 11.8 | / |
-| metro map riyadh | 7 | 0 | 13.3 | / |
+| riyadh metro route map | 9 | 0 | 19.2 | / |
 
 ## 2. Just below page 1 (positions 11-20)
 
 | Query | Impr. | Pos. | Page |
 |---|---|---|---|
 | metro riyadh map | 14 | 13.3 | /map/ |
-| riyadh metro route map | 10 | 17.4 | / |
-| riyadh metro station map | 8 | 11.8 | / |
-| metro map riyadh | 7 | 13.3 | / |
+| riyadh metro route map | 9 | 19.2 | / |
 | metro route riyadh | 5 | 18.6 | / |
 | rawdah traffic department | 4 | 13.8 | /districts/al-rawdah/ |
+| abu dhabi square | 3 | 12.0 | /stations/abu-dhabi-square/ |
+| yes | 3 | 14.7 | /destinations/wadi-namar-park/ |
 | مترو | 3 | 11.0 | /ar/districts/al-yamamah/ |
-| abu dhabi square | 2 | 12.0 | /stations/abu-dhabi-square/ |
 
 ## 3. Pages seen but never clicked
 
 | Page | Impr. | Pos. |
 |---|---|---|
-| /map/ | 94 | 8.9 |
-| /ar/districts/al-qadisiyah/ | 58 | 3.4 |
+| /ar/districts/al-qadisiyah/ | 63 | 3.2 |
+| /stations/ | 50 | 41.2 |
 | /ar/map/ | 47 | 2.7 |
-| /stations/ | 45 | 45.7 |
-| /ar/districts/west-oraija/ | 18 | 8.3 |
-| /ar/districts/al-shohda/ | 15 | 3.3 |
-| /ar/lines/ | 15 | 2.7 |
+| /ar/districts/west-oraija/ | 19 | 8.0 |
+| /ar/districts/al-shohda/ | 16 | 3.6 |
+| /lines/orange-line/ | 16 | 12.6 |
+| /ar/lines/ | 14 | 2.9 |
 | /districts/al-rawdah/ | 14 | 6.1 |
-| /lines/yellow-line/ | 13 | 7.8 |
+| /lines/yellow-line/ | 14 | 7.4 |
+| /lines/blue-line/ | 13 | 7.0 |
 | /ar/destinations/haraj-bin-qasim/ | 12 | 7.8 |
-| /lines/blue-line/ | 12 | 7.5 |
-| /lines/orange-line/ | 12 | 15.6 |
-| /destinations/al-othaim-mall/ | 11 | 30.9 |
+| /destinations/al-othaim-mall/ | 12 | 29.6 |
+| /ar/destinations/taibah-markets/ | 10 | 7.2 |
 | /ar/districts/al-taawun/ | 10 | 2.6 |
 | /destinations/smc-hospital/ | 10 | 12.1 |
 
@@ -82,12 +81,14 @@ Improve the title or description of the page, or the page itself.
 Request indexing by hand today (Search Console, URL inspection; skip any that already show as indexed):
 
 ```
-https://riyadhmetro.fyi/ar/stations/al-jarradiyah/
+https://riyadhmetro.fyi/ar/stations/al-rajhi-grand-mosque/
+https://riyadhmetro.fyi/districts/al-dirah/
+https://riyadhmetro.fyi/districts/al-mursalat/
 ```
 
 ## 5. English and Arabic searches
 
 | | Impressions | Clicks |
 |---|---|---|
-| English (top queries) | 375 | 0 |
-| Arabic (top queries) | 120 | 1 |
+| English (top queries) | 398 | 0 |
+| Arabic (top queries) | 119 | 2 |

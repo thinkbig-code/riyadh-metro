@@ -1,11 +1,11 @@
 {
  "host": "riyadhmetro.fyi",
- "generated": "2026-12-14",
+ "generated": "2026-12-15",
  "gsc_period": [
-  "2026-11-16",
-  "2026-12-14"
+  "2026-11-17",
+  "2026-12-15"
  ],
- "index_checked": "2026-12-14T15:43:04Z",
+ "index_checked": "2026-12-15T20:22:08Z",
  "low_ctr_queries": [
   {
    "query": "محطات المسار البرتقالي",
@@ -17,11 +17,11 @@
   },
   {
    "query": "riyadh metro map",
-   "impressions": 30,
+   "impressions": 34,
    "clicks": 0,
-   "position": 9.5,
+   "position": 8.5,
    "page": "/map/",
-   "lost_clicks": 0.9
+   "lost_clicks": 1.02
   },
   {
    "query": "map",
@@ -36,7 +36,7 @@
    "impressions": 3,
    "clicks": 0,
    "position": 1,
-   "page": "/",
+   "page": "/map/",
    "lost_clicks": 0.84
   },
   {
@@ -49,19 +49,35 @@
   },
   {
    "query": "خريطة المترو",
-   "impressions": 13,
+   "impressions": 12,
    "clicks": 0,
-   "position": 8.5,
+   "position": 9.2,
    "page": "/ar/map/",
-   "lost_clicks": 0.39
+   "lost_clicks": 0.36
+  },
+  {
+   "query": "metro map riyadh",
+   "impressions": 11,
+   "clicks": 0,
+   "position": 8.8,
+   "page": "/map/",
+   "lost_clicks": 0.33
   },
   {
    "query": "riyadh metro map pdf",
-   "impressions": 8,
+   "impressions": 10,
    "clicks": 0,
-   "position": 9.1,
+   "position": 7.5,
    "page": "/",
-   "lost_clicks": 0.24
+   "lost_clicks": 0.3
+  },
+  {
+   "query": "riyadh metro station map",
+   "impressions": 10,
+   "clicks": 0,
+   "position": 9.6,
+   "page": "/",
+   "lost_clicks": 0.3
   },
   {
    "query": "\"dar al uloom university\"",
@@ -81,27 +97,11 @@
   },
   {
    "query": "riyadh metro route map",
-   "impressions": 10,
+   "impressions": 9,
    "clicks": 0,
-   "position": 17.4,
+   "position": 19.2,
    "page": "/",
-   "lost_clicks": 0.1
-  },
-  {
-   "query": "riyadh metro station map",
-   "impressions": 8,
-   "clicks": 0,
-   "position": 11.8,
-   "page": "/",
-   "lost_clicks": 0.08
-  },
-  {
-   "query": "metro map riyadh",
-   "impressions": 7,
-   "clicks": 0,
-   "position": 13.3,
-   "page": "/",
-   "lost_clicks": 0.07
+   "lost_clicks": 0.09
   }
  ],
  "near_page_one": [
@@ -113,20 +113,8 @@
   },
   {
    "query": "riyadh metro route map",
-   "impressions": 10,
-   "position": 17.4,
-   "page": "/"
-  },
-  {
-   "query": "riyadh metro station map",
-   "impressions": 8,
-   "position": 11.8,
-   "page": "/"
-  },
-  {
-   "query": "metro map riyadh",
-   "impressions": 7,
-   "position": 13.3,
+   "impressions": 9,
+   "position": 19.2,
    "page": "/"
   },
   {
@@ -142,28 +130,34 @@
    "page": "/districts/al-rawdah/"
   },
   {
+   "query": "abu dhabi square",
+   "impressions": 3,
+   "position": 12,
+   "page": "/stations/abu-dhabi-square/"
+  },
+  {
+   "query": "yes",
+   "impressions": 3,
+   "position": 14.7,
+   "page": "/destinations/wadi-namar-park/"
+  },
+  {
    "query": "مترو",
    "impressions": 3,
    "position": 11,
    "page": "/ar/districts/al-yamamah/"
-  },
-  {
-   "query": "abu dhabi square",
-   "impressions": 2,
-   "position": 12,
-   "page": "/stations/abu-dhabi-square/"
   }
  ],
  "pages_no_clicks": [
   {
-   "page": "/map/",
-   "impressions": 94,
-   "position": 8.9
+   "page": "/ar/districts/al-qadisiyah/",
+   "impressions": 63,
+   "position": 3.2
   },
   {
-   "page": "/ar/districts/al-qadisiyah/",
-   "impressions": 58,
-   "position": 3.4
+   "page": "/stations/",
+   "impressions": 50,
+   "position": 41.2
   },
   {
    "page": "/ar/map/",
@@ -171,24 +165,24 @@
    "position": 2.7
   },
   {
-   "page": "/stations/",
-   "impressions": 45,
-   "position": 45.7
-  },
-  {
    "page": "/ar/districts/west-oraija/",
-   "impressions": 18,
-   "position": 8.3
+   "impressions": 19,
+   "position": 8
   },
   {
    "page": "/ar/districts/al-shohda/",
-   "impressions": 15,
-   "position": 3.3
+   "impressions": 16,
+   "position": 3.6
+  },
+  {
+   "page": "/lines/orange-line/",
+   "impressions": 16,
+   "position": 12.6
   },
   {
    "page": "/ar/lines/",
-   "impressions": 15,
-   "position": 2.7
+   "impressions": 14,
+   "position": 2.9
   },
   {
    "page": "/districts/al-rawdah/",
@@ -197,8 +191,13 @@
   },
   {
    "page": "/lines/yellow-line/",
+   "impressions": 14,
+   "position": 7.4
+  },
+  {
+   "page": "/lines/blue-line/",
    "impressions": 13,
-   "position": 7.8
+   "position": 7
   },
   {
    "page": "/ar/destinations/haraj-bin-qasim/",
@@ -206,19 +205,14 @@
    "position": 7.8
   },
   {
-   "page": "/lines/blue-line/",
-   "impressions": 12,
-   "position": 7.5
-  },
-  {
-   "page": "/lines/orange-line/",
-   "impressions": 12,
-   "position": 15.6
-  },
-  {
    "page": "/destinations/al-othaim-mall/",
-   "impressions": 11,
-   "position": 30.9
+   "impressions": 12,
+   "position": 29.6
+  },
+  {
+   "page": "/ar/destinations/taibah-markets/",
+   "impressions": 10,
+   "position": 7.2
   },
   {
    "page": "/ar/districts/al-taawun/",
@@ -339,16 +333,18 @@
   }
  },
  "request_today": [
-  "https://riyadhmetro.fyi/ar/stations/al-jarradiyah/"
+  "https://riyadhmetro.fyi/ar/stations/al-rajhi-grand-mosque/",
+  "https://riyadhmetro.fyi/districts/al-dirah/",
+  "https://riyadhmetro.fyi/districts/al-mursalat/"
  ],
  "languages": {
   "en": {
-   "impressions": 375,
+   "impressions": 398,
    "clicks": 0
   },
   "ar": {
-   "impressions": 120,
-   "clicks": 1
+   "impressions": 119,
+   "clicks": 2
   }
  },
  "suggested_history": {
@@ -357,9 +353,9 @@
   "https://riyadhmetro.fyi/stations/khurais-road/": "2026-12-13",
   "https://riyadhmetro.fyi/stations/king-fahad-district-2/": "2026-11-29",
   "https://riyadhmetro.fyi/ar/stations/al-jarradiyah/": "2026-12-14",
-  "https://riyadhmetro.fyi/ar/stations/al-rajhi-grand-mosque/": "2026-12-01",
-  "https://riyadhmetro.fyi/districts/al-dirah/": "2026-12-01",
-  "https://riyadhmetro.fyi/districts/al-mursalat/": "2026-12-01",
+  "https://riyadhmetro.fyi/ar/stations/al-rajhi-grand-mosque/": "2026-12-15",
+  "https://riyadhmetro.fyi/districts/al-dirah/": "2026-12-15",
+  "https://riyadhmetro.fyi/districts/al-mursalat/": "2026-12-15",
   "https://riyadhmetro.fyi/districts/siyah/": "2026-12-02",
   "https://riyadhmetro.fyi/ar/districts/al-aziziyah/": "2026-12-02",
   "https://riyadhmetro.fyi/ar/stations/king-abdulaziz-road/": "2026-12-04",
