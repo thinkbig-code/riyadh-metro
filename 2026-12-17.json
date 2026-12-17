@@ -1,12 +1,12 @@
 {
  "site": "https://riyadhmetro.goatcounter.com",
- "generated": "2026-12-17T02:49:34Z",
+ "generated": "2026-12-17T07:20:48Z",
  "start": "2026-11-17",
  "end": "2026-12-18",
  "total": {
-  "total": 877,
+  "total": 878,
   "total_events": 202,
-  "total_utc": 877,
+  "total_utc": 878,
   "stats": [
    {
     "day": "2026-11-17",
@@ -461,7 +461,7 @@
     ],
     "daily": 13,
     "weekly": 187,
-    "monthly": 466
+    "monthly": 467
    },
    {
     "day": "2026-12-02",
@@ -883,7 +883,7 @@
      1
     ],
     "daily": 35,
-    "weekly": 74
+    "weekly": 75
    },
    {
     "day": "2026-12-16",
@@ -928,7 +928,7 @@
      0,
      0,
      0,
-     0,
+     1,
      0,
      0,
      0,
@@ -943,7 +943,7 @@
      0,
      0
     ],
-    "daily": 7
+    "daily": 8
    },
    {
     "day": "2026-12-18",
@@ -4404,6 +4404,16 @@
    }
   },
   {
+   "path": "/ar/destinations/al-othaim-mall",
+   "path_id": 114229718,
+   "title": "محطة مترو العثيم مول الربوة: محطة حي جرير (المسار البرتقالي)",
+   "event": false,
+   "count": 1,
+   "daily": {
+    "2026-12-17": 1
+   }
+  },
+  {
    "path": "/routes/kafd-to-riyadh-gallery-mall",
    "path_id": 114163551,
    "title": "KAFD to Riyadh Gallery Mall by metro: Time, Fare and Steps",
@@ -5076,9 +5086,9 @@
  ],
  "summary": {
   "_about": "visits = page loads only (events excluded; GoatCounter's own total adds them). visitor_days = visit/new + visit/return, one per browser per day, counted since the visit events exist; only the map page sends them, so people who opened just a station or district page are not in it. events_total = actions inside the map.",
-  "visits": 675,
+  "visits": 676,
   "events_total": 202,
-  "goatcounter_total_with_events": 877,
+  "goatcounter_total_with_events": 878,
   "page_loads_by_day": {
    "2026-11-17": 10,
    "2026-11-18": 21,
@@ -5110,7 +5120,7 @@
    "2026-12-14": 36,
    "2026-12-15": 31,
    "2026-12-16": 23,
-   "2026-12-17": 3
+   "2026-12-17": 4
   },
   "visitor_days_by_day": {
    "2026-11-17": 1,
@@ -6802,7 +6812,7 @@
   {
    "id": "www.bing.com",
    "name": "www.bing.com",
-   "count": 106,
+   "count": 107,
    "ref_scheme": "h"
   },
   {
@@ -7074,7 +7084,7 @@
   {
    "id": "eng",
    "name": "English",
-   "count": 584
+   "count": 585
   },
   {
    "id": "ara",
@@ -7121,7 +7131,7 @@
   {
    "id": "SA",
    "name": "Saudi Arabia",
-   "count": 684
+   "count": 685
   },
   {
    "id": "US",
@@ -7318,7 +7328,7 @@
   {
    "id": "desktop",
    "name": "",
-   "count": 290
+   "count": 291
   },
   {
    "id": "desktophd",
@@ -7335,7 +7345,7 @@
   {
    "id": "Chrome",
    "name": "Chrome",
-   "count": 581
+   "count": 582
   },
   {
    "id": "Safari",
@@ -7361,7 +7371,7 @@
   {
    "id": "Windows",
    "name": "Windows",
-   "count": 275
+   "count": 276
   },
   {
    "id": "iOS",

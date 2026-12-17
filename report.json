@@ -1,35 +1,43 @@
 {
  "host": "riyadhmetro.fyi",
- "generated": "2026-12-16",
+ "generated": "2026-12-17",
  "gsc_period": [
-  "2026-11-18",
-  "2026-12-16"
+  "2026-11-19",
+  "2026-12-17"
  ],
- "index_checked": "2026-12-16T12:31:09Z",
+ "index_checked": "2026-12-17T07:24:12Z",
  "low_ctr_queries": [
   {
+   "query": "map",
+   "impressions": 7,
+   "clicks": 0,
+   "position": 1,
+   "page": "/map/",
+   "lost_clicks": 1.96
+  },
+  {
    "query": "محطات المسار البرتقالي",
-   "impressions": 9,
+   "impressions": 7,
    "clicks": 0,
    "position": 1,
    "page": "/ar/lines/orange-line/",
-   "lost_clicks": 2.52
+   "lost_clicks": 1.96
   },
   {
    "query": "riyadh metro map",
-   "impressions": 39,
+   "impressions": 51,
    "clicks": 0,
-   "position": 7.6,
+   "position": 6.0,
    "page": "/map/",
-   "lost_clicks": 1.17
+   "lost_clicks": 1.53
   },
   {
-   "query": "map",
-   "impressions": 4,
+   "query": "riyadh metro maps",
+   "impressions": 3,
    "clicks": 0,
    "position": 1,
    "page": "/map/",
-   "lost_clicks": 1.12
+   "lost_clicks": 0.84
   },
   {
    "query": "خط المترو الازرق",
@@ -40,20 +48,20 @@
    "lost_clicks": 0.84
   },
   {
-   "query": "metro map riyadh",
-   "impressions": 15,
+   "query": "metro riyadh map",
+   "impressions": 22,
    "clicks": 0,
-   "position": 6.7,
+   "position": 8.8,
    "page": "/map/",
-   "lost_clicks": 0.45
+   "lost_clicks": 0.66
   },
   {
-   "query": "خريطة المترو",
-   "impressions": 12,
+   "query": "metro map riyadh",
+   "impressions": 18,
    "clicks": 0,
-   "position": 9.2,
-   "page": "/ar/map/",
-   "lost_clicks": 0.36
+   "position": 5.8,
+   "page": "/map/",
+   "lost_clicks": 0.54
   },
   {
    "query": "riyadh metro map pdf",
@@ -80,12 +88,12 @@
    "lost_clicks": 0.18
   },
   {
-   "query": "metro riyadh map",
-   "impressions": 16,
+   "query": "خريطة المترو",
+   "impressions": 10,
    "clicks": 0,
-   "position": 11.8,
-   "page": "/map/",
-   "lost_clicks": 0.16
+   "position": 10.8,
+   "page": "/ar/map/",
+   "lost_clicks": 0.1
   },
   {
    "query": "riyadh metro route map",
@@ -98,10 +106,10 @@
  ],
  "near_page_one": [
   {
-   "query": "metro riyadh map",
-   "impressions": 16,
-   "position": 11.8,
-   "page": "/map/"
+   "query": "خريطة المترو",
+   "impressions": 10,
+   "position": 10.8,
+   "page": "/ar/map/"
   },
   {
    "query": "riyadh metro route map",
@@ -114,6 +122,12 @@
    "impressions": 4,
    "position": 13.8,
    "page": "/districts/al-rawdah/"
+  },
+  {
+   "query": "saudi metro map",
+   "impressions": 4,
+   "position": 20.5,
+   "page": "/map/"
   },
   {
    "query": "abu dhabi square",
@@ -142,13 +156,13 @@
   },
   {
    "page": "/stations/",
-   "impressions": 50,
-   "position": 41.2
+   "impressions": 51,
+   "position": 40.4
   },
   {
    "page": "/ar/map/",
-   "impressions": 46,
-   "position": 2.8
+   "impressions": 44,
+   "position": 2.9
   },
   {
    "page": "/ar/districts/west-oraija/",
@@ -166,11 +180,6 @@
    "position": 12.6
   },
   {
-   "page": "/ar/lines/",
-   "impressions": 14,
-   "position": 2.9
-  },
-  {
    "page": "/districts/al-rawdah/",
    "impressions": 14,
    "position": 6.1
@@ -186,6 +195,11 @@
    "position": 7.4
   },
   {
+   "page": "/ar/lines/",
+   "impressions": 13,
+   "position": 3
+  },
+  {
    "page": "/ar/destinations/haraj-bin-qasim/",
    "impressions": 12,
    "position": 6.7
@@ -196,6 +210,11 @@
    "position": 7.8
   },
   {
+   "page": "/ar/districts/al-khalidiyah/",
+   "impressions": 11,
+   "position": 7
+  },
+  {
    "page": "/destinations/al-othaim-mall/",
    "impressions": 11,
    "position": 32.2
@@ -204,11 +223,6 @@
    "page": "/ar/districts/al-taawun/",
    "impressions": 10,
    "position": 2.6
-  },
-  {
-   "page": "/ar/districts/al-wisham/",
-   "impressions": 10,
-   "position": 3.5
   }
  ],
  "index_by_type": {
@@ -318,18 +332,14 @@
    "not_checked": 0
   }
  },
- "request_today": [
-  "https://riyadhmetro.fyi/districts/siyah/",
-  "https://riyadhmetro.fyi/ar/districts/al-aziziyah/",
-  "https://riyadhmetro.fyi/ar/districts/ar-rabie/"
- ],
+ "request_today": [],
  "languages": {
   "en": {
-   "impressions": 414,
+   "impressions": 440,
    "clicks": 0
   },
   "ar": {
-   "impressions": 119,
+   "impressions": 116,
    "clicks": 2
   }
  },

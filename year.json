@@ -1,12 +1,12 @@
 {
  "site": "https://riyadhmetro.goatcounter.com",
- "generated": "2026-12-17T02:50:39Z",
+ "generated": "2026-12-17T07:22:05Z",
  "start": "2025-12-17",
  "end": "2026-12-18",
  "total": {
-  "total": 5261,
+  "total": 5262,
   "total_events": 2062,
-  "total_utc": 5261,
+  "total_utc": 5262,
   "stats": [
    {
     "day": "2025-12-17",
@@ -10518,7 +10518,7 @@
      1
     ],
     "daily": 13,
-    "monthly": 466
+    "monthly": 467
    },
    {
     "day": "2026-12-02",
@@ -10971,7 +10971,7 @@
      1
     ],
     "daily": 32,
-    "weekly": 39
+    "weekly": 40
    },
    {
     "day": "2026-12-17",
@@ -10986,7 +10986,7 @@
      0,
      0,
      0,
-     0,
+     1,
      0,
      0,
      0,
@@ -11001,7 +11001,7 @@
      0,
      0
     ],
-    "daily": 7
+    "daily": 8
    },
    {
     "day": "2026-12-18",
@@ -13944,6 +13944,19 @@
    }
   },
   {
+   "path": "/ar/destinations/al-othaim-mall",
+   "path_id": 114229718,
+   "title": "محطة مترو العثيم مول الربوة: محطة حي جرير (المسار البرتقالي)",
+   "event": false,
+   "count": 4,
+   "daily": {
+    "2026-10-23": 1,
+    "2026-10-28": 1,
+    "2026-10-31": 1,
+    "2026-12-17": 1
+   }
+  },
+  {
    "path": "/districts/al-aqeeq",
    "path_id": 114056230,
    "title": "Nearest Metro Station to Al Aqeeq, Riyadh: KAFD (in the district)",
@@ -14955,18 +14968,6 @@
    "daily": {
     "2026-10-23": 1,
     "2026-11-05": 2
-   }
-  },
-  {
-   "path": "/ar/destinations/al-othaim-mall",
-   "path_id": 114229718,
-   "title": "محطة مترو العثيم مول الربوة: محطة حي جرير (المسار البرتقالي)",
-   "event": false,
-   "count": 3,
-   "daily": {
-    "2026-10-23": 1,
-    "2026-10-28": 1,
-    "2026-10-31": 1
    }
   },
   {
@@ -26246,9 +26247,9 @@
  ],
  "summary": {
   "_about": "visits = page loads only (events excluded; GoatCounter's own total adds them). visitor_days = visit/new + visit/return, one per browser per day, counted since the visit events exist; only the map page sends them, so people who opened just a station or district page are not in it. events_total = actions inside the map.",
-  "visits": 3199,
+  "visits": 3200,
   "events_total": 2062,
-  "goatcounter_total_with_events": 5261,
+  "goatcounter_total_with_events": 5262,
   "page_loads_by_day": {
    "2026-10-02": 2,
    "2026-10-03": 9,
@@ -26326,7 +26327,7 @@
    "2026-12-14": 36,
    "2026-12-15": 31,
    "2026-12-16": 23,
-   "2026-12-17": 3
+   "2026-12-17": 4
   },
   "visitor_days_by_day": {
    "2026-10-08": 96,
@@ -29100,7 +29101,7 @@
   {
    "id": "www.bing.com",
    "name": "www.bing.com",
-   "count": 167,
+   "count": 168,
    "ref_scheme": "h"
   },
   {
@@ -29378,7 +29379,7 @@
   {
    "id": "eng",
    "name": "English",
-   "count": 3629
+   "count": 3630
   },
   {
    "id": "ara",
@@ -29465,7 +29466,7 @@
   {
    "id": "SA",
    "name": "Saudi Arabia",
-   "count": 4381
+   "count": 4382
   },
   {
    "id": "US",
@@ -29727,7 +29728,7 @@
   {
    "id": "desktop",
    "name": "",
-   "count": 940
+   "count": 941
   },
   {
    "id": "desktophd",
@@ -29744,7 +29745,7 @@
   {
    "id": "Chrome",
    "name": "Chrome",
-   "count": 2900
+   "count": 2901
   },
   {
    "id": "Safari",
@@ -29775,7 +29776,7 @@
   {
    "id": "Windows",
    "name": "Windows",
-   "count": 844
+   "count": 845
   },
   {
    "id": "macOS",
