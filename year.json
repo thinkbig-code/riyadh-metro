@@ -1,12 +1,12 @@
 {
  "site": "https://riyadhmetro.goatcounter.com",
- "generated": "2026-12-17T10:35:11Z",
+ "generated": "2026-12-17T16:57:59Z",
  "start": "2025-12-17",
  "end": "2026-12-18",
  "total": {
-  "total": 5268,
+  "total": 5275,
   "total_events": 2063,
-  "total_utc": 5268,
+  "total_utc": 5275,
   "stats": [
    {
     "day": "2025-12-17",
@@ -10518,7 +10518,7 @@
      1
     ],
     "daily": 13,
-    "monthly": 473
+    "monthly": 480
    },
    {
     "day": "2026-12-02",
@@ -10971,7 +10971,7 @@
      1
     ],
     "daily": 32,
-    "weekly": 46
+    "weekly": 53
    },
    {
     "day": "2026-12-17",
@@ -10990,18 +10990,18 @@
      0,
      2,
      3,
+     2,
+     0,
      1,
-     0,
-     0,
-     0,
-     0,
+     3,
+     2,
      0,
      0,
      0,
      0,
      0
     ],
-    "daily": 14
+    "daily": 21
    },
    {
     "day": "2026-12-18",
@@ -11310,7 +11310,7 @@
    "path_id": 110710457,
    "title": "Riyadh Metro Map 2026: All Lines and Stations (Image and Interactive)",
    "event": false,
-   "count": 111,
+   "count": 112,
    "daily": {
     "2026-10-09": 2,
     "2026-10-10": 3,
@@ -11363,7 +11363,7 @@
     "2026-12-13": 2,
     "2026-12-14": 3,
     "2026-12-15": 1,
-    "2026-12-17": 2
+    "2026-12-17": 3
    }
   },
   {
@@ -12040,6 +12040,25 @@
    }
   },
   {
+   "path": "/districts/al-qadisiyah",
+   "path_id": 113291536,
+   "title": "Nearest Metro Station to Al Qadisiyah, Riyadh: King Fahad Stadium, 3.4 km",
+   "event": false,
+   "count": 11,
+   "daily": {
+    "2026-10-20": 1,
+    "2026-10-24": 2,
+    "2026-10-29": 1,
+    "2026-11-01": 1,
+    "2026-11-04": 1,
+    "2026-11-05": 1,
+    "2026-11-21": 1,
+    "2026-11-28": 1,
+    "2026-11-29": 1,
+    "2026-12-17": 1
+   }
+  },
+  {
    "path": "/ar/rules",
    "path_id": 113228104,
    "title": "قواعد وغرامات مترو الرياض 2026: التذاكر وبطاقة درب والأخطاء الشائعة",
@@ -12172,24 +12191,6 @@
     "2026-11-11": 1,
     "2026-11-16": 2,
     "2026-12-08": 1
-   }
-  },
-  {
-   "path": "/districts/al-qadisiyah",
-   "path_id": 113291536,
-   "title": "Nearest Metro Station to Al Qadisiyah, Riyadh: King Fahad Stadium, 3.4 km",
-   "event": false,
-   "count": 10,
-   "daily": {
-    "2026-10-20": 1,
-    "2026-10-24": 2,
-    "2026-10-29": 1,
-    "2026-11-01": 1,
-    "2026-11-04": 1,
-    "2026-11-05": 1,
-    "2026-11-21": 1,
-    "2026-11-28": 1,
-    "2026-11-29": 1
    }
   },
   {
@@ -12694,6 +12695,21 @@
    }
   },
   {
+   "path": "/districts/al-malqa",
+   "path_id": 116254618,
+   "title": "Nearest Metro Station to Al Malqa, Riyadh: Dr Sulaiman Al Habib, 3.2 km",
+   "event": false,
+   "count": 7,
+   "daily": {
+    "2026-10-29": 1,
+    "2026-11-07": 1,
+    "2026-11-10": 1,
+    "2026-11-11": 1,
+    "2026-12-06": 2,
+    "2026-12-17": 1
+   }
+  },
+  {
    "path": "/ar/destinations/via-riyadh",
    "path_id": 114708731,
    "title": "محطة مترو ڤيا رياض: محطة جامعة الملك سعود (المسار الأحمر)",
@@ -12941,20 +12957,6 @@
     "2026-11-06": 1,
     "2026-11-08": 1,
     "2026-11-09": 2
-   }
-  },
-  {
-   "path": "/districts/al-malqa",
-   "path_id": 116254618,
-   "title": "Nearest Metro Station to Al Malqa, Riyadh: Dr Sulaiman Al Habib, 3.2 km",
-   "event": false,
-   "count": 6,
-   "daily": {
-    "2026-10-29": 1,
-    "2026-11-07": 1,
-    "2026-11-10": 1,
-    "2026-11-11": 1,
-    "2026-12-06": 2
    }
   },
   {
@@ -13834,6 +13836,19 @@
    }
   },
   {
+   "path": "/ar/stations/dr-sulaiman-al-habib",
+   "path_id": 117411068,
+   "title": "محطة د. سليمان الحبيب، مترو الرياض: المسار الأزرق (رقم 2)",
+   "event": false,
+   "count": 4,
+   "daily": {
+    "2026-11-01": 1,
+    "2026-11-16": 1,
+    "2026-12-06": 1,
+    "2026-12-17": 1
+   }
+  },
+  {
    "path": "/ar/stations/riyadh-exhibition-center",
    "path_id": 116745513,
    "title": "محطة مركز الرياض للمعارض، مترو الرياض: المسار الأحمر (رقم 34)",
@@ -14612,18 +14627,6 @@
    }
   },
   {
-   "path": "/ar/stations/dr-sulaiman-al-habib",
-   "path_id": 117411068,
-   "title": "محطة د. سليمان الحبيب، مترو الرياض: المسار الأزرق (رقم 2)",
-   "event": false,
-   "count": 3,
-   "daily": {
-    "2026-11-01": 1,
-    "2026-11-16": 1,
-    "2026-12-06": 1
-   }
-  },
-  {
    "path": "/ar/districts/al-maizalah",
    "path_id": 117381752,
    "title": "أقرب محطة مترو لحي المعيزلة في الرياض: محطة استاد الملك فهد (داخل الحي)",
@@ -15230,6 +15233,18 @@
    }
   },
   {
+   "path": "/ar/districts/al-malaz",
+   "path_id": 112035044,
+   "title": "أقرب محطة مترو لحي الملز في الرياض: محطة الملز (داخل الحي)",
+   "event": false,
+   "count": 3,
+   "daily": {
+    "2026-10-14": 1,
+    "2026-12-13": 1,
+    "2026-12-17": 1
+   }
+  },
+  {
    "path": "/stations/king-saud-university",
    "path_id": 112015343,
    "title": "King Saud University Metro Station, Riyadh: Red Line, No. 26",
@@ -15753,6 +15768,17 @@
    "count": 2,
    "daily": {
     "2026-12-08": 2
+   }
+  },
+  {
+   "path": "/ar/destinations/prince-faisal-bin-fahd-stadium",
+   "path_id": 131925757,
+   "title": "محطة مترو ملعب الأمير فيصل بن فهد: محطة الملز، 9 دقائق سيراً",
+   "event": false,
+   "count": 2,
+   "daily": {
+    "2026-12-05": 1,
+    "2026-12-17": 1
    }
   },
   {
@@ -16315,6 +16341,17 @@
    "daily": {
     "2026-10-30": 1,
     "2026-11-01": 1
+   }
+  },
+  {
+   "path": "/ar/districts/king-abdullah",
+   "path_id": 116872690,
+   "title": "أقرب محطة مترو لحي الملك عبدالله: محطة مركز الرياض للمعارض (داخل الحي)",
+   "event": false,
+   "count": 2,
+   "daily": {
+    "2026-10-30": 1,
+    "2026-12-17": 1
    }
   },
   {
@@ -16990,17 +17027,6 @@
    "daily": {
     "2026-10-14": 1,
     "2026-10-17": 1
-   }
-  },
-  {
-   "path": "/ar/districts/al-malaz",
-   "path_id": 112035044,
-   "title": "أقرب محطة مترو لحي الملز في الرياض: محطة الملز (داخل الحي)",
-   "event": false,
-   "count": 2,
-   "daily": {
-    "2026-10-14": 1,
-    "2026-12-13": 1
    }
   },
   {
@@ -18261,16 +18287,6 @@
    "path": "/districts/tuwaiq",
    "path_id": 132083513,
    "title": "Nearest Metro Station to Tuwaiq, Riyadh: Jeddah Road (in the district)",
-   "event": false,
-   "count": 1,
-   "daily": {
-    "2026-12-05": 1
-   }
-  },
-  {
-   "path": "/ar/destinations/prince-faisal-bin-fahd-stadium",
-   "path_id": 131925757,
-   "title": "محطة مترو ملعب الأمير فيصل بن فهد: محطة الملز، 9 دقائق سيراً",
    "event": false,
    "count": 1,
    "daily": {
@@ -20085,16 +20101,6 @@
    "count": 1,
    "daily": {
     "2026-10-31": 1
-   }
-  },
-  {
-   "path": "/ar/districts/king-abdullah",
-   "path_id": 116872690,
-   "title": "أقرب محطة مترو لحي الملك عبدالله: محطة مركز الرياض للمعارض (داخل الحي)",
-   "event": false,
-   "count": 1,
-   "daily": {
-    "2026-10-30": 1
    }
   },
   {
@@ -26250,9 +26256,9 @@
  ],
  "summary": {
   "_about": "visits = page loads only (events excluded; GoatCounter's own total adds them). visitor_days = visit/new + visit/return, one per browser per day, counted since the visit events exist; only the map page sends them, so people who opened just a station or district page are not in it. events_total = actions inside the map.",
-  "visits": 3205,
+  "visits": 3212,
   "events_total": 2063,
-  "goatcounter_total_with_events": 5268,
+  "goatcounter_total_with_events": 5275,
   "page_loads_by_day": {
    "2026-10-02": 2,
    "2026-10-03": 9,
@@ -26330,7 +26336,7 @@
    "2026-12-14": 36,
    "2026-12-15": 31,
    "2026-12-16": 23,
-   "2026-12-17": 9
+   "2026-12-17": 16
   },
   "visitor_days_by_day": {
    "2026-10-08": 96,
@@ -26839,7 +26845,7 @@
   "/map": [
    {
     "name": "Google",
-    "count": 42
+    "count": 43
    },
    {
     "name": "www.bing.com",
@@ -27450,6 +27456,16 @@
     "count": 1
    }
   ],
+  "/districts/al-qadisiyah": [
+   {
+    "name": "chatgpt.com",
+    "count": 8
+   },
+   {
+    "name": "Google",
+    "count": 3
+   }
+  ],
   "/ar/rules": [
    {
     "name": "www.bing.com",
@@ -27550,16 +27566,6 @@
    {
     "name": "riyadhmetro.fyi/ar/stations",
     "count": 1
-   }
-  ],
-  "/districts/al-qadisiyah": [
-   {
-    "name": "chatgpt.com",
-    "count": 8
-   },
-   {
-    "name": "Google",
-    "count": 2
    }
   ],
   "/ar/districts/al-yasmeen": [
@@ -28067,7 +28073,7 @@
    },
    {
     "path": "/map",
-    "count": 42
+    "count": 43
    },
    {
     "path": "/ar/districts/al-qadisiyah",
@@ -28250,6 +28256,10 @@
     "count": 3
    },
    {
+    "path": "/districts/al-qadisiyah",
+    "count": 3
+   },
+   {
     "path": "/ar/rules",
     "count": 3
    },
@@ -28268,10 +28278,6 @@
    {
     "path": "/rules",
     "count": 3
-   },
-   {
-    "path": "/districts/al-qadisiyah",
-    "count": 2
    },
    {
     "path": "/districts/al-nahdah",
@@ -28304,11 +28310,11 @@
     "count": 10
    },
    {
-    "path": "/districts/ar-rabwah",
+    "path": "/districts/al-qadisiyah",
     "count": 8
    },
    {
-    "path": "/districts/al-qadisiyah",
+    "path": "/districts/ar-rabwah",
     "count": 8
    },
    {
@@ -29080,19 +29086,19 @@
  "toprefs": [
   {
    "name": "",
-   "count": 2343,
+   "count": 2345,
    "ref_scheme": "o"
   },
   {
    "id": "Google",
    "name": "Google",
-   "count": 1138,
+   "count": 1140,
    "ref_scheme": "g"
   },
   {
    "id": "chatgpt.com",
    "name": "chatgpt.com",
-   "count": 473,
+   "count": 474,
    "ref_scheme": "c"
   },
   {
@@ -29104,7 +29110,7 @@
   {
    "id": "www.bing.com",
    "name": "www.bing.com",
-   "count": 169,
+   "count": 170,
    "ref_scheme": "h"
   },
   {
@@ -29122,7 +29128,7 @@
   {
    "id": "Yahoo",
    "name": "Yahoo",
-   "count": 59,
+   "count": 60,
    "ref_scheme": "g"
   },
   {
@@ -29382,17 +29388,17 @@
   {
    "id": "eng",
    "name": "English",
-   "count": 3634
+   "count": 3638
   },
   {
    "id": "ara",
    "name": "Arabic",
-   "count": 1475
+   "count": 1477
   },
   {
    "id": "(unknown)",
    "name": "(unknown)",
-   "count": 51
+   "count": 52
   },
   {
    "id": "rus",
@@ -29469,7 +29475,7 @@
   {
    "id": "SA",
    "name": "Saudi Arabia",
-   "count": 4387
+   "count": 4392
   },
   {
    "id": "US",
@@ -29484,7 +29490,7 @@
   {
    "id": "GB",
    "name": "United Kingdom",
-   "count": 99
+   "count": 100
   },
   {
    "id": "NL",
@@ -29579,7 +29585,7 @@
   {
    "id": "RU",
    "name": "Russia",
-   "count": 8
+   "count": 9
   },
   {
    "id": "SE",
@@ -29721,7 +29727,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 4099
+   "count": 4101
   },
   {
    "id": "tablet",
@@ -29731,12 +29737,12 @@
   {
    "id": "desktop",
    "name": "",
-   "count": 946
+   "count": 950
   },
   {
    "id": "desktophd",
    "name": "",
-   "count": 106
+   "count": 107
   },
   {
    "id": "unknown",
@@ -29748,7 +29754,7 @@
   {
    "id": "Chrome",
    "name": "Chrome",
-   "count": 2905
+   "count": 2911
   },
   {
    "id": "Safari",
@@ -29757,7 +29763,7 @@
   },
   {
    "name": "",
-   "count": 77
+   "count": 78
   },
   {
    "id": "Firefox",
@@ -29774,12 +29780,12 @@
   {
    "id": "Android",
    "name": "Android",
-   "count": 1915
+   "count": 1917
   },
   {
    "id": "Windows",
    "name": "Windows",
-   "count": 850
+   "count": 854
   },
   {
    "id": "macOS",
@@ -29798,7 +29804,7 @@
   },
   {
    "name": "",
-   "count": 3
+   "count": 4
   }
  ],
  "campaigns": []
