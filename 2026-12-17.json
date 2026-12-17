@@ -1,12 +1,12 @@
 {
  "site": "https://riyadhmetro.goatcounter.com",
- "generated": "2026-12-17T07:20:48Z",
+ "generated": "2026-12-17T10:34:06Z",
  "start": "2026-11-17",
  "end": "2026-12-18",
  "total": {
-  "total": 878,
-  "total_events": 202,
-  "total_utc": 878,
+  "total": 884,
+  "total_events": 203,
+  "total_utc": 884,
   "stats": [
    {
     "day": "2026-11-17",
@@ -461,7 +461,7 @@
     ],
     "daily": 13,
     "weekly": 187,
-    "monthly": 467
+    "monthly": 473
    },
    {
     "day": "2026-12-02",
@@ -883,7 +883,7 @@
      1
     ],
     "daily": 35,
-    "weekly": 75
+    "weekly": 81
    },
    {
     "day": "2026-12-16",
@@ -930,9 +930,9 @@
      0,
      1,
      0,
-     0,
-     0,
-     0,
+     2,
+     3,
+     1,
      0,
      0,
      0,
@@ -943,7 +943,7 @@
      0,
      0
     ],
-    "daily": 8
+    "daily": 14
    },
    {
     "day": "2026-12-18",
@@ -983,7 +983,7 @@
    "path_id": 109278741,
    "title": "Interactive Riyadh Metro Map: all 6 lines",
    "event": false,
-   "count": 98,
+   "count": 99,
    "daily": {
     "2026-11-17": 1,
     "2026-11-18": 7,
@@ -1013,7 +1013,7 @@
     "2026-12-14": 8,
     "2026-12-15": 4,
     "2026-12-16": 4,
-    "2026-12-17": 2
+    "2026-12-17": 3
    }
   },
   {
@@ -1058,7 +1058,7 @@
    "path_id": 110710457,
    "title": "Riyadh Metro Map 2026: All Lines and Stations (Image and Interactive)",
    "event": false,
-   "count": 42,
+   "count": 44,
    "daily": {
     "2026-11-17": 1,
     "2026-11-18": 2,
@@ -1080,7 +1080,8 @@
     "2026-12-10": 3,
     "2026-12-13": 2,
     "2026-12-14": 3,
-    "2026-12-15": 1
+    "2026-12-15": 1,
+    "2026-12-17": 2
    }
   },
   {
@@ -1088,7 +1089,7 @@
    "path_id": 110708664,
    "title": "en",
    "event": true,
-   "count": 28,
+   "count": 29,
    "daily": {
     "2026-11-18": 4,
     "2026-11-19": 2,
@@ -1107,7 +1108,7 @@
     "2026-12-11": 2,
     "2026-12-14": 1,
     "2026-12-16": 1,
-    "2026-12-17": 1
+    "2026-12-17": 2
    }
   },
   {
@@ -1314,6 +1315,18 @@
    }
   },
   {
+   "path": "/ar/stations/sabic",
+   "path_id": 126760081,
+   "title": "محطة سابك، مترو الرياض: المسار الأصفر والمسار البنفسجي (رقم 63)",
+   "event": false,
+   "count": 4,
+   "daily": {
+    "2026-11-25": 2,
+    "2026-12-09": 1,
+    "2026-12-17": 1
+   }
+  },
+  {
    "path": "/lines/green-line",
    "path_id": 126335953,
    "title": "Riyadh Metro Green Line (Line 5): Stations, Map and Hours",
@@ -1499,17 +1512,6 @@
    "daily": {
     "2026-12-02": 1,
     "2026-12-14": 2
-   }
-  },
-  {
-   "path": "/ar/stations/sabic",
-   "path_id": 126760081,
-   "title": "محطة سابك، مترو الرياض: المسار الأصفر والمسار البنفسجي (رقم 63)",
-   "event": false,
-   "count": 3,
-   "daily": {
-    "2026-11-25": 2,
-    "2026-12-09": 1
    }
   },
   {
@@ -4194,6 +4196,16 @@
    }
   },
   {
+   "path": "/ar/stations/skirinah",
+   "path_id": 116227052,
+   "title": "محطة سكيرينة، مترو الرياض: المسار الأزرق (رقم 20)",
+   "event": false,
+   "count": 1,
+   "daily": {
+    "2026-12-17": 1
+   }
+  },
+  {
    "path": "/districts/al-saadah",
    "path_id": 115668230,
    "title": "Nearest Metro Station to Al Saadah, Riyadh: An Naseem (in the district)",
@@ -5086,9 +5098,9 @@
  ],
  "summary": {
   "_about": "visits = page loads only (events excluded; GoatCounter's own total adds them). visitor_days = visit/new + visit/return, one per browser per day, counted since the visit events exist; only the map page sends them, so people who opened just a station or district page are not in it. events_total = actions inside the map.",
-  "visits": 676,
-  "events_total": 202,
-  "goatcounter_total_with_events": 878,
+  "visits": 681,
+  "events_total": 203,
+  "goatcounter_total_with_events": 884,
   "page_loads_by_day": {
    "2026-11-17": 10,
    "2026-11-18": 21,
@@ -5120,7 +5132,7 @@
    "2026-12-14": 36,
    "2026-12-15": 31,
    "2026-12-16": 23,
-   "2026-12-17": 4
+   "2026-12-17": 9
   },
   "visitor_days_by_day": {
    "2026-11-17": 1,
@@ -5152,10 +5164,10 @@
    "2026-12-14": 7,
    "2026-12-15": 3,
    "2026-12-16": 4,
-   "2026-12-17": 2
+   "2026-12-17": 3
   },
-  "visitor_days": 106,
-  "return_rate": 0.264,
+  "visitor_days": 107,
+  "return_rate": 0.271,
   "routes": 49,
   "routes_not_found": 0,
   "routes_per_visit": 0.07,
@@ -5182,7 +5194,7 @@
   },
   "visitors_new_return": {
    "new": 78,
-   "return": 28
+   "return": 29
   },
   "top_routes": [
    {
@@ -5335,7 +5347,7 @@
   "/": [
    {
     "name": "(direct or unknown)",
-    "count": 71
+    "count": 72
    },
    {
     "name": "riyadhmetro.fyi/map",
@@ -5413,7 +5425,7 @@
    },
    {
     "name": "Google",
-    "count": 2
+    "count": 4
    },
    {
     "name": "com.reddit.frontpage",
@@ -5660,6 +5672,12 @@
     "count": 5
    }
   ],
+  "/ar/stations/sabic": [
+   {
+    "name": "chatgpt.com",
+    "count": 4
+   }
+  ],
   "/lines/green-line": [
    {
     "name": "(direct or unknown)",
@@ -5832,12 +5850,6 @@
    {
     "name": "duckduckgo.com",
     "count": 1
-   }
-  ],
-  "/ar/stations/sabic": [
-   {
-    "name": "chatgpt.com",
-    "count": 3
    }
   ],
   "/destinations/prince-sultan-military-medical-city": [
@@ -6089,7 +6101,7 @@
   "(direct or unknown)": [
    {
     "path": "/",
-    "count": 71
+    "count": 72
    },
    {
     "path": "/ar/districts/qurtubah",
@@ -6224,6 +6236,10 @@
   ],
   "Google": [
    {
+    "path": "/map",
+    "count": 4
+   },
+   {
     "path": "/ar/districts/al-yamamah",
     "count": 4
    },
@@ -6242,10 +6258,6 @@
    {
     "path": "/ar/destinations/ksau-hs",
     "count": 3
-   },
-   {
-    "path": "/map",
-    "count": 2
    },
    {
     "path": "/ar/districts/al-uraija",
@@ -6440,6 +6452,10 @@
     "count": 4
    },
    {
+    "path": "/ar/stations/sabic",
+    "count": 4
+   },
+   {
     "path": "/ar/destinations/sahara-mall",
     "count": 4
    },
@@ -6457,10 +6473,6 @@
    },
    {
     "path": "/ar/stations/king-fahad-stadium",
-    "count": 3
-   },
-   {
-    "path": "/ar/stations/sabic",
     "count": 3
    },
    {
@@ -6800,25 +6812,25 @@
  "toprefs": [
   {
    "name": "",
-   "count": 368,
+   "count": 370,
    "ref_scheme": "o"
   },
   {
    "id": "chatgpt.com",
    "name": "chatgpt.com",
-   "count": 175,
+   "count": 176,
    "ref_scheme": "c"
   },
   {
    "id": "www.bing.com",
    "name": "www.bing.com",
-   "count": 107,
+   "count": 108,
    "ref_scheme": "h"
   },
   {
    "id": "Google",
    "name": "Google",
-   "count": 67,
+   "count": 69,
    "ref_scheme": "g"
   },
   {
@@ -7084,12 +7096,12 @@
   {
    "id": "eng",
    "name": "English",
-   "count": 585
+   "count": 589
   },
   {
    "id": "ara",
    "name": "Arabic",
-   "count": 253
+   "count": 254
   },
   {
    "id": "(unknown)",
@@ -7099,7 +7111,7 @@
   {
    "id": "rus",
    "name": "Russian",
-   "count": 8
+   "count": 9
   },
   {
    "id": "zho",
@@ -7131,7 +7143,7 @@
   {
    "id": "SA",
    "name": "Saudi Arabia",
-   "count": 685
+   "count": 690
   },
   {
    "id": "US",
@@ -7189,6 +7201,11 @@
    "count": 3
   },
   {
+   "id": "RU",
+   "name": "Russia",
+   "count": 3
+  },
+  {
    "id": "SG",
    "name": "Singapore",
    "count": 3
@@ -7231,11 +7248,6 @@
   {
    "id": "PH",
    "name": "Philippines",
-   "count": 2
-  },
-  {
-   "id": "RU",
-   "name": "Russia",
    "count": 2
   },
   {
@@ -7318,7 +7330,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 549
+   "count": 550
   },
   {
    "id": "tablet",
@@ -7328,7 +7340,7 @@
   {
    "id": "desktop",
    "name": "",
-   "count": 291
+   "count": 296
   },
   {
    "id": "desktophd",
@@ -7345,17 +7357,17 @@
   {
    "id": "Chrome",
    "name": "Chrome",
-   "count": 582
+   "count": 586
   },
   {
    "id": "Safari",
    "name": "Safari",
-   "count": 267
+   "count": 268
   },
   {
    "id": "Firefox",
    "name": "Firefox",
-   "count": 15
+   "count": 16
   },
   {
    "name": "",
@@ -7371,12 +7383,12 @@
   {
    "id": "Windows",
    "name": "Windows",
-   "count": 276
+   "count": 281
   },
   {
    "id": "iOS",
    "name": "iOS",
-   "count": 274
+   "count": 275
   },
   {
    "id": "Linux",
