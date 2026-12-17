@@ -1,12 +1,12 @@
 {
  "site": "https://riyadhmetro.goatcounter.com",
- "generated": "2026-12-17T16:57:59Z",
+ "generated": "2026-12-17T21:31:11Z",
  "start": "2025-12-17",
  "end": "2026-12-18",
  "total": {
-  "total": 5275,
-  "total_events": 2063,
-  "total_utc": 5275,
+  "total": 5309,
+  "total_events": 2087,
+  "total_utc": 5309,
   "stats": [
    {
     "day": "2025-12-17",
@@ -10518,7 +10518,7 @@
      1
     ],
     "daily": 13,
-    "monthly": 480
+    "monthly": 514
    },
    {
     "day": "2026-12-02",
@@ -10971,7 +10971,7 @@
      1
     ],
     "daily": 32,
-    "weekly": 53
+    "weekly": 87
    },
    {
     "day": "2026-12-17",
@@ -10997,17 +10997,17 @@
      2,
      0,
      0,
-     0,
-     0,
-     0
+     14,
+     6,
+     12
     ],
-    "daily": 21
+    "daily": 53
    },
    {
     "day": "2026-12-18",
     "hourly": [
      0,
-     0,
+     2,
      0,
      0,
      0,
@@ -11031,7 +11031,7 @@
      0,
      0
     ],
-    "daily": 0
+    "daily": 2
    }
   ]
  },
@@ -11041,7 +11041,7 @@
    "path_id": 109278741,
    "title": "Interactive Riyadh Metro Map: all 6 lines",
    "event": false,
-   "count": 931,
+   "count": 938,
    "daily": {
     "2026-10-02": 2,
     "2026-10-03": 9,
@@ -11117,7 +11117,8 @@
     "2026-12-14": 8,
     "2026-12-15": 4,
     "2026-12-16": 4,
-    "2026-12-17": 3
+    "2026-12-17": 9,
+    "2026-12-18": 1
    }
   },
   {
@@ -11125,7 +11126,7 @@
    "path_id": 110432364,
    "title": "en",
    "event": true,
-   "count": 700,
+   "count": 704,
    "daily": {
     "2026-10-08": 96,
     "2026-10-09": 47,
@@ -11193,7 +11194,8 @@
     "2026-12-14": 6,
     "2026-12-15": 3,
     "2026-12-16": 3,
-    "2026-12-17": 1
+    "2026-12-17": 4,
+    "2026-12-18": 1
    }
   },
   {
@@ -11247,7 +11249,7 @@
    "path_id": 110708664,
    "title": "en",
    "event": true,
-   "count": 135,
+   "count": 137,
    "daily": {
     "2026-10-09": 2,
     "2026-10-10": 4,
@@ -11302,7 +11304,7 @@
     "2026-12-11": 2,
     "2026-12-14": 1,
     "2026-12-16": 1,
-    "2026-12-17": 2
+    "2026-12-17": 4
    }
   },
   {
@@ -12622,6 +12624,22 @@
    }
   },
   {
+   "path": "/ar/districts/al-taawun",
+   "path_id": 111501833,
+   "title": "أقرب محطة مترو لحي التعاون في الرياض: محطة طريق عثمان بن عفان، 3.1 كم",
+   "event": false,
+   "count": 8,
+   "daily": {
+    "2026-10-11": 1,
+    "2026-10-30": 1,
+    "2026-10-31": 1,
+    "2026-11-02": 1,
+    "2026-11-10": 2,
+    "2026-11-27": 1,
+    "2026-12-17": 1
+   }
+  },
+  {
    "path": "/ar/districts/al-nafel",
    "path_id": 111088602,
    "title": "أقرب محطة مترو لحي النفل في الرياض: محطة الربيع (داخل الحي)",
@@ -12853,21 +12871,6 @@
     "2026-10-22": 1,
     "2026-10-29": 1,
     "2026-11-18": 2
-   }
-  },
-  {
-   "path": "/ar/districts/al-taawun",
-   "path_id": 111501833,
-   "title": "أقرب محطة مترو لحي التعاون في الرياض: محطة طريق عثمان بن عفان، 3.1 كم",
-   "event": false,
-   "count": 7,
-   "daily": {
-    "2026-10-11": 1,
-    "2026-10-30": 1,
-    "2026-10-31": 1,
-    "2026-11-02": 1,
-    "2026-11-10": 2,
-    "2026-11-27": 1
    }
   },
   {
@@ -14452,6 +14455,17 @@
    }
   },
   {
+   "path": "route/harun/alinma",
+   "path_id": 136708724,
+   "title": "en|map|ok",
+   "event": true,
+   "count": 3,
+   "daily": {
+    "2026-12-16": 1,
+    "2026-12-17": 2
+   }
+  },
+  {
    "path": "/routes/riyadh-airport-to-granada-mall",
    "path_id": 130689993,
    "title": "Riyadh Airport to Granada Mall by metro: Time, Fare and Steps",
@@ -15740,14 +15754,23 @@
    }
   },
   {
-   "path": "route/harun/alinma",
-   "path_id": 136708724,
-   "title": "en|map|ok",
+   "path": "/ar/destinations/al-hamra-square",
+   "path_id": 137155786,
+   "title": "محطة مترو الحمراء سكوير: محطة طريق خالد بن الوليد، 7 دقائق سيراً",
+   "event": false,
+   "count": 2,
+   "daily": {
+    "2026-12-17": 2
+   }
+  },
+  {
+   "path": "view/harun/alinma",
+   "path_id": 136814218,
+   "title": "en|details",
    "event": true,
    "count": 2,
    "daily": {
-    "2026-12-16": 1,
-    "2026-12-17": 1
+    "2026-12-17": 2
    }
   },
   {
@@ -16803,6 +16826,17 @@
    }
   },
   {
+   "path": "app/open/-",
+   "path_id": 113252275,
+   "title": "en",
+   "event": true,
+   "count": 2,
+   "daily": {
+    "2026-10-20": 1,
+    "2026-12-17": 1
+   }
+  },
+  {
    "path": "route/kfl/gosi",
    "path_id": 113241137,
    "title": "en|map|ok",
@@ -17804,9 +17838,149 @@
    }
   },
   {
-   "path": "view/harun/alinma",
-   "path_id": 136814218,
+   "path": "route/rajhi/harun",
+   "path_id": 137169979,
+   "title": "en|map|ok",
+   "event": true,
+   "count": 1,
+   "daily": {
+    "2026-12-17": 1
+   }
+  },
+  {
+   "path": "route/jarir/harun",
+   "path_id": 137169376,
+   "title": "en|map|ok",
+   "event": true,
+   "count": 1,
+   "daily": {
+    "2026-12-17": 1
+   }
+  },
+  {
+   "path": "route/malaz/harun",
+   "path_id": 137169043,
+   "title": "en|map|ok",
+   "event": true,
+   "count": 1,
+   "daily": {
+    "2026-12-17": 1
+   }
+  },
+  {
+   "path": "route/railway/harun",
+   "path_id": 137168489,
+   "title": "en|map|ok",
+   "event": true,
+   "count": 1,
+   "daily": {
+    "2026-12-17": 1
+   }
+  },
+  {
+   "path": "route/industrial/harun",
+   "path_id": 137168079,
+   "title": "en|map|ok",
+   "event": true,
+   "count": 1,
+   "daily": {
+    "2026-12-17": 1
+   }
+  },
+  {
+   "path": "view/hokm/harun",
+   "path_id": 137164893,
    "title": "en|details",
+   "event": true,
+   "count": 1,
+   "daily": {
+    "2026-12-17": 1
+   }
+  },
+  {
+   "path": "route/hokm/harun",
+   "path_id": 137164856,
+   "title": "en|map|ok",
+   "event": true,
+   "count": 1,
+   "daily": {
+    "2026-12-17": 1
+   }
+  },
+  {
+   "path": "route/kfl/harun",
+   "path_id": 137161525,
+   "title": "en|map|ok",
+   "event": true,
+   "count": 1,
+   "daily": {
+    "2026-12-17": 1
+   }
+  },
+  {
+   "path": "view/alinma/harun",
+   "path_id": 137159418,
+   "title": "en|details",
+   "event": true,
+   "count": 1,
+   "daily": {
+    "2026-12-17": 1
+   }
+  },
+  {
+   "path": "route/alinma/harun",
+   "path_id": 137159375,
+   "title": "en|map|ok",
+   "event": true,
+   "count": 1,
+   "daily": {
+    "2026-12-17": 1
+   }
+  },
+  {
+   "path": "route/hokm/alinma",
+   "path_id": 137145618,
+   "title": "en|map|ok",
+   "event": true,
+   "count": 1,
+   "daily": {
+    "2026-12-17": 1
+   }
+  },
+  {
+   "path": "route/hilla/alinma",
+   "path_id": 137145100,
+   "title": "en|map|ok",
+   "event": true,
+   "count": 1,
+   "daily": {
+    "2026-12-17": 1
+   }
+  },
+  {
+   "path": "route/margab/alinma",
+   "path_id": 137144701,
+   "title": "en|map|ok",
+   "event": true,
+   "count": 1,
+   "daily": {
+    "2026-12-17": 1
+   }
+  },
+  {
+   "path": "view/salhiyah/alinma",
+   "path_id": 137144518,
+   "title": "en|details",
+   "event": true,
+   "count": 1,
+   "daily": {
+    "2026-12-17": 1
+   }
+  },
+  {
+   "path": "route/salhiyah/alinma",
+   "path_id": 137144468,
+   "title": "en|map|ok",
    "event": true,
    "count": 1,
    "daily": {
@@ -21478,16 +21652,6 @@
    "path_id": 113252481,
    "title": "محطة مترو مستشفى الحمادي (العليا): محطة العروبة، 12 دقيقة سيراً",
    "event": false,
-   "count": 1,
-   "daily": {
-    "2026-10-20": 1
-   }
-  },
-  {
-   "path": "app/open/-",
-   "path_id": 113252275,
-   "title": "en",
-   "event": true,
    "count": 1,
    "daily": {
     "2026-10-20": 1
@@ -26256,9 +26420,9 @@
  ],
  "summary": {
   "_about": "visits = page loads only (events excluded; GoatCounter's own total adds them). visitor_days = visit/new + visit/return, one per browser per day, counted since the visit events exist; only the map page sends them, so people who opened just a station or district page are not in it. events_total = actions inside the map.",
-  "visits": 3212,
-  "events_total": 2063,
-  "goatcounter_total_with_events": 5275,
+  "visits": 3222,
+  "events_total": 2087,
+  "goatcounter_total_with_events": 5309,
   "page_loads_by_day": {
    "2026-10-02": 2,
    "2026-10-03": 9,
@@ -26336,7 +26500,8 @@
    "2026-12-14": 36,
    "2026-12-15": 31,
    "2026-12-16": 23,
-   "2026-12-17": 16
+   "2026-12-17": 25,
+   "2026-12-18": 1
   },
   "visitor_days_by_day": {
    "2026-10-08": 96,
@@ -26408,15 +26573,16 @@
    "2026-12-14": 7,
    "2026-12-15": 3,
    "2026-12-16": 4,
-   "2026-12-17": 3
+   "2026-12-17": 8,
+   "2026-12-18": 1
   },
-  "visitor_days": 835,
-  "return_rate": 0.162,
-  "routes": 547,
+  "visitor_days": 841,
+  "return_rate": 0.163,
+  "routes": 560,
   "routes_not_found": 0,
   "routes_per_visit": 0.17,
-  "routes_per_visitor_day": 0.63,
-  "share_rate": 0.033,
+  "routes_per_visitor_day": 0.64,
+  "share_rate": 0.032,
   "shares": {
    "copy": 3,
    "send": 6,
@@ -26551,8 +26717,8 @@
    "outside": 3
   },
   "visitors_new_return": {
-   "new": 700,
-   "return": 135
+   "new": 704,
+   "return": 137
   },
   "top_routes": [
    {
@@ -26578,6 +26744,10 @@
    {
     "name": "tuwaiq > kbw",
     "count": 4
+   },
+   {
+    "name": "harun > alinma",
+    "count": 3
    },
    {
     "name": "p_king_khalid_airport_terminals_1_2 > khurais",
@@ -26609,10 +26779,6 @@
    },
    {
     "name": "uthman > kfl",
-    "count": 3
-   },
-   {
-    "name": "wizarat > alinma",
     "count": 3
    }
   ],
@@ -26650,11 +26816,11 @@
     "count": 13
    },
    {
-    "name": "kbw",
-    "count": 12
+    "name": "malaz",
+    "count": 13
    },
    {
-    "name": "kafd",
+    "name": "kbw",
     "count": 12
    }
   ],
@@ -26696,8 +26862,8 @@
     "count": 14
    },
    {
-    "name": "kbw",
-    "count": 12
+    "name": "alinma",
+    "count": 13
    }
   ]
  },
@@ -26705,7 +26871,7 @@
   "/": [
    {
     "name": "(direct or unknown)",
-    "count": 626
+    "count": 633
    },
    {
     "name": "tiktok_ad",
@@ -27887,7 +28053,7 @@
   "(direct or unknown)": [
    {
     "path": "/",
-    "count": 626
+    "count": 633
    },
    {
     "path": "/ar/map",
@@ -29086,7 +29252,7 @@
  "toprefs": [
   {
    "name": "",
-   "count": 2345,
+   "count": 2377,
    "ref_scheme": "o"
   },
   {
@@ -29098,7 +29264,7 @@
   {
    "id": "chatgpt.com",
    "name": "chatgpt.com",
-   "count": 474,
+   "count": 475,
    "ref_scheme": "c"
   },
   {
@@ -29116,7 +29282,7 @@
   {
    "id": "www.tiktok.com",
    "name": "www.tiktok.com",
-   "count": 135,
+   "count": 136,
    "ref_scheme": "h"
   },
   {
@@ -29388,17 +29554,17 @@
   {
    "id": "eng",
    "name": "English",
-   "count": 3638
+   "count": 3663
   },
   {
    "id": "ara",
    "name": "Arabic",
-   "count": 1477
+   "count": 1481
   },
   {
    "id": "(unknown)",
    "name": "(unknown)",
-   "count": 52
+   "count": 56
   },
   {
    "id": "rus",
@@ -29428,7 +29594,7 @@
   {
    "id": "zho",
    "name": "Chinese",
-   "count": 8
+   "count": 9
   },
   {
    "id": "por",
@@ -29475,7 +29641,7 @@
   {
    "id": "SA",
    "name": "Saudi Arabia",
-   "count": 4392
+   "count": 4422
   },
   {
    "id": "US",
@@ -29490,12 +29656,12 @@
   {
    "id": "GB",
    "name": "United Kingdom",
-   "count": 100
+   "count": 102
   },
   {
    "id": "NL",
    "name": "Netherlands",
-   "count": 50
+   "count": 52
   },
   {
    "id": "CA",
@@ -29727,22 +29893,22 @@
   {
    "id": "phone",
    "name": "",
-   "count": 4101
+   "count": 4126
   },
   {
    "id": "tablet",
    "name": "",
-   "count": 117
+   "count": 120
   },
   {
    "id": "desktop",
    "name": "",
-   "count": 950
+   "count": 954
   },
   {
    "id": "desktophd",
    "name": "",
-   "count": 107
+   "count": 109
   },
   {
    "id": "unknown",
@@ -29754,16 +29920,16 @@
   {
    "id": "Chrome",
    "name": "Chrome",
-   "count": 2911
+   "count": 2921
   },
   {
    "id": "Safari",
    "name": "Safari",
-   "count": 2234
+   "count": 2238
   },
   {
    "name": "",
-   "count": 78
+   "count": 98
   },
   {
    "id": "Firefox",
@@ -29775,17 +29941,17 @@
   {
    "id": "iOS",
    "name": "iOS",
-   "count": 2231
+   "count": 2255
   },
   {
    "id": "Android",
    "name": "Android",
-   "count": 1917
+   "count": 1923
   },
   {
    "id": "Windows",
    "name": "Windows",
-   "count": 854
+   "count": 856
   },
   {
    "id": "macOS",
@@ -29795,7 +29961,7 @@
   {
    "id": "Linux",
    "name": "Linux",
-   "count": 101
+   "count": 103
   },
   {
    "id": "Chrome OS",
