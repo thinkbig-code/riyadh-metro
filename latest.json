@@ -1,12 +1,12 @@
 {
  "site": "https://riyadhmetro.goatcounter.com",
- "generated": "2026-12-18T07:13:04Z",
+ "generated": "2026-12-18T14:24:50Z",
  "start": "2026-11-18",
  "end": "2026-12-19",
  "total": {
-  "total": 915,
+  "total": 919,
   "total_events": 226,
-  "total_utc": 913,
+  "total_utc": 917,
   "stats": [
    {
     "day": "2026-11-18",
@@ -430,7 +430,7 @@
      1
     ],
     "daily": 13,
-    "monthly": 521
+    "monthly": 525
    },
    {
     "day": "2026-12-02",
@@ -883,7 +883,7 @@
      1
     ],
     "daily": 32,
-    "weekly": 94
+    "weekly": 98
    },
    {
     "day": "2026-12-17",
@@ -930,20 +930,20 @@
      0,
      3,
      0,
+     1,
+     1,
+     0,
+     1,
      0,
      0,
-     0,
-     0,
-     0,
-     0,
-     0,
+     1,
      0,
      0,
      0,
      0,
      0
     ],
-    "daily": 9
+    "daily": 13
    },
    {
     "day": "2026-12-19",
@@ -1258,6 +1258,19 @@
    }
   },
   {
+   "path": "/ar/destinations/sahara-mall",
+   "path_id": 114050969,
+   "title": "محطة مترو صحارى مول وحياة مول: محطة طريق الملك عبدالعزيز، 6 دقائق سيراً",
+   "event": false,
+   "count": 5,
+   "daily": {
+    "2026-11-22": 1,
+    "2026-12-02": 2,
+    "2026-12-05": 1,
+    "2026-12-18": 1
+   }
+  },
+  {
    "path": "/ar/nearest-station",
    "path_id": 112000992,
    "title": "أقرب محطة مترو إلي في الرياض: ابحث بموقعك",
@@ -1375,6 +1388,19 @@
    }
   },
   {
+   "path": "/stations/granada",
+   "path_id": 115704232,
+   "title": "Granada Metro Station, Riyadh: Purple Line, No. 79",
+   "event": false,
+   "count": 4,
+   "daily": {
+    "2026-11-28": 1,
+    "2026-12-08": 1,
+    "2026-12-11": 1,
+    "2026-12-18": 1
+   }
+  },
+  {
    "path": "/ar/stations/king-fahad-stadium",
    "path_id": 114971598,
    "title": "محطة استاد الملك فهد، مترو الرياض: المسار الأحمر (رقم 39)",
@@ -1397,18 +1423,6 @@
     "2026-12-10": 1,
     "2026-12-11": 1,
     "2026-12-14": 1
-   }
-  },
-  {
-   "path": "/ar/destinations/sahara-mall",
-   "path_id": 114050969,
-   "title": "محطة مترو صحارى مول وحياة مول: محطة طريق الملك عبدالعزيز، 6 دقائق سيراً",
-   "event": false,
-   "count": 4,
-   "daily": {
-    "2026-11-22": 1,
-    "2026-12-02": 2,
-    "2026-12-05": 1
    }
   },
   {
@@ -1510,6 +1524,18 @@
    "daily": {
     "2026-12-16": 1,
     "2026-12-17": 2
+   }
+  },
+  {
+   "path": "/ar/destinations/prince-faisal-bin-fahd-stadium",
+   "path_id": 131925757,
+   "title": "محطة مترو ملعب الأمير فيصل بن فهد: محطة الملز، 9 دقائق سيراً",
+   "event": false,
+   "count": 3,
+   "daily": {
+    "2026-12-05": 1,
+    "2026-12-17": 1,
+    "2026-12-18": 1
    }
   },
   {
@@ -1638,18 +1664,6 @@
    "daily": {
     "2026-12-06": 2,
     "2026-12-17": 1
-   }
-  },
-  {
-   "path": "/stations/granada",
-   "path_id": 115704232,
-   "title": "Granada Metro Station, Riyadh: Purple Line, No. 79",
-   "event": false,
-   "count": 3,
-   "daily": {
-    "2026-11-28": 1,
-    "2026-12-08": 1,
-    "2026-12-11": 1
    }
   },
   {
@@ -1920,17 +1934,6 @@
    "count": 2,
    "daily": {
     "2026-12-08": 2
-   }
-  },
-  {
-   "path": "/ar/destinations/prince-faisal-bin-fahd-stadium",
-   "path_id": 131925757,
-   "title": "محطة مترو ملعب الأمير فيصل بن فهد: محطة الملز، 9 دقائق سيراً",
-   "event": false,
-   "count": 2,
-   "daily": {
-    "2026-12-05": 1,
-    "2026-12-17": 1
    }
   },
   {
@@ -5214,6 +5217,16 @@
    }
   },
   {
+   "path": "/ar/destinations/diriyah",
+   "path_id": 110283859,
+   "title": "الدرعية بالمترو: أقرب محطة مترو والطريق",
+   "event": false,
+   "count": 1,
+   "daily": {
+    "2026-12-18": 1
+   }
+  },
+  {
    "path": "/ar/lines/blue-line",
    "path_id": 110184814,
    "title": "المسار الأزرق مترو الرياض (المسار 1): المحطات والخريطة والمواعيد",
@@ -5256,9 +5269,9 @@
  ],
  "summary": {
   "_about": "visits = page loads only (events excluded; GoatCounter's own total adds them). visitor_days = visit/new + visit/return, one per browser per day, counted since the visit events exist; only the map page sends them, so people who opened just a station or district page are not in it. events_total = actions inside the map.",
-  "visits": 689,
+  "visits": 693,
   "events_total": 226,
-  "goatcounter_total_with_events": 915,
+  "goatcounter_total_with_events": 919,
   "page_loads_by_day": {
    "2026-11-18": 16,
    "2026-11-19": 16,
@@ -5290,7 +5303,7 @@
    "2026-12-15": 31,
    "2026-12-16": 23,
    "2026-12-17": 25,
-   "2026-12-18": 7
+   "2026-12-18": 11
   },
   "visitor_days_by_day": {
    "2026-11-18": 5,
@@ -5758,6 +5771,16 @@
     "count": 1
    }
   ],
+  "/ar/destinations/sahara-mall": [
+   {
+    "name": "chatgpt.com",
+    "count": 4
+   },
+   {
+    "name": "(direct or unknown)",
+    "count": 1
+   }
+  ],
   "/ar/nearest-station": [
    {
     "name": "www.bing.com",
@@ -5872,6 +5895,16 @@
     "count": 2
    }
   ],
+  "/stations/granada": [
+   {
+    "name": "chatgpt.com",
+    "count": 3
+   },
+   {
+    "name": "www.bing.com",
+    "count": 1
+   }
+  ],
   "/ar/stations/king-fahad-stadium": [
    {
     "name": "chatgpt.com",
@@ -5894,12 +5927,6 @@
    {
     "name": "www.bing.com",
     "count": 1
-   }
-  ],
-  "/ar/destinations/sahara-mall": [
-   {
-    "name": "chatgpt.com",
-    "count": 4
    }
   ],
   "/districts/al-qadisiyah": [
@@ -5989,6 +6016,16 @@
    },
    {
     "name": "chatgpt.com",
+    "count": 1
+   }
+  ],
+  "/ar/destinations/prince-faisal-bin-fahd-stadium": [
+   {
+    "name": "chatgpt.com",
+    "count": 2
+   },
+   {
+    "name": "(direct or unknown)",
     "count": 1
    }
   ],
@@ -6087,16 +6124,6 @@
    },
    {
     "name": "(direct or unknown)",
-    "count": 1
-   }
-  ],
-  "/stations/granada": [
-   {
-    "name": "chatgpt.com",
-    "count": 2
-   },
-   {
-    "name": "www.bing.com",
     "count": 1
    }
   ],
@@ -6235,16 +6262,6 @@
     "name": "www.tiktok.com",
     "count": 1
    }
-  ],
-  "/ar/districts/al-maseef": [
-   {
-    "name": "Google",
-    "count": 2
-   },
-   {
-    "name": "chatgpt.com",
-    "count": 1
-   }
   ]
  },
  "ref_pages": {
@@ -6314,6 +6331,10 @@
     "count": 1
    },
    {
+    "path": "/ar/destinations/sahara-mall",
+    "count": 1
+   },
+   {
     "path": "/lines/blue-line",
     "count": 1
    },
@@ -6343,6 +6364,10 @@
    },
    {
     "path": "/ar/districts/al-sahafah",
+    "count": 1
+   },
+   {
+    "path": "/ar/destinations/prince-faisal-bin-fahd-stadium",
     "count": 1
    },
    {
@@ -6470,15 +6495,15 @@
     "count": 1
    },
    {
+    "path": "/stations/granada",
+    "count": 1
+   },
+   {
     "path": "/ar/stations/king-saud-university",
     "count": 1
    },
    {
     "path": "/districts/al-dar-al-baida",
-    "count": 1
-   },
-   {
-    "path": "/stations/granada",
     "count": 1
    },
    {
@@ -6533,10 +6558,6 @@
    },
    {
     "path": "/ar/lines/orange-line",
-    "count": 2
-   },
-   {
-    "path": "/ar/districts/al-maseef",
     "count": 2
    },
    {
@@ -6610,15 +6631,19 @@
     "count": 4
    },
    {
-    "path": "/ar/stations/sabic",
-    "count": 4
-   },
-   {
     "path": "/ar/destinations/sahara-mall",
     "count": 4
    },
    {
+    "path": "/ar/stations/sabic",
+    "count": 4
+   },
+   {
     "path": "/districts/al-aziziyah",
+    "count": 3
+   },
+   {
+    "path": "/stations/granada",
     "count": 3
    },
    {
@@ -6662,6 +6687,10 @@
     "count": 2
    },
    {
+    "path": "/ar/destinations/prince-faisal-bin-fahd-stadium",
+    "count": 2
+   },
+   {
     "path": "/districts/al-mursalat",
     "count": 2
    },
@@ -6671,10 +6700,6 @@
    },
    {
     "path": "/districts/al-malqa",
-    "count": 2
-   },
-   {
-    "path": "/stations/granada",
     "count": 2
    },
    {
@@ -6715,10 +6740,6 @@
    },
    {
     "path": "/ar/districts/al-rawdah",
-    "count": 1
-   },
-   {
-    "path": "/ar/districts/al-maseef",
     "count": 1
    }
   ],
@@ -6950,13 +6971,13 @@
  "toprefs": [
   {
    "name": "",
-   "count": 403,
+   "count": 405,
    "ref_scheme": "o"
   },
   {
    "id": "chatgpt.com",
    "name": "chatgpt.com",
-   "count": 174,
+   "count": 176,
    "ref_scheme": "c"
   },
   {
@@ -7234,17 +7255,17 @@
   {
    "id": "eng",
    "name": "English",
-   "count": 612
+   "count": 614
   },
   {
    "id": "ara",
    "name": "Arabic",
-   "count": 256
+   "count": 257
   },
   {
    "id": "(unknown)",
    "name": "(unknown)",
-   "count": 27
+   "count": 28
   },
   {
    "id": "rus",
@@ -7281,12 +7302,12 @@
   {
    "id": "SA",
    "name": "Saudi Arabia",
-   "count": 715
+   "count": 717
   },
   {
    "id": "GB",
    "name": "United Kingdom",
-   "count": 35
+   "count": 36
   },
   {
    "id": "US",
@@ -7404,6 +7425,11 @@
    "count": 1
   },
   {
+   "id": "BH",
+   "name": "Bahrain",
+   "count": 1
+  },
+  {
    "id": "CY",
    "name": "Cyprus",
    "count": 1
@@ -7468,7 +7494,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 571
+   "count": 574
   },
   {
    "id": "tablet",
@@ -7478,7 +7504,7 @@
   {
    "id": "desktop",
    "name": "",
-   "count": 302
+   "count": 303
   },
   {
    "id": "desktophd",
@@ -7495,12 +7521,12 @@
   {
    "id": "Chrome",
    "name": "Chrome",
-   "count": 600
+   "count": 602
   },
   {
    "id": "Safari",
    "name": "Safari",
-   "count": 266
+   "count": 268
   },
   {
    "name": "",
@@ -7516,17 +7542,17 @@
   {
    "id": "iOS",
    "name": "iOS",
-   "count": 296
+   "count": 298
   },
   {
    "id": "Android",
    "name": "Android",
-   "count": 290
+   "count": 291
   },
   {
    "id": "Windows",
    "name": "Windows",
-   "count": 285
+   "count": 286
   },
   {
    "id": "Linux",

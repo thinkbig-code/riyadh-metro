@@ -1,12 +1,12 @@
 {
  "site": "https://riyadhmetro.goatcounter.com",
- "generated": "2026-12-18T07:14:12Z",
+ "generated": "2026-12-18T14:25:55Z",
  "start": "2025-12-18",
  "end": "2026-12-19",
  "total": {
-  "total": 5316,
+  "total": 5320,
   "total_events": 2088,
-  "total_utc": 5316,
+  "total_utc": 5320,
   "stats": [
    {
     "day": "2025-12-18",
@@ -10488,7 +10488,7 @@
      1
     ],
     "daily": 13,
-    "monthly": 521
+    "monthly": 525
    },
    {
     "day": "2026-12-02",
@@ -10971,7 +10971,7 @@
      12
     ],
     "daily": 53,
-    "weekly": 62
+    "weekly": 66
    },
    {
     "day": "2026-12-18",
@@ -10988,20 +10988,20 @@
      0,
      3,
      0,
+     1,
+     1,
+     0,
+     1,
      0,
      0,
-     0,
-     0,
-     0,
-     0,
-     0,
+     1,
      0,
      0,
      0,
      0,
      0
     ],
-    "daily": 9
+    "daily": 13
    },
    {
     "day": "2026-12-19",
@@ -11857,7 +11857,7 @@
    "path_id": 114050969,
    "title": "محطة مترو صحارى مول وحياة مول: محطة طريق الملك عبدالعزيز، 6 دقائق سيراً",
    "event": false,
-   "count": 14,
+   "count": 15,
    "daily": {
     "2026-10-22": 1,
     "2026-10-25": 1,
@@ -11870,7 +11870,8 @@
     "2026-11-15": 1,
     "2026-11-22": 1,
     "2026-12-02": 2,
-    "2026-12-05": 1
+    "2026-12-05": 1,
+    "2026-12-18": 1
    }
   },
   {
@@ -12730,6 +12731,22 @@
    }
   },
   {
+   "path": "/stations/granada",
+   "path_id": 115704232,
+   "title": "Granada Metro Station, Riyadh: Purple Line, No. 79",
+   "event": false,
+   "count": 7,
+   "daily": {
+    "2026-10-27": 1,
+    "2026-11-13": 1,
+    "2026-11-15": 1,
+    "2026-11-28": 1,
+    "2026-12-08": 1,
+    "2026-12-11": 1,
+    "2026-12-18": 1
+   }
+  },
+  {
    "path": "/ar/destinations/via-riyadh",
    "path_id": 114708731,
    "title": "محطة مترو ڤيا رياض: محطة جامعة الملك سعود (المسار الأحمر)",
@@ -12962,21 +12979,6 @@
     "2026-11-06": 1,
     "2026-11-08": 1,
     "2026-11-09": 2
-   }
-  },
-  {
-   "path": "/stations/granada",
-   "path_id": 115704232,
-   "title": "Granada Metro Station, Riyadh: Purple Line, No. 79",
-   "event": false,
-   "count": 6,
-   "daily": {
-    "2026-10-27": 1,
-    "2026-11-13": 1,
-    "2026-11-15": 1,
-    "2026-11-28": 1,
-    "2026-12-08": 1,
-    "2026-12-11": 1
    }
   },
   {
@@ -13254,6 +13256,21 @@
     "2026-10-07": 3,
     "2026-10-08": 2,
     "2026-10-10": 1
+   }
+  },
+  {
+   "path": "/ar/destinations/diriyah",
+   "path_id": 110283859,
+   "title": "الدرعية بالمترو: أقرب محطة مترو والطريق",
+   "event": false,
+   "count": 6,
+   "daily": {
+    "2026-10-07": 1,
+    "2026-10-08": 1,
+    "2026-10-11": 1,
+    "2026-11-04": 1,
+    "2026-11-10": 1,
+    "2026-12-18": 1
    }
   },
   {
@@ -13721,20 +13738,6 @@
    "daily": {
     "2026-10-07": 2,
     "2026-10-08": 3
-   }
-  },
-  {
-   "path": "/ar/destinations/diriyah",
-   "path_id": 110283859,
-   "title": "الدرعية بالمترو: أقرب محطة مترو والطريق",
-   "event": false,
-   "count": 5,
-   "daily": {
-    "2026-10-07": 1,
-    "2026-10-08": 1,
-    "2026-10-11": 1,
-    "2026-11-04": 1,
-    "2026-11-10": 1
    }
   },
   {
@@ -14466,6 +14469,18 @@
    "daily": {
     "2026-12-16": 1,
     "2026-12-17": 2
+   }
+  },
+  {
+   "path": "/ar/destinations/prince-faisal-bin-fahd-stadium",
+   "path_id": 131925757,
+   "title": "محطة مترو ملعب الأمير فيصل بن فهد: محطة الملز، 9 دقائق سيراً",
+   "event": false,
+   "count": 3,
+   "daily": {
+    "2026-12-05": 1,
+    "2026-12-17": 1,
+    "2026-12-18": 1
    }
   },
   {
@@ -15794,17 +15809,6 @@
    "count": 2,
    "daily": {
     "2026-12-08": 2
-   }
-  },
-  {
-   "path": "/ar/destinations/prince-faisal-bin-fahd-stadium",
-   "path_id": 131925757,
-   "title": "محطة مترو ملعب الأمير فيصل بن فهد: محطة الملز، 9 دقائق سيراً",
-   "event": false,
-   "count": 2,
-   "daily": {
-    "2026-12-05": 1,
-    "2026-12-17": 1
    }
   },
   {
@@ -26423,9 +26427,9 @@
  ],
  "summary": {
   "_about": "visits = page loads only (events excluded; GoatCounter's own total adds them). visitor_days = visit/new + visit/return, one per browser per day, counted since the visit events exist; only the map page sends them, so people who opened just a station or district page are not in it. events_total = actions inside the map.",
-  "visits": 3228,
+  "visits": 3232,
   "events_total": 2088,
-  "goatcounter_total_with_events": 5316,
+  "goatcounter_total_with_events": 5320,
   "page_loads_by_day": {
    "2026-10-02": 2,
    "2026-10-03": 9,
@@ -26504,7 +26508,7 @@
    "2026-12-15": 31,
    "2026-12-16": 23,
    "2026-12-17": 25,
-   "2026-12-18": 7
+   "2026-12-18": 11
   },
   "visitor_days_by_day": {
    "2026-10-08": 96,
@@ -27502,7 +27506,7 @@
    },
    {
     "name": "(direct or unknown)",
-    "count": 1
+    "count": 2
    }
   ],
   "/ar/destinations/taibah-markets": [
@@ -28123,6 +28127,10 @@
     "count": 3
    },
    {
+    "path": "/ar/destinations/sahara-mall",
+    "count": 2
+   },
+   {
     "path": "/stations",
     "count": 2
    },
@@ -28168,10 +28176,6 @@
    },
    {
     "path": "/timings",
-    "count": 1
-   },
-   {
-    "path": "/ar/destinations/sahara-mall",
     "count": 1
    },
    {
@@ -29255,7 +29259,7 @@
  "toprefs": [
   {
    "name": "",
-   "count": 2379,
+   "count": 2381,
    "ref_scheme": "o"
   },
   {
@@ -29267,7 +29271,7 @@
   {
    "id": "chatgpt.com",
    "name": "chatgpt.com",
-   "count": 477,
+   "count": 479,
    "ref_scheme": "c"
   },
   {
@@ -29557,17 +29561,17 @@
   {
    "id": "eng",
    "name": "English",
-   "count": 3667
+   "count": 3669
   },
   {
    "id": "ara",
    "name": "Arabic",
-   "count": 1484
+   "count": 1485
   },
   {
    "id": "(unknown)",
    "name": "(unknown)",
-   "count": 56
+   "count": 57
   },
   {
    "id": "rus",
@@ -29644,7 +29648,7 @@
   {
    "id": "SA",
    "name": "Saudi Arabia",
-   "count": 4427
+   "count": 4429
   },
   {
    "id": "US",
@@ -29659,7 +29663,7 @@
   {
    "id": "GB",
    "name": "United Kingdom",
-   "count": 102
+   "count": 103
   },
   {
    "id": "NL",
@@ -29724,7 +29728,7 @@
   {
    "id": "BH",
    "name": "Bahrain",
-   "count": 13
+   "count": 14
   },
   {
    "id": "FR",
@@ -29896,7 +29900,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 4130
+   "count": 4133
   },
   {
    "id": "tablet",
@@ -29906,7 +29910,7 @@
   {
    "id": "desktop",
    "name": "",
-   "count": 957
+   "count": 958
   },
   {
    "id": "desktophd",
@@ -29923,12 +29927,12 @@
   {
    "id": "Chrome",
    "name": "Chrome",
-   "count": 2926
+   "count": 2928
   },
   {
    "id": "Safari",
    "name": "Safari",
-   "count": 2240
+   "count": 2242
   },
   {
    "name": "",
@@ -29944,17 +29948,17 @@
   {
    "id": "iOS",
    "name": "iOS",
-   "count": 2257
+   "count": 2259
   },
   {
    "id": "Android",
    "name": "Android",
-   "count": 1925
+   "count": 1926
   },
   {
    "id": "Windows",
    "name": "Windows",
-   "count": 857
+   "count": 858
   },
   {
    "id": "macOS",
