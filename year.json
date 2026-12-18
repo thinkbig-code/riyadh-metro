@@ -1,12 +1,12 @@
 {
  "site": "https://riyadhmetro.goatcounter.com",
- "generated": "2026-12-18T14:25:55Z",
+ "generated": "2026-12-18T19:17:13Z",
  "start": "2025-12-18",
  "end": "2026-12-19",
  "total": {
-  "total": 5320,
-  "total_events": 2088,
-  "total_utc": 5320,
+  "total": 5330,
+  "total_events": 2090,
+  "total_utc": 5330,
   "stats": [
    {
     "day": "2025-12-18",
@@ -10488,7 +10488,7 @@
      1
     ],
     "daily": 13,
-    "monthly": 525
+    "monthly": 535
    },
    {
     "day": "2026-12-02",
@@ -10971,7 +10971,7 @@
      12
     ],
     "daily": 53,
-    "weekly": 66
+    "weekly": 76
    },
    {
     "day": "2026-12-18",
@@ -10994,14 +10994,14 @@
      1,
      0,
      0,
+     2,
+     6,
+     2,
+     0,
      1,
-     0,
-     0,
-     0,
-     0,
      0
     ],
-    "daily": 13
+    "daily": 23
    },
    {
     "day": "2026-12-19",
@@ -11041,7 +11041,7 @@
    "path_id": 109278741,
    "title": "Interactive Riyadh Metro Map: all 6 lines",
    "event": false,
-   "count": 939,
+   "count": 941,
    "daily": {
     "2026-10-02": 2,
     "2026-10-03": 9,
@@ -11118,7 +11118,7 @@
     "2026-12-15": 4,
     "2026-12-16": 4,
     "2026-12-17": 9,
-    "2026-12-18": 2
+    "2026-12-18": 4
    }
   },
   {
@@ -11126,7 +11126,7 @@
    "path_id": 110432364,
    "title": "en",
    "event": true,
-   "count": 705,
+   "count": 706,
    "daily": {
     "2026-10-08": 96,
     "2026-10-09": 47,
@@ -11195,7 +11195,7 @@
     "2026-12-15": 3,
     "2026-12-16": 3,
     "2026-12-17": 4,
-    "2026-12-18": 2
+    "2026-12-18": 3
    }
   },
   {
@@ -11249,7 +11249,7 @@
    "path_id": 110708664,
    "title": "en",
    "event": true,
-   "count": 137,
+   "count": 138,
    "daily": {
     "2026-10-09": 2,
     "2026-10-10": 4,
@@ -11304,7 +11304,8 @@
     "2026-12-11": 2,
     "2026-12-14": 1,
     "2026-12-16": 1,
-    "2026-12-17": 4
+    "2026-12-17": 4,
+    "2026-12-18": 1
    }
   },
   {
@@ -11455,7 +11456,7 @@
    "path_id": 110820839,
    "title": "أقرب محطة مترو لحي القادسية في الرياض: محطة استاد الملك فهد، 3.4 كم",
    "event": false,
-   "count": 34,
+   "count": 35,
    "daily": {
     "2026-10-10": 1,
     "2026-10-11": 1,
@@ -11474,7 +11475,8 @@
     "2026-11-10": 3,
     "2026-11-11": 2,
     "2026-11-12": 1,
-    "2026-12-01": 1
+    "2026-12-01": 1,
+    "2026-12-18": 1
    }
   },
   {
@@ -11875,6 +11877,26 @@
    }
   },
   {
+   "path": "/ar/districts/al-rayan",
+   "path_id": 114059743,
+   "title": "أقرب محطة مترو لحي الريان في الرياض: محطة طريق هارون الرشيد، 3.4 كم",
+   "event": false,
+   "count": 13,
+   "daily": {
+    "2026-10-22": 1,
+    "2026-10-23": 1,
+    "2026-10-25": 1,
+    "2026-10-31": 3,
+    "2026-11-01": 1,
+    "2026-11-07": 1,
+    "2026-11-12": 1,
+    "2026-12-05": 1,
+    "2026-12-06": 1,
+    "2026-12-16": 1,
+    "2026-12-18": 1
+   }
+  },
+  {
    "path": "/ar/destinations/taibah-markets",
    "path_id": 112083999,
    "title": "محطة مترو أسواق طيبة: محطة حي الملك فهد 2 (المسار الأزرق)، 4 دقائق سيراً",
@@ -11953,25 +11975,6 @@
     "2026-11-16": 1,
     "2026-11-23": 1,
     "2026-11-29": 1
-   }
-  },
-  {
-   "path": "/ar/districts/al-rayan",
-   "path_id": 114059743,
-   "title": "أقرب محطة مترو لحي الريان في الرياض: محطة طريق هارون الرشيد، 3.4 كم",
-   "event": false,
-   "count": 12,
-   "daily": {
-    "2026-10-22": 1,
-    "2026-10-23": 1,
-    "2026-10-25": 1,
-    "2026-10-31": 3,
-    "2026-11-01": 1,
-    "2026-11-07": 1,
-    "2026-11-12": 1,
-    "2026-12-05": 1,
-    "2026-12-06": 1,
-    "2026-12-16": 1
    }
   },
   {
@@ -12702,6 +12705,21 @@
    }
   },
   {
+   "path": "/ar/stations/khurais-road",
+   "path_id": 117540241,
+   "title": "محطة طريق خريص، مترو الرياض: المسار البنفسجي (رقم 82)",
+   "event": false,
+   "count": 7,
+   "daily": {
+    "2026-11-01": 1,
+    "2026-11-05": 1,
+    "2026-11-06": 1,
+    "2026-11-08": 1,
+    "2026-11-09": 2,
+    "2026-12-18": 1
+   }
+  },
+  {
    "path": "/ar/destinations/dallah-hospital",
    "path_id": 116750840,
    "title": "محطة مترو مستشفى دله النخيل: محطة حي الملك فهد، 13 دقيقة سيراً",
@@ -12965,20 +12983,6 @@
     "2026-11-08": 1,
     "2026-11-15": 1,
     "2026-11-29": 1
-   }
-  },
-  {
-   "path": "/ar/stations/khurais-road",
-   "path_id": 117540241,
-   "title": "محطة طريق خريص، مترو الرياض: المسار البنفسجي (رقم 82)",
-   "event": false,
-   "count": 6,
-   "daily": {
-    "2026-11-01": 1,
-    "2026-11-05": 1,
-    "2026-11-06": 1,
-    "2026-11-08": 1,
-    "2026-11-09": 2
    }
   },
   {
@@ -14385,6 +14389,18 @@
    }
   },
   {
+   "path": "/ar/districts/west-oraija",
+   "path_id": 110947737,
+   "title": "أقرب محطة مترو لحي العريجاء الغربي في الرياض: محطة الدوح، 2.0 كم",
+   "event": false,
+   "count": 4,
+   "daily": {
+    "2026-10-10": 1,
+    "2026-10-17": 1,
+    "2026-12-18": 2
+   }
+  },
+  {
    "path": "station/murabba/from",
    "path_id": 110779379,
    "title": "en|name",
@@ -14395,6 +14411,18 @@
     "2026-10-12": 1,
     "2026-10-20": 1,
     "2026-10-22": 1
+   }
+  },
+  {
+   "path": "/ar/destinations/gold-souq",
+   "path_id": 110461167,
+   "title": "محطة مترو سوق الذهب بالرياض: محطة قصر الحكم، 5 دقائق سيراً",
+   "event": false,
+   "count": 4,
+   "daily": {
+    "2026-10-08": 1,
+    "2026-10-16": 2,
+    "2026-12-18": 1
    }
   },
   {
@@ -15559,17 +15587,6 @@
     "2026-10-08": 1,
     "2026-10-09": 1,
     "2026-10-20": 1
-   }
-  },
-  {
-   "path": "/ar/destinations/gold-souq",
-   "path_id": 110461167,
-   "title": "محطة مترو سوق الذهب بالرياض: محطة قصر الحكم، 5 دقائق سيراً",
-   "event": false,
-   "count": 3,
-   "daily": {
-    "2026-10-08": 1,
-    "2026-10-16": 2
    }
   },
   {
@@ -17342,17 +17359,6 @@
    "daily": {
     "2026-10-10": 1,
     "2026-12-09": 1
-   }
-  },
-  {
-   "path": "/ar/districts/west-oraija",
-   "path_id": 110947737,
-   "title": "أقرب محطة مترو لحي العريجاء الغربي في الرياض: محطة الدوح، 2.0 كم",
-   "event": false,
-   "count": 2,
-   "daily": {
-    "2026-10-10": 1,
-    "2026-10-17": 1
    }
   },
   {
@@ -26427,9 +26433,9 @@
  ],
  "summary": {
   "_about": "visits = page loads only (events excluded; GoatCounter's own total adds them). visitor_days = visit/new + visit/return, one per browser per day, counted since the visit events exist; only the map page sends them, so people who opened just a station or district page are not in it. events_total = actions inside the map.",
-  "visits": 3232,
-  "events_total": 2088,
-  "goatcounter_total_with_events": 5320,
+  "visits": 3240,
+  "events_total": 2090,
+  "goatcounter_total_with_events": 5330,
   "page_loads_by_day": {
    "2026-10-02": 2,
    "2026-10-03": 9,
@@ -26508,7 +26514,7 @@
    "2026-12-15": 31,
    "2026-12-16": 23,
    "2026-12-17": 25,
-   "2026-12-18": 11
+   "2026-12-18": 19
   },
   "visitor_days_by_day": {
    "2026-10-08": 96,
@@ -26581,14 +26587,14 @@
    "2026-12-15": 3,
    "2026-12-16": 4,
    "2026-12-17": 8,
-   "2026-12-18": 2
+   "2026-12-18": 4
   },
-  "visitor_days": 842,
-  "return_rate": 0.163,
+  "visitor_days": 844,
+  "return_rate": 0.164,
   "routes": 560,
   "routes_not_found": 0,
   "routes_per_visit": 0.17,
-  "routes_per_visitor_day": 0.64,
+  "routes_per_visitor_day": 0.63,
   "share_rate": 0.032,
   "shares": {
    "copy": 3,
@@ -26724,8 +26730,8 @@
    "outside": 3
   },
   "visitors_new_return": {
-   "new": 705,
-   "return": 137
+   "new": 706,
+   "return": 138
   },
   "top_routes": [
    {
@@ -26878,7 +26884,7 @@
   "/": [
    {
     "name": "(direct or unknown)",
-    "count": 634
+    "count": 635
    },
    {
     "name": "tiktok_ad",
@@ -26894,7 +26900,7 @@
    },
    {
     "name": "chatgpt.com",
-    "count": 14
+    "count": 15
    },
    {
     "name": "Yahoo",
@@ -27176,7 +27182,7 @@
   "/ar/districts/al-qadisiyah": [
    {
     "name": "Google",
-    "count": 28
+    "count": 29
    },
    {
     "name": "(direct or unknown)",
@@ -27509,6 +27515,20 @@
     "count": 2
    }
   ],
+  "/ar/districts/al-rayan": [
+   {
+    "name": "Google",
+    "count": 5
+   },
+   {
+    "name": "chatgpt.com",
+    "count": 5
+   },
+   {
+    "name": "(direct or unknown)",
+    "count": 3
+   }
+  ],
   "/ar/destinations/taibah-markets": [
    {
     "name": "Google",
@@ -27553,20 +27573,6 @@
    {
     "name": "riyadhmetro.fyi/stations/airport-t1-2",
     "count": 1
-   }
-  ],
-  "/ar/districts/al-rayan": [
-   {
-    "name": "Google",
-    "count": 5
-   },
-   {
-    "name": "chatgpt.com",
-    "count": 4
-   },
-   {
-    "name": "(direct or unknown)",
-    "count": 3
    }
   ],
   "/destinations/pakistan-embassy": [
@@ -28060,7 +28066,7 @@
   "(direct or unknown)": [
    {
     "path": "/",
-    "count": 634
+    "count": 635
    },
    {
     "path": "/ar/map",
@@ -28250,7 +28256,7 @@
    },
    {
     "path": "/ar/districts/al-qadisiyah",
-    "count": 28
+    "count": 29
    },
    {
     "path": "/ar/lines",
@@ -28468,7 +28474,7 @@
   "chatgpt.com": [
    {
     "path": "/",
-    "count": 14
+    "count": 15
    },
    {
     "path": "/map",
@@ -28511,6 +28517,10 @@
     "count": 5
    },
    {
+    "path": "/ar/districts/al-rayan",
+    "count": 5
+   },
+   {
     "path": "/ar/destinations/taibah-markets",
     "count": 5
    },
@@ -28524,10 +28534,6 @@
    },
    {
     "path": "/destinations/al-awwal-park",
-    "count": 4
-   },
-   {
-    "path": "/ar/districts/al-rayan",
     "count": 4
    },
    {
@@ -29259,19 +29265,19 @@
  "toprefs": [
   {
    "name": "",
-   "count": 2381,
+   "count": 2385,
    "ref_scheme": "o"
   },
   {
    "id": "Google",
    "name": "Google",
-   "count": 1140,
+   "count": 1141,
    "ref_scheme": "g"
   },
   {
    "id": "chatgpt.com",
    "name": "chatgpt.com",
-   "count": 479,
+   "count": 482,
    "ref_scheme": "c"
   },
   {
@@ -29331,7 +29337,7 @@
   {
    "id": "duckduckgo.com",
    "name": "duckduckgo.com",
-   "count": 28,
+   "count": 30,
    "ref_scheme": "h"
   },
   {
@@ -29561,12 +29567,12 @@
   {
    "id": "eng",
    "name": "English",
-   "count": 3669
+   "count": 3675
   },
   {
    "id": "ara",
    "name": "Arabic",
-   "count": 1485
+   "count": 1489
   },
   {
    "id": "(unknown)",
@@ -29648,7 +29654,7 @@
   {
    "id": "SA",
    "name": "Saudi Arabia",
-   "count": 4429
+   "count": 4439
   },
   {
    "id": "US",
@@ -29900,7 +29906,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 4133
+   "count": 4143
   },
   {
    "id": "tablet",
@@ -29927,16 +29933,16 @@
   {
    "id": "Chrome",
    "name": "Chrome",
-   "count": 2928
+   "count": 2932
   },
   {
    "id": "Safari",
    "name": "Safari",
-   "count": 2242
+   "count": 2246
   },
   {
    "name": "",
-   "count": 98
+   "count": 100
   },
   {
    "id": "Firefox",
@@ -29948,12 +29954,12 @@
   {
    "id": "iOS",
    "name": "iOS",
-   "count": 2259
+   "count": 2265
   },
   {
    "id": "Android",
    "name": "Android",
-   "count": 1926
+   "count": 1930
   },
   {
    "id": "Windows",
