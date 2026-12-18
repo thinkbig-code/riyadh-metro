@@ -1,12 +1,12 @@
 {
  "site": "https://riyadhmetro.goatcounter.com",
- "generated": "2026-12-18T19:16:03Z",
+ "generated": "2026-12-18T23:05:10Z",
  "start": "2026-11-18",
  "end": "2026-12-19",
  "total": {
-  "total": 929,
-  "total_events": 228,
-  "total_utc": 927,
+  "total": 932,
+  "total_events": 229,
+  "total_utc": 930,
   "stats": [
    {
     "day": "2026-11-18",
@@ -430,7 +430,7 @@
      1
     ],
     "daily": 13,
-    "monthly": 535
+    "monthly": 538
    },
    {
     "day": "2026-12-02",
@@ -883,7 +883,7 @@
      1
     ],
     "daily": 32,
-    "weekly": 108
+    "weekly": 111
    },
    {
     "day": "2026-12-17",
@@ -941,14 +941,14 @@
      2,
      0,
      1,
-     0
+     1
     ],
-    "daily": 23
+    "daily": 24
    },
    {
     "day": "2026-12-19",
     "hourly": [
-     0,
+     2,
      0,
      0,
      0,
@@ -973,7 +973,7 @@
      0,
      0
     ],
-    "daily": 0
+    "daily": 2
    }
   ]
  },
@@ -1021,7 +1021,7 @@
    "path_id": 110432364,
    "title": "en",
    "event": true,
-   "count": 82,
+   "count": 83,
    "daily": {
     "2026-11-18": 1,
     "2026-11-20": 6,
@@ -1050,7 +1050,8 @@
     "2026-12-15": 3,
     "2026-12-16": 3,
     "2026-12-17": 4,
-    "2026-12-18": 3
+    "2026-12-18": 3,
+    "2026-12-19": 1
    }
   },
   {
@@ -1116,7 +1117,7 @@
    "path_id": 110284017,
    "title": "خريطة مترو الرياض ومخطط الرحلات: المسارات الستة",
    "event": false,
-   "count": 16,
+   "count": 17,
    "daily": {
     "2026-11-22": 1,
     "2026-11-24": 1,
@@ -1130,7 +1131,8 @@
     "2026-12-07": 1,
     "2026-12-11": 1,
     "2026-12-12": 1,
-    "2026-12-14": 1
+    "2026-12-14": 1,
+    "2026-12-19": 1
    }
   },
   {
@@ -2204,6 +2206,17 @@
    "daily": {
     "2026-12-06": 1,
     "2026-12-17": 1
+   }
+  },
+  {
+   "path": "/ar/destinations/al-rajhi-bank-tower",
+   "path_id": 117274724,
+   "title": "محطة مترو برج الراجحي: محطة المروج (المسار الأزرق)، 8 دقائق سيراً",
+   "event": false,
+   "count": 2,
+   "daily": {
+    "2026-12-01": 1,
+    "2026-12-18": 1
    }
   },
   {
@@ -4280,16 +4293,6 @@
    }
   },
   {
-   "path": "/ar/destinations/al-rajhi-bank-tower",
-   "path_id": 117274724,
-   "title": "محطة مترو برج الراجحي: محطة المروج (المسار الأزرق)، 8 دقائق سيراً",
-   "event": false,
-   "count": 1,
-   "daily": {
-    "2026-12-01": 1
-   }
-  },
-  {
    "path": "/destinations/egyptian-embassy",
    "path_id": 117184180,
    "title": "Egyptian Embassy Riyadh Metro Station: King Saud University (Red Line)",
@@ -5302,9 +5305,9 @@
  ],
  "summary": {
   "_about": "visits = page loads only (events excluded; GoatCounter's own total adds them). visitor_days = visit/new + visit/return, one per browser per day, counted since the visit events exist; only the map page sends them, so people who opened just a station or district page are not in it. events_total = actions inside the map.",
-  "visits": 701,
-  "events_total": 228,
-  "goatcounter_total_with_events": 929,
+  "visits": 703,
+  "events_total": 229,
+  "goatcounter_total_with_events": 932,
   "page_loads_by_day": {
    "2026-11-18": 16,
    "2026-11-19": 16,
@@ -5336,7 +5339,8 @@
    "2026-12-15": 31,
    "2026-12-16": 23,
    "2026-12-17": 25,
-   "2026-12-18": 19
+   "2026-12-18": 20,
+   "2026-12-19": 1
   },
   "visitor_days_by_day": {
    "2026-11-18": 5,
@@ -5368,10 +5372,11 @@
    "2026-12-15": 3,
    "2026-12-16": 4,
    "2026-12-17": 8,
-   "2026-12-18": 4
+   "2026-12-18": 4,
+   "2026-12-19": 1
   },
-  "visitor_days": 114,
-  "return_rate": 0.281,
+  "visitor_days": 115,
+  "return_rate": 0.278,
   "routes": 62,
   "routes_not_found": 0,
   "routes_per_visit": 0.09,
@@ -5397,7 +5402,7 @@
    "ok": 2
   },
   "visitors_new_return": {
-   "new": 82,
+   "new": 83,
    "return": 32
   },
   "top_routes": [
@@ -5651,7 +5656,7 @@
   "/ar.html": [
    {
     "name": "(direct or unknown)",
-    "count": 4
+    "count": 5
    },
    {
     "name": "riyadhmetro.fyi/ar/nearest-station",
@@ -6308,15 +6313,15 @@
     "count": 6
    },
    {
+    "path": "/ar.html",
+    "count": 5
+   },
+   {
     "path": "/destinations/diriyah",
     "count": 5
    },
    {
     "path": "/map",
-    "count": 4
-   },
-   {
-    "path": "/ar.html",
     "count": 4
    },
    {
@@ -7004,7 +7009,7 @@
  "toprefs": [
   {
    "name": "",
-   "count": 409,
+   "count": 412,
    "ref_scheme": "o"
   },
   {
@@ -7288,12 +7293,12 @@
   {
    "id": "eng",
    "name": "English",
-   "count": 620
+   "count": 621
   },
   {
    "id": "ara",
    "name": "Arabic",
-   "count": 261
+   "count": 263
   },
   {
    "id": "(unknown)",
@@ -7335,7 +7340,7 @@
   {
    "id": "SA",
    "name": "Saudi Arabia",
-   "count": 727
+   "count": 729
   },
   {
    "id": "GB",
@@ -7345,7 +7350,7 @@
   {
    "id": "US",
    "name": "United States",
-   "count": 34
+   "count": 35
   },
   {
    "id": "NL",
@@ -7527,7 +7532,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 584
+   "count": 586
   },
   {
    "id": "tablet",
@@ -7537,7 +7542,7 @@
   {
    "id": "desktop",
    "name": "",
-   "count": 303
+   "count": 304
   },
   {
    "id": "desktophd",
@@ -7554,7 +7559,7 @@
   {
    "id": "Chrome",
    "name": "Chrome",
-   "count": 606
+   "count": 608
   },
   {
    "id": "Safari",
@@ -7563,7 +7568,7 @@
   },
   {
    "name": "",
-   "count": 37
+   "count": 38
   },
   {
    "id": "Firefox",
@@ -7580,7 +7585,7 @@
   {
    "id": "Android",
    "name": "Android",
-   "count": 295
+   "count": 297
   },
   {
    "id": "Windows",
@@ -7599,7 +7604,7 @@
   },
   {
    "name": "",
-   "count": 3
+   "count": 4
   }
  ],
  "campaigns": []
