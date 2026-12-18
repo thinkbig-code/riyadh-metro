@@ -1,23 +1,22 @@
 # Search opportunities: riyadhmetro.fyi
 
-Updated 2026-12-17. Search data 2026-11-19 to 2026-12-17 (about 2 days behind). Index statuses checked up to 2026-12-17.
+Updated 2026-12-18. Search data 2026-11-20 to 2026-12-18 (about 2 days behind). Index statuses checked up to 2026-12-18.
 
 ## 1. Fewer clicks than the position should bring
 Improve the title or description of the page, or the page itself.
 
 | Query | Impr. | Clicks | Pos. | Page |
 |---|---|---|---|---|
+| riyadh metro map | 57 | 0 | 5.5 | /map/ |
 | map | 7 | 0 | 1.0 | /map/ |
 | محطات المسار البرتقالي | 7 | 0 | 1.0 | /ar/lines/orange-line/ |
-| riyadh metro map | 51 | 0 | 6.0 | /map/ |
+| metro map riyadh | 21 | 0 | 5.1 | /map/ |
 | riyadh metro maps | 3 | 0 | 1.0 | /map/ |
 | خط المترو الازرق | 3 | 0 | 1.0 | /ar/lines/ |
-| metro riyadh map | 22 | 0 | 8.8 | /map/ |
-| metro map riyadh | 18 | 0 | 5.8 | /map/ |
+| metro riyadh map | 23 | 0 | 8.5 | /map/ |
+| riyadh metro station map | 11 | 0 | 8.8 | / |
 | riyadh metro map pdf | 10 | 0 | 7.5 | / |
-| riyadh metro station map | 10 | 0 | 9.6 | / |
 | "dar al uloom university" | 6 | 0 | 8.7 | /destinations/shola-mall/ |
-| خريطة المترو | 10 | 0 | 10.8 | /ar/map/ |
 | riyadh metro route map | 9 | 0 | 19.2 | / |
 
 ## 2. Just below page 1 (positions 11-20)
@@ -36,20 +35,20 @@ Improve the title or description of the page, or the page itself.
 
 | Page | Impr. | Pos. |
 |---|---|---|
-| /ar/districts/al-qadisiyah/ | 66 | 3.3 |
-| /stations/ | 51 | 40.4 |
-| /ar/map/ | 44 | 2.9 |
+| /ar/districts/al-qadisiyah/ | 68 | 3.2 |
+| /stations/ | 53 | 39.0 |
+| /ar/map/ | 43 | 2.9 |
+| /lines/yellow-line/ | 21 | 5.5 |
 | /ar/districts/west-oraija/ | 19 | 8.0 |
-| /ar/districts/al-shohda/ | 16 | 3.6 |
-| /lines/orange-line/ | 16 | 12.6 |
+| /lines/orange-line/ | 18 | 11.4 |
+| /ar/districts/al-shohda/ | 15 | 3.6 |
+| /lines/blue-line/ | 15 | 6.2 |
 | /districts/al-rawdah/ | 14 | 6.1 |
-| /lines/blue-line/ | 14 | 6.6 |
-| /lines/yellow-line/ | 14 | 7.4 |
-| /ar/lines/ | 13 | 3.0 |
+| /destinations/al-othaim-mall/ | 13 | 27.9 |
 | /ar/destinations/haraj-bin-qasim/ | 12 | 6.7 |
-| /ar/destinations/taibah-markets/ | 12 | 7.8 |
+| /ar/destinations/taibah-markets/ | 12 | 8.6 |
+| /ar/lines/ | 12 | 3.2 |
 | /ar/districts/al-khalidiyah/ | 11 | 7.0 |
-| /destinations/al-othaim-mall/ | 11 | 32.2 |
 | /ar/districts/al-taawun/ | 10 | 2.6 |
 
 ## 4. Index
@@ -81,11 +80,15 @@ Improve the title or description of the page, or the page itself.
 Request indexing by hand today (Search Console, URL inspection; skip any that already show as indexed):
 
 ```
+https://riyadhmetro.fyi/ar/stations/king-abdulaziz-road/
+https://riyadhmetro.fyi/ar/districts/al-dirah/
+https://riyadhmetro.fyi/ar/districts/al-farooq/
+https://riyadhmetro.fyi/ar/districts/al-marqab/
 ```
 
 ## 5. English and Arabic searches
 
 | | Impressions | Clicks |
 |---|---|---|
-| English (top queries) | 440 | 0 |
-| Arabic (top queries) | 116 | 2 |
+| English (top queries) | 453 | 1 |
+| Arabic (top queries) | 112 | 3 |
