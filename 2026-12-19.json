@@ -1,12 +1,12 @@
 {
  "site": "https://riyadhmetro.goatcounter.com",
- "generated": "2026-12-19T06:18:01Z",
+ "generated": "2026-12-19T08:36:28Z",
  "start": "2026-11-19",
  "end": "2026-12-20",
  "total": {
-  "total": 900,
-  "total_events": 214,
-  "total_utc": 899,
+  "total": 902,
+  "total_events": 215,
+  "total_utc": 901,
   "stats": [
    {
     "day": "2026-11-19",
@@ -400,7 +400,7 @@
      1
     ],
     "daily": 13,
-    "monthly": 538
+    "monthly": 540
    },
    {
     "day": "2026-12-02",
@@ -883,7 +883,7 @@
      12
     ],
     "daily": 53,
-    "weekly": 79
+    "weekly": 81
    },
    {
     "day": "2026-12-18",
@@ -928,7 +928,7 @@
      0,
      0,
      0,
-     0,
+     2,
      0,
      0,
      0,
@@ -943,7 +943,7 @@
      0,
      0
     ],
-    "daily": 2
+    "daily": 4
    },
    {
     "day": "2026-12-20",
@@ -983,7 +983,7 @@
    "path_id": 109278741,
    "title": "Interactive Riyadh Metro Map: all 6 lines",
    "event": false,
-   "count": 101,
+   "count": 102,
    "daily": {
     "2026-11-19": 1,
     "2026-11-20": 6,
@@ -1012,7 +1012,8 @@
     "2026-12-15": 4,
     "2026-12-16": 4,
     "2026-12-17": 9,
-    "2026-12-18": 4
+    "2026-12-18": 4,
+    "2026-12-19": 1
    }
   },
   {
@@ -1020,7 +1021,7 @@
    "path_id": 110432364,
    "title": "en",
    "event": true,
-   "count": 82,
+   "count": 83,
    "daily": {
     "2026-11-20": 6,
     "2026-11-22": 2,
@@ -1049,7 +1050,7 @@
     "2026-12-16": 3,
     "2026-12-17": 4,
     "2026-12-18": 3,
-    "2026-12-19": 1
+    "2026-12-19": 2
    }
   },
   {
@@ -5223,9 +5224,9 @@
  ],
  "summary": {
   "_about": "visits = page loads only (events excluded; GoatCounter's own total adds them). visitor_days = visit/new + visit/return, one per browser per day, counted since the visit events exist; only the map page sends them, so people who opened just a station or district page are not in it. events_total = actions inside the map.",
-  "visits": 686,
-  "events_total": 214,
-  "goatcounter_total_with_events": 900,
+  "visits": 687,
+  "events_total": 215,
+  "goatcounter_total_with_events": 902,
   "page_loads_by_day": {
    "2026-11-19": 15,
    "2026-11-20": 23,
@@ -5257,7 +5258,7 @@
    "2026-12-16": 23,
    "2026-12-17": 25,
    "2026-12-18": 20,
-   "2026-12-19": 1
+   "2026-12-19": 2
   },
   "visitor_days_by_day": {
    "2026-11-19": 2,
@@ -5289,14 +5290,14 @@
    "2026-12-16": 4,
    "2026-12-17": 8,
    "2026-12-18": 4,
-   "2026-12-19": 1
+   "2026-12-19": 2
   },
-  "visitor_days": 110,
-  "return_rate": 0.255,
+  "visitor_days": 111,
+  "return_rate": 0.252,
   "routes": 58,
   "routes_not_found": 0,
   "routes_per_visit": 0.08,
-  "routes_per_visitor_day": 0.53,
+  "routes_per_visitor_day": 0.52,
   "share_rate": 0.034,
   "shares": {
    "copy": 1,
@@ -5318,7 +5319,7 @@
    "ok": 2
   },
   "visitors_new_return": {
-   "new": 82,
+   "new": 83,
    "return": 28
   },
   "top_routes": [
@@ -5479,11 +5480,11 @@
     "count": 6
    },
    {
-    "name": "www.bing.com",
-    "count": 3
+    "name": "chatgpt.com",
+    "count": 4
    },
    {
-    "name": "chatgpt.com",
+    "name": "www.bing.com",
     "count": 3
    },
    {
@@ -6379,6 +6380,132 @@
     "count": 1
    }
   ],
+  "chatgpt.com": [
+   {
+    "path": "/map",
+    "count": 6
+   },
+   {
+    "path": "/districts/ar-rabwah",
+    "count": 6
+   },
+   {
+    "path": "/districts/al-olaya",
+    "count": 5
+   },
+   {
+    "path": "/",
+    "count": 4
+   },
+   {
+    "path": "/districts/al-nahdah",
+    "count": 4
+   },
+   {
+    "path": "/ar/destinations/sahara-mall",
+    "count": 4
+   },
+   {
+    "path": "/ar/stations/sabic",
+    "count": 4
+   },
+   {
+    "path": "/districts/al-aziziyah",
+    "count": 3
+   },
+   {
+    "path": "/stations/granada",
+    "count": 3
+   },
+   {
+    "path": "/ar/stations/king-fahad-stadium",
+    "count": 3
+   },
+   {
+    "path": "/ar/districts/al-rayan",
+    "count": 3
+   },
+   {
+    "path": "/districts/al-qadisiyah",
+    "count": 3
+   },
+   {
+    "path": "/ar/districts/al-suwaidi",
+    "count": 3
+   },
+   {
+    "path": "/destinations/al-awwal-park",
+    "count": 2
+   },
+   {
+    "path": "/ar/stations/al-wurud",
+    "count": 2
+   },
+   {
+    "path": "/ar/stations/hassan-bin-thabit-street",
+    "count": 2
+   },
+   {
+    "path": "/ar/stations/king-saud-university",
+    "count": 2
+   },
+   {
+    "path": "/ar/destinations/prince-faisal-bin-fahd-stadium",
+    "count": 2
+   },
+   {
+    "path": "/districts/al-mursalat",
+    "count": 2
+   },
+   {
+    "path": "/ar/districts/al-mansurah",
+    "count": 2
+   },
+   {
+    "path": "/districts/al-malqa",
+    "count": 2
+   },
+   {
+    "path": "/ar/districts/ar-rabwah",
+    "count": 2
+   },
+   {
+    "path": "/districts/al-ezdihar",
+    "count": 2
+   },
+   {
+    "path": "/ar/districts/al-yamamah",
+    "count": 1
+   },
+   {
+    "path": "/districts/east-umm-al-hamam",
+    "count": 1
+   },
+   {
+    "path": "/ar/destinations/al-maigliah-market",
+    "count": 1
+   },
+   {
+    "path": "/ar/districts/al-sahafah",
+    "count": 1
+   },
+   {
+    "path": "/ar/stations/al-aziziah",
+    "count": 1
+   },
+   {
+    "path": "/ar/districts/al-nuzha",
+    "count": 1
+   },
+   {
+    "path": "/ar/districts/al-rawdah",
+    "count": 1
+   },
+   {
+    "path": "/ar/districts/al-maseef",
+    "count": 1
+   }
+  ],
   "www.bing.com": [
    {
     "path": "/map",
@@ -6486,132 +6613,6 @@
    },
    {
     "path": "/ar/lines/orange-line",
-    "count": 1
-   }
-  ],
-  "chatgpt.com": [
-   {
-    "path": "/map",
-    "count": 6
-   },
-   {
-    "path": "/districts/ar-rabwah",
-    "count": 6
-   },
-   {
-    "path": "/districts/al-olaya",
-    "count": 5
-   },
-   {
-    "path": "/districts/al-nahdah",
-    "count": 4
-   },
-   {
-    "path": "/ar/destinations/sahara-mall",
-    "count": 4
-   },
-   {
-    "path": "/ar/stations/sabic",
-    "count": 4
-   },
-   {
-    "path": "/",
-    "count": 3
-   },
-   {
-    "path": "/districts/al-aziziyah",
-    "count": 3
-   },
-   {
-    "path": "/stations/granada",
-    "count": 3
-   },
-   {
-    "path": "/ar/stations/king-fahad-stadium",
-    "count": 3
-   },
-   {
-    "path": "/ar/districts/al-rayan",
-    "count": 3
-   },
-   {
-    "path": "/districts/al-qadisiyah",
-    "count": 3
-   },
-   {
-    "path": "/ar/districts/al-suwaidi",
-    "count": 3
-   },
-   {
-    "path": "/destinations/al-awwal-park",
-    "count": 2
-   },
-   {
-    "path": "/ar/stations/al-wurud",
-    "count": 2
-   },
-   {
-    "path": "/ar/stations/hassan-bin-thabit-street",
-    "count": 2
-   },
-   {
-    "path": "/ar/stations/king-saud-university",
-    "count": 2
-   },
-   {
-    "path": "/ar/destinations/prince-faisal-bin-fahd-stadium",
-    "count": 2
-   },
-   {
-    "path": "/districts/al-mursalat",
-    "count": 2
-   },
-   {
-    "path": "/ar/districts/al-mansurah",
-    "count": 2
-   },
-   {
-    "path": "/districts/al-malqa",
-    "count": 2
-   },
-   {
-    "path": "/ar/districts/ar-rabwah",
-    "count": 2
-   },
-   {
-    "path": "/districts/al-ezdihar",
-    "count": 2
-   },
-   {
-    "path": "/ar/districts/al-yamamah",
-    "count": 1
-   },
-   {
-    "path": "/districts/east-umm-al-hamam",
-    "count": 1
-   },
-   {
-    "path": "/ar/destinations/al-maigliah-market",
-    "count": 1
-   },
-   {
-    "path": "/ar/districts/al-sahafah",
-    "count": 1
-   },
-   {
-    "path": "/ar/stations/al-aziziah",
-    "count": 1
-   },
-   {
-    "path": "/ar/districts/al-nuzha",
-    "count": 1
-   },
-   {
-    "path": "/ar/districts/al-rawdah",
-    "count": 1
-   },
-   {
-    "path": "/ar/districts/al-maseef",
     "count": 1
    }
   ],
@@ -6953,13 +6954,13 @@
  "toprefs": [
   {
    "name": "",
-   "count": 386,
+   "count": 387,
    "ref_scheme": "o"
   },
   {
    "id": "chatgpt.com",
    "name": "chatgpt.com",
-   "count": 175,
+   "count": 176,
    "ref_scheme": "c"
   },
   {
@@ -7242,7 +7243,7 @@
   {
    "id": "ara",
    "name": "Arabic",
-   "count": 258
+   "count": 260
   },
   {
    "id": "(unknown)",
@@ -7284,7 +7285,7 @@
   {
    "id": "SA",
    "name": "Saudi Arabia",
-   "count": 706
+   "count": 708
   },
   {
    "id": "US",
@@ -7476,7 +7477,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 560
+   "count": 562
   },
   {
    "id": "tablet",
@@ -7508,7 +7509,7 @@
   {
    "id": "Safari",
    "name": "Safari",
-   "count": 255
+   "count": 257
   },
   {
    "name": "",
@@ -7522,14 +7523,14 @@
  ],
  "systems": [
   {
+   "id": "iOS",
+   "name": "iOS",
+   "count": 289
+  },
+  {
    "id": "Android",
    "name": "Android",
    "count": 288
-  },
-  {
-   "id": "iOS",
-   "name": "iOS",
-   "count": 287
   },
   {
    "id": "Windows",
