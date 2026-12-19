@@ -1,12 +1,12 @@
 {
  "site": "https://riyadhmetro.goatcounter.com",
- "generated": "2026-12-19T08:37:40Z",
+ "generated": "2026-12-19T14:41:08Z",
  "start": "2025-12-19",
  "end": "2026-12-20",
  "total": {
-  "total": 5335,
-  "total_events": 2092,
-  "total_utc": 5335,
+  "total": 5344,
+  "total_events": 2093,
+  "total_utc": 5344,
   "stats": [
    {
     "day": "2025-12-19",
@@ -10458,7 +10458,7 @@
      1
     ],
     "daily": 13,
-    "monthly": 540
+    "monthly": 549
    },
    {
     "day": "2026-12-02",
@@ -10971,7 +10971,7 @@
      1
     ],
     "daily": 24,
-    "weekly": 28
+    "weekly": 37
    },
    {
     "day": "2026-12-19",
@@ -10989,11 +10989,11 @@
      2,
      0,
      0,
+     2,
+     1,
      0,
-     0,
-     0,
-     0,
-     0,
+     1,
+     5,
      0,
      0,
      0,
@@ -11001,7 +11001,7 @@
      0,
      0
     ],
-    "daily": 4
+    "daily": 13
    },
    {
     "day": "2026-12-20",
@@ -11041,7 +11041,7 @@
    "path_id": 109278741,
    "title": "Interactive Riyadh Metro Map: all 6 lines",
    "event": false,
-   "count": 942,
+   "count": 943,
    "daily": {
     "2026-10-02": 2,
     "2026-10-03": 9,
@@ -11119,7 +11119,7 @@
     "2026-12-16": 4,
     "2026-12-17": 9,
     "2026-12-18": 4,
-    "2026-12-19": 1
+    "2026-12-19": 2
    }
   },
   {
@@ -11127,7 +11127,7 @@
    "path_id": 110432364,
    "title": "en",
    "event": true,
-   "count": 708,
+   "count": 709,
    "daily": {
     "2026-10-08": 96,
     "2026-10-09": 47,
@@ -11197,7 +11197,7 @@
     "2026-12-16": 3,
     "2026-12-17": 4,
     "2026-12-18": 3,
-    "2026-12-19": 2
+    "2026-12-19": 3
    }
   },
   {
@@ -11884,7 +11884,7 @@
    "path_id": 114059743,
    "title": "أقرب محطة مترو لحي الريان في الرياض: محطة طريق هارون الرشيد، 3.4 كم",
    "event": false,
-   "count": 13,
+   "count": 14,
    "daily": {
     "2026-10-22": 1,
     "2026-10-23": 1,
@@ -11896,7 +11896,8 @@
     "2026-12-05": 1,
     "2026-12-06": 1,
     "2026-12-16": 1,
-    "2026-12-18": 1
+    "2026-12-18": 1,
+    "2026-12-19": 1
    }
   },
   {
@@ -12418,6 +12419,20 @@
    }
   },
   {
+   "path": "/ar/destinations/prince-sultan-military-medical-city",
+   "path_id": 118170944,
+   "title": "محطة مترو مدينة الأمير سلطان الطبية العسكرية: محطة نادي الضباط",
+   "event": false,
+   "count": 8,
+   "daily": {
+    "2026-11-04": 1,
+    "2026-11-10": 3,
+    "2026-11-11": 1,
+    "2026-11-14": 2,
+    "2026-12-19": 1
+   }
+  },
+  {
    "path": "/ar/stations/hassan-bin-thabit-street",
    "path_id": 117529204,
    "title": "محطة شارع حسان بن ثابت، مترو الرياض: المسار البرتقالي (رقم 59)",
@@ -12692,19 +12707,6 @@
     "2026-10-12": 3,
     "2026-10-26": 1,
     "2026-11-01": 1
-   }
-  },
-  {
-   "path": "/ar/destinations/prince-sultan-military-medical-city",
-   "path_id": 118170944,
-   "title": "محطة مترو مدينة الأمير سلطان الطبية العسكرية: محطة نادي الضباط",
-   "event": false,
-   "count": 7,
-   "daily": {
-    "2026-11-04": 1,
-    "2026-11-10": 3,
-    "2026-11-11": 1,
-    "2026-11-14": 2
    }
   },
   {
@@ -13324,6 +13326,20 @@
    }
   },
   {
+   "path": "/ar/stations/harun-ar-rashid-road",
+   "path_id": 117982322,
+   "title": "محطة طريق هارون الرشيد، مترو الرياض: المسار البرتقالي (رقم 57)",
+   "event": false,
+   "count": 5,
+   "daily": {
+    "2026-11-03": 1,
+    "2026-11-05": 1,
+    "2026-12-04": 1,
+    "2026-12-09": 1,
+    "2026-12-19": 1
+   }
+  },
+  {
    "path": "/stations/al-wizarat",
    "path_id": 117348000,
    "title": "Al Wizarat Metro Station, Riyadh: Green Line, No. 72",
@@ -13536,6 +13552,20 @@
     "2026-11-26": 1,
     "2026-12-01": 1,
     "2026-12-12": 1
+   }
+  },
+  {
+   "path": "/ar/lines/red-line",
+   "path_id": 112486392,
+   "title": "المسار الأحمر مترو الرياض (المسار 2): المحطات والخريطة والمواعيد",
+   "event": false,
+   "count": 5,
+   "daily": {
+    "2026-10-17": 1,
+    "2026-10-23": 1,
+    "2026-11-03": 1,
+    "2026-12-07": 1,
+    "2026-12-19": 1
    }
   },
   {
@@ -13850,19 +13880,6 @@
    }
   },
   {
-   "path": "/ar/stations/harun-ar-rashid-road",
-   "path_id": 117982322,
-   "title": "محطة طريق هارون الرشيد، مترو الرياض: المسار البرتقالي (رقم 57)",
-   "event": false,
-   "count": 4,
-   "daily": {
-    "2026-11-03": 1,
-    "2026-11-05": 1,
-    "2026-12-04": 1,
-    "2026-12-09": 1
-   }
-  },
-  {
    "path": "/ar/stations/dr-sulaiman-al-habib",
    "path_id": 117411068,
    "title": "محطة د. سليمان الحبيب، مترو الرياض: المسار الأزرق (رقم 2)",
@@ -13873,6 +13890,18 @@
     "2026-11-16": 1,
     "2026-12-06": 1,
     "2026-12-17": 1
+   }
+  },
+  {
+   "path": "/ar/districts/al-ezdihar",
+   "path_id": 116920151,
+   "title": "أقرب محطة مترو لحي الازدهار في الرياض: محطة غرناطة، 1.4 كم",
+   "event": false,
+   "count": 4,
+   "daily": {
+    "2026-10-31": 1,
+    "2026-11-01": 2,
+    "2026-12-19": 1
    }
   },
   {
@@ -14255,19 +14284,6 @@
    }
   },
   {
-   "path": "/ar/lines/red-line",
-   "path_id": 112486392,
-   "title": "المسار الأحمر مترو الرياض (المسار 2): المحطات والخريطة والمواعيد",
-   "event": false,
-   "count": 4,
-   "daily": {
-    "2026-10-17": 1,
-    "2026-10-23": 1,
-    "2026-11-03": 1,
-    "2026-12-07": 1
-   }
-  },
-  {
    "path": "route/kfl/yarmuk",
    "path_id": 112365147,
    "title": "en|map|ok",
@@ -14489,6 +14505,19 @@
     "2026-10-07": 1,
     "2026-10-08": 2,
     "2026-11-03": 1
+   }
+  },
+  {
+   "path": "/ar/destinations/riyadh-gallery-mall",
+   "path_id": 110184768,
+   "title": "الرياض جاليري مول بالمترو: أقرب محطة مترو والطريق",
+   "event": false,
+   "count": 4,
+   "daily": {
+    "2026-10-07": 1,
+    "2026-10-08": 1,
+    "2026-12-11": 1,
+    "2026-12-19": 1
    }
   },
   {
@@ -14745,17 +14774,6 @@
     "2026-10-31": 1,
     "2026-11-01": 1,
     "2026-11-22": 1
-   }
-  },
-  {
-   "path": "/ar/districts/al-ezdihar",
-   "path_id": 116920151,
-   "title": "أقرب محطة مترو لحي الازدهار في الرياض: محطة غرناطة، 1.4 كم",
-   "event": false,
-   "count": 3,
-   "daily": {
-    "2026-10-31": 1,
-    "2026-11-01": 2
    }
   },
   {
@@ -15789,18 +15807,6 @@
     "2026-10-07": 1,
     "2026-10-16": 1,
     "2026-10-21": 1
-   }
-  },
-  {
-   "path": "/ar/destinations/riyadh-gallery-mall",
-   "path_id": 110184768,
-   "title": "الرياض جاليري مول بالمترو: أقرب محطة مترو والطريق",
-   "event": false,
-   "count": 3,
-   "daily": {
-    "2026-10-07": 1,
-    "2026-10-08": 1,
-    "2026-12-11": 1
    }
   },
   {
@@ -17852,6 +17858,16 @@
    "daily": {
     "2026-10-07": 1,
     "2026-10-09": 1
+   }
+  },
+  {
+   "path": "/routes/riyadh-airport-to-national-museum",
+   "path_id": 137725949,
+   "title": "Riyadh Airport to National Museum by metro: Time, Fare and Steps",
+   "event": false,
+   "count": 1,
+   "daily": {
+    "2026-12-19": 1
    }
   },
   {
@@ -26437,9 +26453,9 @@
  ],
  "summary": {
   "_about": "visits = page loads only (events excluded; GoatCounter's own total adds them). visitor_days = visit/new + visit/return, one per browser per day, counted since the visit events exist; only the map page sends them, so people who opened just a station or district page are not in it. events_total = actions inside the map.",
-  "visits": 3243,
-  "events_total": 2092,
-  "goatcounter_total_with_events": 5335,
+  "visits": 3251,
+  "events_total": 2093,
+  "goatcounter_total_with_events": 5344,
   "page_loads_by_day": {
    "2026-10-02": 2,
    "2026-10-03": 9,
@@ -26519,7 +26535,7 @@
    "2026-12-16": 23,
    "2026-12-17": 25,
    "2026-12-18": 20,
-   "2026-12-19": 2
+   "2026-12-19": 10
   },
   "visitor_days_by_day": {
    "2026-10-08": 96,
@@ -26593,9 +26609,9 @@
    "2026-12-16": 4,
    "2026-12-17": 8,
    "2026-12-18": 4,
-   "2026-12-19": 2
+   "2026-12-19": 3
   },
-  "visitor_days": 846,
+  "visitor_days": 847,
   "return_rate": 0.163,
   "routes": 560,
   "routes_not_found": 0,
@@ -26736,7 +26752,7 @@
    "outside": 3
   },
   "visitors_new_return": {
-   "new": 708,
+   "new": 709,
    "return": 138
   },
   "top_routes": [
@@ -26890,7 +26906,7 @@
   "/": [
    {
     "name": "(direct or unknown)",
-    "count": 635
+    "count": 636
    },
    {
     "name": "tiktok_ad",
@@ -27523,11 +27539,11 @@
   ],
   "/ar/districts/al-rayan": [
    {
-    "name": "Google",
-    "count": 5
+    "name": "chatgpt.com",
+    "count": 6
    },
    {
-    "name": "chatgpt.com",
+    "name": "Google",
     "count": 5
    },
    {
@@ -27891,6 +27907,12 @@
     "count": 1
    }
   ],
+  "/ar/destinations/prince-sultan-military-medical-city": [
+   {
+    "name": "chatgpt.com",
+    "count": 8
+   }
+  ],
   "/ar/stations/hassan-bin-thabit-street": [
    {
     "name": "chatgpt.com",
@@ -28056,23 +28078,13 @@
     "name": "chatgpt.com",
     "count": 3
    }
-  ],
-  "/districts/al-taawun": [
-   {
-    "name": "(direct or unknown)",
-    "count": 4
-   },
-   {
-    "name": "chatgpt.com",
-    "count": 4
-   }
   ]
  },
  "ref_pages": {
   "(direct or unknown)": [
    {
     "path": "/",
-    "count": 635
+    "count": 636
    },
    {
     "path": "/ar/map",
@@ -28104,10 +28116,6 @@
    },
    {
     "path": "/ar/destinations/al-maigliah-market",
-    "count": 4
-   },
-   {
-    "path": "/districts/al-taawun",
     "count": 4
    },
    {
@@ -28503,6 +28511,10 @@
     "count": 8
    },
    {
+    "path": "/ar/destinations/prince-sultan-military-medical-city",
+    "count": 8
+   },
+   {
     "path": "/ar/destinations/sahara-mall",
     "count": 7
    },
@@ -28519,11 +28531,11 @@
     "count": 6
    },
    {
-    "path": "/destinations/diriyah",
-    "count": 5
+    "path": "/ar/districts/al-rayan",
+    "count": 6
    },
    {
-    "path": "/ar/districts/al-rayan",
+    "path": "/destinations/diriyah",
     "count": 5
    },
    {
@@ -28552,10 +28564,6 @@
    },
    {
     "path": "/ar/districts/al-suwaidi",
-    "count": 4
-   },
-   {
-    "path": "/districts/al-taawun",
     "count": 4
    },
    {
@@ -29271,7 +29279,7 @@
  "toprefs": [
   {
    "name": "",
-   "count": 2389,
+   "count": 2392,
    "ref_scheme": "o"
   },
   {
@@ -29283,7 +29291,7 @@
   {
    "id": "chatgpt.com",
    "name": "chatgpt.com",
-   "count": 483,
+   "count": 488,
    "ref_scheme": "c"
   },
   {
@@ -29295,7 +29303,7 @@
   {
    "id": "www.bing.com",
    "name": "www.bing.com",
-   "count": 173,
+   "count": 174,
    "ref_scheme": "h"
   },
   {
@@ -29573,12 +29581,12 @@
   {
    "id": "eng",
    "name": "English",
-   "count": 3676
+   "count": 3683
   },
   {
    "id": "ara",
    "name": "Arabic",
-   "count": 1493
+   "count": 1495
   },
   {
    "id": "(unknown)",
@@ -29660,7 +29668,7 @@
   {
    "id": "SA",
    "name": "Saudi Arabia",
-   "count": 4443
+   "count": 4451
   },
   {
    "id": "US",
@@ -29680,7 +29688,7 @@
   {
    "id": "NL",
    "name": "Netherlands",
-   "count": 52
+   "count": 53
   },
   {
    "id": "CA",
@@ -29912,7 +29920,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 4147
+   "count": 4155
   },
   {
    "id": "tablet",
@@ -29927,7 +29935,7 @@
   {
    "id": "desktophd",
    "name": "",
-   "count": 109
+   "count": 110
   },
   {
    "id": "unknown",
@@ -29939,16 +29947,16 @@
   {
    "id": "Chrome",
    "name": "Chrome",
-   "count": 2934
+   "count": 2937
   },
   {
    "id": "Safari",
    "name": "Safari",
-   "count": 2248
+   "count": 2252
   },
   {
    "name": "",
-   "count": 101
+   "count": 103
   },
   {
    "id": "Firefox",
@@ -29960,12 +29968,12 @@
   {
    "id": "iOS",
    "name": "iOS",
-   "count": 2267
+   "count": 2273
   },
   {
    "id": "Android",
    "name": "Android",
-   "count": 1932
+   "count": 1933
   },
   {
    "id": "Windows",
@@ -29975,12 +29983,12 @@
   {
    "id": "macOS",
    "name": "macOS",
-   "count": 163
+   "count": 164
   },
   {
    "id": "Linux",
    "name": "Linux",
-   "count": 105
+   "count": 106
   },
   {
    "id": "Chrome OS",
