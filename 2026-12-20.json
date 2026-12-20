@@ -1,12 +1,12 @@
 {
  "site": "https://riyadhmetro.goatcounter.com",
- "generated": "2026-12-20T01:26:34Z",
+ "generated": "2026-12-20T07:05:57Z",
  "start": "2026-11-20",
  "end": "2026-12-21",
  "total": {
-  "total": 903,
-  "total_events": 218,
-  "total_utc": 896,
+  "total": 918,
+  "total_events": 226,
+  "total_utc": 911,
   "stats": [
    {
     "day": "2026-11-20",
@@ -370,7 +370,7 @@
      1
     ],
     "daily": 13,
-    "monthly": 563
+    "monthly": 578
    },
    {
     "day": "2026-12-02",
@@ -883,7 +883,7 @@
      1
     ],
     "daily": 24,
-    "weekly": 51
+    "weekly": 66
    },
    {
     "day": "2026-12-19",
@@ -923,12 +923,12 @@
      3,
      0,
      1,
+     6,
      0,
      0,
-     0,
-     0,
-     0,
-     0,
+     4,
+     1,
+     4,
      0,
      0,
      0,
@@ -943,7 +943,7 @@
      0,
      0
     ],
-    "daily": 10
+    "daily": 25
    },
    {
     "day": "2026-12-21",
@@ -983,7 +983,7 @@
    "path_id": 109278741,
    "title": "Interactive Riyadh Metro Map: all 6 lines",
    "event": false,
-   "count": 106,
+   "count": 111,
    "daily": {
     "2026-11-20": 6,
     "2026-11-22": 2,
@@ -1013,7 +1013,7 @@
     "2026-12-17": 9,
     "2026-12-18": 4,
     "2026-12-19": 2,
-    "2026-12-20": 4
+    "2026-12-20": 9
    }
   },
   {
@@ -1021,7 +1021,7 @@
    "path_id": 110432364,
    "title": "en",
    "event": true,
-   "count": 86,
+   "count": 89,
    "daily": {
     "2026-11-20": 6,
     "2026-11-22": 2,
@@ -1051,7 +1051,7 @@
     "2026-12-17": 4,
     "2026-12-18": 3,
     "2026-12-19": 3,
-    "2026-12-20": 2
+    "2026-12-20": 5
    }
   },
   {
@@ -1089,7 +1089,7 @@
    "path_id": 110708664,
    "title": "en",
    "event": true,
-   "count": 28,
+   "count": 29,
    "daily": {
     "2026-11-22": 1,
     "2026-11-23": 2,
@@ -1108,7 +1108,7 @@
     "2026-12-16": 1,
     "2026-12-17": 4,
     "2026-12-18": 1,
-    "2026-12-20": 2
+    "2026-12-20": 3
    }
   },
   {
@@ -1241,6 +1241,20 @@
     "2026-12-02": 2,
     "2026-12-05": 1,
     "2026-12-18": 1
+   }
+  },
+  {
+   "path": "/lines/orange-line",
+   "path_id": 112221259,
+   "title": "Riyadh Metro Orange Line (Line 3): Stations, Map and Hours",
+   "event": false,
+   "count": 5,
+   "daily": {
+    "2026-11-30": 1,
+    "2026-12-04": 1,
+    "2026-12-06": 1,
+    "2026-12-15": 1,
+    "2026-12-20": 1
    }
   },
   {
@@ -1462,19 +1476,6 @@
     "2026-11-29": 1,
     "2026-11-30": 1,
     "2026-12-02": 1
-   }
-  },
-  {
-   "path": "/lines/orange-line",
-   "path_id": 112221259,
-   "title": "Riyadh Metro Orange Line (Line 3): Stations, Map and Hours",
-   "event": false,
-   "count": 4,
-   "daily": {
-    "2026-11-30": 1,
-    "2026-12-04": 1,
-    "2026-12-06": 1,
-    "2026-12-15": 1
    }
   },
   {
@@ -1882,6 +1883,16 @@
     "2026-12-11": 1,
     "2026-12-19": 1,
     "2026-12-20": 1
+   }
+  },
+  {
+   "path": "route/sultanah/jeddahrd",
+   "path_id": 137853087,
+   "title": "en|map|ok",
+   "event": true,
+   "count": 2,
+   "daily": {
+    "2026-12-20": 2
    }
   },
   {
@@ -2576,6 +2587,36 @@
    "daily": {
     "2026-11-23": 1,
     "2026-11-29": 1
+   }
+  },
+  {
+   "path": "share/qr/sultanah/jeddahrd",
+   "path_id": 137868738,
+   "title": "en|qr",
+   "event": true,
+   "count": 1,
+   "daily": {
+    "2026-12-20": 1
+   }
+  },
+  {
+   "path": "share/send/sultanah/jeddahrd",
+   "path_id": 137868733,
+   "title": "en|send",
+   "event": true,
+   "count": 1,
+   "daily": {
+    "2026-12-20": 1
+   }
+  },
+  {
+   "path": "/ar/stations/tuwaiq",
+   "path_id": 137857547,
+   "title": "محطة طويق، مترو الرياض: المسار البرتقالي (رقم 41)",
+   "event": false,
+   "count": 1,
+   "daily": {
+    "2026-12-20": 1
    }
   },
   {
@@ -5231,9 +5272,9 @@
  ],
  "summary": {
   "_about": "visits = page loads only (events excluded; GoatCounter's own total adds them). visitor_days = visit/new + visit/return, one per browser per day, counted since the visit events exist; only the map page sends them, so people who opened just a station or district page are not in it. events_total = actions inside the map.",
-  "visits": 685,
-  "events_total": 218,
-  "goatcounter_total_with_events": 903,
+  "visits": 692,
+  "events_total": 226,
+  "goatcounter_total_with_events": 918,
   "page_loads_by_day": {
    "2026-11-20": 18,
    "2026-11-21": 11,
@@ -5265,7 +5306,7 @@
    "2026-12-17": 25,
    "2026-12-18": 20,
    "2026-12-19": 14,
-   "2026-12-20": 6
+   "2026-12-20": 13
   },
   "visitor_days_by_day": {
    "2026-11-20": 6,
@@ -5297,18 +5338,19 @@
    "2026-12-17": 8,
    "2026-12-18": 4,
    "2026-12-19": 3,
-   "2026-12-20": 4
+   "2026-12-20": 8
   },
-  "visitor_days": 114,
+  "visitor_days": 118,
   "return_rate": 0.246,
-  "routes": 58,
+  "routes": 60,
   "routes_not_found": 0,
-  "routes_per_visit": 0.08,
+  "routes_per_visit": 0.09,
   "routes_per_visitor_day": 0.51,
-  "share_rate": 0.034,
+  "share_rate": 0.067,
   "shares": {
-   "copy": 1,
-   "send": 1
+   "qr": 1,
+   "send": 2,
+   "copy": 1
   },
   "failed_search_rate": 0.111,
   "failed_searches": [
@@ -5326,13 +5368,17 @@
    "ok": 2
   },
   "visitors_new_return": {
-   "new": 86,
-   "return": 28
+   "new": 89,
+   "return": 29
   },
   "top_routes": [
    {
     "name": "harun > alinma",
     "count": 3
+   },
+   {
+    "name": "sultanah > jeddahrd",
+    "count": 2
    },
    {
     "name": "gosi > t12",
@@ -5385,10 +5431,6 @@
    {
     "name": "hilla > alinma",
     "count": 1
-   },
-   {
-    "name": "margab > alinma",
-    "count": 1
    }
   ],
   "top_origins": [
@@ -5413,6 +5455,10 @@
     "count": 4
    },
    {
+    "name": "sultanah",
+    "count": 3
+   },
+   {
     "name": "nuzhah",
     "count": 3
    },
@@ -5426,10 +5472,6 @@
    },
    {
     "name": "industrial",
-    "count": 2
-   },
-   {
-    "name": "kfl",
     "count": 2
    }
   ],
@@ -5467,11 +5509,11 @@
     "count": 3
    },
    {
-    "name": "hassan",
+    "name": "jeddahrd",
     "count": 2
    },
    {
-    "name": "tuwaiq",
+    "name": "hassan",
     "count": 2
    }
   ]
@@ -5480,7 +5522,7 @@
   "/": [
    {
     "name": "(direct or unknown)",
-    "count": 75
+    "count": 77
    },
    {
     "name": "riyadhmetro.fyi/map",
@@ -5488,6 +5530,10 @@
    },
    {
     "name": "chatgpt.com",
+    "count": 5
+   },
+   {
+    "name": "tiktok_ad",
     "count": 5
    },
    {
@@ -5508,10 +5554,6 @@
    },
    {
     "name": "www.facebook.com",
-    "count": 2
-   },
-   {
-    "name": "tiktok_ad",
     "count": 2
    },
    {
@@ -5712,6 +5754,24 @@
    },
    {
     "name": "(direct or unknown)",
+    "count": 1
+   }
+  ],
+  "/lines/orange-line": [
+   {
+    "name": "riyadhmetro.fyi/map",
+    "count": 2
+   },
+   {
+    "name": "(direct or unknown)",
+    "count": 1
+   },
+   {
+    "name": "Google",
+    "count": 1
+   },
+   {
+    "name": "riyadhmetro.fyi/lines/blue-line",
     "count": 1
    }
   ],
@@ -5926,20 +5986,6 @@
    },
    {
     "name": "chatgpt.com",
-    "count": 1
-   }
-  ],
-  "/lines/orange-line": [
-   {
-    "name": "riyadhmetro.fyi/map",
-    "count": 2
-   },
-   {
-    "name": "(direct or unknown)",
-    "count": 1
-   },
-   {
-    "name": "riyadhmetro.fyi/lines/blue-line",
     "count": 1
    }
   ],
@@ -6246,7 +6292,7 @@
   "(direct or unknown)": [
    {
     "path": "/",
-    "count": 75
+    "count": 77
    },
    {
     "path": "/ar.html",
@@ -6313,6 +6359,10 @@
     "count": 1
    },
    {
+    "path": "/lines/orange-line",
+    "count": 1
+   },
+   {
     "path": "/lines/blue-line",
     "count": 1
    },
@@ -6330,10 +6380,6 @@
    },
    {
     "path": "/lines/red-line",
-    "count": 1
-   },
-   {
-    "path": "/lines/orange-line",
     "count": 1
    },
    {
@@ -6525,6 +6571,12 @@
     "count": 1
    }
   ],
+  "tiktok_ad": [
+   {
+    "path": "/",
+    "count": 5
+   }
+  ],
   "www.bing.com": [
    {
     "path": "/map",
@@ -6681,6 +6733,10 @@
     "count": 1
    },
    {
+    "path": "/lines/orange-line",
+    "count": 1
+   },
+   {
     "path": "/ar/nearest-station",
     "count": 1
    },
@@ -6730,12 +6786,6 @@
    }
   ],
   "www.facebook.com": [
-   {
-    "path": "/",
-    "count": 2
-   }
-  ],
-  "tiktok_ad": [
    {
     "path": "/",
     "count": 2
@@ -6901,6 +6951,16 @@
     "count": 1
    }
   ],
+  "riyadhmetro.fyi/lines/blue-line": [
+   {
+    "path": "/lines/orange-line",
+    "count": 1
+   },
+   {
+    "path": "/lines/green-line",
+    "count": 1
+   }
+  ],
   "riyadhmetro.fyi/ar/stations/hassan-bin-thabit-street": [
    {
     "path": "/ar/nearest-station",
@@ -6922,16 +6982,6 @@
   "riyadhmetro.fyi/stations/airport-t1-2": [
    {
     "path": "/stations",
-    "count": 1
-   }
-  ],
-  "riyadhmetro.fyi/lines/blue-line": [
-   {
-    "path": "/lines/green-line",
-    "count": 1
-   },
-   {
-    "path": "/lines/orange-line",
     "count": 1
    }
   ],
@@ -6969,7 +7019,7 @@
  "toprefs": [
   {
    "name": "",
-   "count": 387,
+   "count": 398,
    "ref_scheme": "o"
   },
   {
@@ -6987,7 +7037,7 @@
   {
    "id": "Google",
    "name": "Google",
-   "count": 69,
+   "count": 70,
    "ref_scheme": "g"
   },
   {
@@ -7051,6 +7101,12 @@
    "ref_scheme": "g"
   },
   {
+   "id": "tiktok_ad",
+   "name": "tiktok_ad",
+   "count": 5,
+   "ref_scheme": "c"
+  },
+  {
    "id": "Yandex",
    "name": "Yandex",
    "count": 4,
@@ -7101,12 +7157,6 @@
   {
    "id": "openai",
    "name": "openai",
-   "count": 2,
-   "ref_scheme": "c"
-  },
-  {
-   "id": "tiktok_ad",
-   "name": "tiktok_ad",
    "count": 2,
    "ref_scheme": "c"
   },
@@ -7253,12 +7303,12 @@
   {
    "id": "eng",
    "name": "English",
-   "count": 603
+   "count": 611
   },
   {
    "id": "ara",
    "name": "Arabic",
-   "count": 255
+   "count": 262
   },
   {
    "id": "(unknown)",
@@ -7295,7 +7345,7 @@
   {
    "id": "SA",
    "name": "Saudi Arabia",
-   "count": 714
+   "count": 729
   },
   {
    "id": "US",
@@ -7487,17 +7537,17 @@
   {
    "id": "phone",
    "name": "",
-   "count": 566
+   "count": 574
   },
   {
    "id": "tablet",
    "name": "",
-   "count": 21
+   "count": 27
   },
   {
    "id": "desktop",
    "name": "",
-   "count": 298
+   "count": 299
   },
   {
    "id": "desktophd",
@@ -7514,7 +7564,7 @@
   {
    "id": "Chrome",
    "name": "Chrome",
-   "count": 591
+   "count": 606
   },
   {
    "id": "Safari",
@@ -7533,19 +7583,19 @@
  ],
  "systems": [
   {
+   "id": "Android",
+   "name": "Android",
+   "count": 294
+  },
+  {
    "id": "iOS",
    "name": "iOS",
    "count": 294
   },
   {
-   "id": "Android",
-   "name": "Android",
-   "count": 286
-  },
-  {
    "id": "Windows",
    "name": "Windows",
-   "count": 285
+   "count": 292
   },
   {
    "id": "Linux",
