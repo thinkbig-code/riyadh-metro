@@ -1,12 +1,12 @@
 {
  "site": "https://riyadhmetro.goatcounter.com",
- "generated": "2026-12-20T18:49:58Z",
+ "generated": "2026-12-20T22:50:48Z",
  "start": "2026-11-20",
  "end": "2026-12-21",
  "total": {
-  "total": 943,
-  "total_events": 236,
-  "total_utc": 936,
+  "total": 950,
+  "total_events": 240,
+  "total_utc": 943,
   "stats": [
    {
     "day": "2026-11-20",
@@ -370,7 +370,7 @@
      1
     ],
     "daily": 13,
-    "monthly": 603
+    "monthly": 610
    },
    {
     "day": "2026-12-02",
@@ -883,7 +883,7 @@
      1
     ],
     "daily": 24,
-    "weekly": 91
+    "weekly": 98
    },
    {
     "day": "2026-12-19",
@@ -941,16 +941,16 @@
      2,
      1,
      2,
-     0
+     1
     ],
-    "daily": 50
+    "daily": 51
    },
    {
     "day": "2026-12-21",
     "hourly": [
-     0,
-     0,
-     0,
+     3,
+     1,
+     2,
      0,
      0,
      0,
@@ -973,7 +973,7 @@
      0,
      0
     ],
-    "daily": 0
+    "daily": 6
    }
   ]
  },
@@ -1116,7 +1116,7 @@
    "path_id": 110284017,
    "title": "خريطة مترو الرياض ومخطط الرحلات: المسارات الستة",
    "event": false,
-   "count": 21,
+   "count": 22,
    "daily": {
     "2026-11-22": 1,
     "2026-11-24": 1,
@@ -1132,7 +1132,8 @@
     "2026-12-12": 1,
     "2026-12-14": 1,
     "2026-12-19": 1,
-    "2026-12-20": 4
+    "2026-12-20": 4,
+    "2026-12-21": 1
    }
   },
   {
@@ -1921,6 +1922,17 @@
    }
   },
   {
+   "path": "/ar/routes/kafd-to-riyadh-gallery-mall",
+   "path_id": 137993913,
+   "title": "من المركز المالي (كافد) إلى الرياض جاليري مول بالمترو: الوقت والسعر والخطوات",
+   "event": false,
+   "count": 2,
+   "daily": {
+    "2026-12-20": 1,
+    "2026-12-21": 1
+   }
+  },
+  {
    "path": "/ar/destinations/al-hamra-square",
    "path_id": 137155786,
    "title": "محطة مترو الحمراء سكوير: محطة طريق خالد بن الوليد، 7 دقائق سيراً",
@@ -2612,6 +2624,36 @@
    "daily": {
     "2026-11-23": 1,
     "2026-11-29": 1
+   }
+  },
+  {
+   "path": "route/p_kafd_king_abdullah_financial_district/p_national_museum",
+   "path_id": 138022731,
+   "title": "ar|search|ok",
+   "event": true,
+   "count": 1,
+   "daily": {
+    "2026-12-21": 1
+   }
+  },
+  {
+   "path": "gmaps/p_riyadh_gallery_mall/-",
+   "path_id": 138010151,
+   "title": "ar",
+   "event": true,
+   "count": 1,
+   "daily": {
+    "2026-12-21": 1
+   }
+  },
+  {
+   "path": "route/p_kafd_king_abdullah_financial_district/p_riyadh_gallery_mall",
+   "path_id": 138003210,
+   "title": "ar|link|ok",
+   "event": true,
+   "count": 1,
+   "daily": {
+    "2026-12-21": 1
    }
   },
   {
@@ -5305,6 +5347,16 @@
    }
   },
   {
+   "path": "place/p_national_museum/to",
+   "path_id": 110181107,
+   "title": "en|name",
+   "event": true,
+   "count": 1,
+   "daily": {
+    "2026-12-21": 1
+   }
+  },
+  {
    "path": "place/p_king_khalid_airport_terminals_1_2/from",
    "path_id": 110181103,
    "title": "en|name",
@@ -5327,9 +5379,9 @@
  ],
  "summary": {
   "_about": "visits = page loads only (events excluded; GoatCounter's own total adds them). visitor_days = visit/new + visit/return, one per browser per day, counted since the visit events exist; only the map page sends them, so people who opened just a station or district page are not in it. events_total = actions inside the map.",
-  "visits": 707,
-  "events_total": 236,
-  "goatcounter_total_with_events": 943,
+  "visits": 710,
+  "events_total": 240,
+  "goatcounter_total_with_events": 950,
   "page_loads_by_day": {
    "2026-11-20": 18,
    "2026-11-21": 11,
@@ -5361,7 +5413,8 @@
    "2026-12-17": 25,
    "2026-12-18": 20,
    "2026-12-19": 14,
-   "2026-12-20": 28
+   "2026-12-20": 29,
+   "2026-12-21": 2
   },
   "visitor_days_by_day": {
    "2026-11-20": 6,
@@ -5397,17 +5450,17 @@
   },
   "visitor_days": 124,
   "return_rate": 0.242,
-  "routes": 62,
+  "routes": 64,
   "routes_not_found": 0,
   "routes_per_visit": 0.09,
   "routes_per_visitor_day": 0.5,
-  "share_rate": 0.065,
+  "share_rate": 0.062,
   "shares": {
    "qr": 1,
    "send": 2,
    "copy": 1
   },
-  "failed_search_rate": 0.1,
+  "failed_search_rate": 0.095,
   "failed_searches": [
    {
     "name": "ruba resort",
@@ -5448,6 +5501,14 @@
     "count": 2
    },
    {
+    "name": "p_kafd_king_abdullah_financial_district > p_national_museum",
+    "count": 1
+   },
+   {
+    "name": "p_kafd_king_abdullah_financial_district > p_riyadh_gallery_mall",
+    "count": 1
+   },
+   {
     "name": "sulimaniyah > sabic",
     "count": 1
    },
@@ -5477,14 +5538,6 @@
    },
    {
     "name": "kfl > harun",
-    "count": 1
-   },
-   {
-    "name": "alinma > harun",
-    "count": 1
-   },
-   {
-    "name": "hokm > alinma",
     "count": 1
    }
   ],
@@ -5526,7 +5579,7 @@
     "count": 2
    },
    {
-    "name": "industrial",
+    "name": "p_kafd_king_abdullah_financial_district",
     "count": 2
    }
   ],
@@ -5717,6 +5770,10 @@
    },
    {
     "name": "riyadhmetro.fyi/ar/destinations/riyadh-care-hospital",
+    "count": 1
+   },
+   {
+    "name": "riyadhmetro.fyi/ar/routes/kafd-to-riyadh-gallery-mall",
     "count": 1
    }
   ],
@@ -6996,6 +7053,12 @@
     "count": 1
    }
   ],
+  "riyadhmetro.fyi/ar/routes/kafd-to-riyadh-gallery-mall": [
+   {
+    "path": "/ar.html",
+    "count": 1
+   }
+  ],
   "riyadhmetro.fyi/ar/stations": [
    {
     "path": "/ar/map",
@@ -7084,7 +7147,7 @@
   {
    "id": "www.bing.com",
    "name": "www.bing.com",
-   "count": 110,
+   "count": 112,
    "ref_scheme": "h"
   },
   {
@@ -7158,6 +7221,12 @@
    "name": "tiktok_ad",
    "count": 5,
    "ref_scheme": "c"
+  },
+  {
+   "id": "riyadhmetro.fyi/ar/routes/kafd-to-riyadh-gallery-mall",
+   "name": "riyadhmetro.fyi/ar/routes/kafd-to-riyadh-gallery-mall",
+   "count": 5,
+   "ref_scheme": "h"
   },
   {
    "id": "Yandex",
@@ -7361,7 +7430,7 @@
   {
    "id": "ara",
    "name": "Arabic",
-   "count": 274
+   "count": 281
   },
   {
    "id": "(unknown)",
@@ -7398,7 +7467,7 @@
   {
    "id": "SA",
    "name": "Saudi Arabia",
-   "count": 748
+   "count": 755
   },
   {
    "id": "GB",
@@ -7605,7 +7674,7 @@
   {
    "id": "desktop",
    "name": "",
-   "count": 301
+   "count": 308
   },
   {
    "id": "desktophd",
@@ -7622,7 +7691,7 @@
   {
    "id": "Chrome",
    "name": "Chrome",
-   "count": 620
+   "count": 627
   },
   {
    "id": "Safari",
@@ -7653,7 +7722,7 @@
   {
    "id": "Windows",
    "name": "Windows",
-   "count": 292
+   "count": 299
   },
   {
    "id": "Linux",

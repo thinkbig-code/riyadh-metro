@@ -1,12 +1,12 @@
 {
  "site": "https://riyadhmetro.goatcounter.com",
- "generated": "2026-12-20T18:51:20Z",
+ "generated": "2026-12-20T22:51:54Z",
  "start": "2025-12-20",
  "end": "2026-12-21",
  "total": {
-  "total": 5398,
-  "total_events": 2115,
-  "total_utc": 5398,
+  "total": 5405,
+  "total_events": 2119,
+  "total_utc": 5405,
   "stats": [
    {
     "day": "2025-12-20",
@@ -10429,7 +10429,7 @@
      1
     ],
     "daily": 13,
-    "monthly": 603
+    "monthly": 610
    },
    {
     "day": "2026-12-02",
@@ -10972,7 +10972,7 @@
      2
     ],
     "daily": 17,
-    "weekly": 67
+    "weekly": 74
    },
    {
     "day": "2026-12-20",
@@ -11000,16 +11000,16 @@
      2,
      1,
      2,
-     0
+     1
     ],
-    "daily": 50
+    "daily": 51
    },
    {
     "day": "2026-12-21",
     "hourly": [
-     0,
-     0,
-     0,
+     3,
+     1,
+     2,
      0,
      0,
      0,
@@ -11032,7 +11032,7 @@
      0,
      0
     ],
-    "daily": 0
+    "daily": 6
    }
   ]
  },
@@ -11381,7 +11381,7 @@
    "path_id": 110284017,
    "title": "خريطة مترو الرياض ومخطط الرحلات: المسارات الستة",
    "event": false,
-   "count": 88,
+   "count": 89,
    "daily": {
     "2026-10-07": 1,
     "2026-10-10": 1,
@@ -11424,7 +11424,8 @@
     "2026-12-12": 1,
     "2026-12-14": 1,
     "2026-12-19": 1,
-    "2026-12-20": 4
+    "2026-12-20": 4,
+    "2026-12-21": 1
    }
   },
   {
@@ -12298,6 +12299,22 @@
    }
   },
   {
+   "path": "place/p_national_museum/to",
+   "path_id": 110181107,
+   "title": "en|name",
+   "event": true,
+   "count": 10,
+   "daily": {
+    "2026-10-07": 2,
+    "2026-10-08": 2,
+    "2026-10-09": 1,
+    "2026-10-10": 2,
+    "2026-10-11": 1,
+    "2026-10-25": 1,
+    "2026-12-21": 1
+   }
+  },
+  {
    "path": "place/p_king_khalid_airport_terminals_1_2/from",
    "path_id": 110181103,
    "title": "en|name",
@@ -12427,21 +12444,6 @@
     "2026-11-12": 1,
     "2026-11-17": 1,
     "2026-12-03": 1
-   }
-  },
-  {
-   "path": "place/p_national_museum/to",
-   "path_id": 110181107,
-   "title": "en|name",
-   "event": true,
-   "count": 9,
-   "daily": {
-    "2026-10-07": 2,
-    "2026-10-08": 2,
-    "2026-10-09": 1,
-    "2026-10-10": 2,
-    "2026-10-11": 1,
-    "2026-10-25": 1
    }
   },
   {
@@ -15859,6 +15861,17 @@
    }
   },
   {
+   "path": "/ar/routes/kafd-to-riyadh-gallery-mall",
+   "path_id": 137993913,
+   "title": "من المركز المالي (كافد) إلى الرياض جاليري مول بالمترو: الوقت والسعر والخطوات",
+   "event": false,
+   "count": 2,
+   "daily": {
+    "2026-12-20": 1,
+    "2026-12-21": 1
+   }
+  },
+  {
    "path": "/ar/destinations/al-hamra-square",
    "path_id": 137155786,
    "title": "محطة مترو الحمراء سكوير: محطة طريق خالد بن الوليد، 7 دقائق سيراً",
@@ -17896,6 +17909,36 @@
    "daily": {
     "2026-10-07": 1,
     "2026-10-09": 1
+   }
+  },
+  {
+   "path": "route/p_kafd_king_abdullah_financial_district/p_national_museum",
+   "path_id": 138022731,
+   "title": "ar|search|ok",
+   "event": true,
+   "count": 1,
+   "daily": {
+    "2026-12-21": 1
+   }
+  },
+  {
+   "path": "gmaps/p_riyadh_gallery_mall/-",
+   "path_id": 138010151,
+   "title": "ar",
+   "event": true,
+   "count": 1,
+   "daily": {
+    "2026-12-21": 1
+   }
+  },
+  {
+   "path": "route/p_kafd_king_abdullah_financial_district/p_riyadh_gallery_mall",
+   "path_id": 138003210,
+   "title": "ar|link|ok",
+   "event": true,
+   "count": 1,
+   "daily": {
+    "2026-12-21": 1
    }
   },
   {
@@ -26541,9 +26584,9 @@
  ],
  "summary": {
   "_about": "visits = page loads only (events excluded; GoatCounter's own total adds them). visitor_days = visit/new + visit/return, one per browser per day, counted since the visit events exist; only the map page sends them, so people who opened just a station or district page are not in it. events_total = actions inside the map.",
-  "visits": 3283,
-  "events_total": 2115,
-  "goatcounter_total_with_events": 5398,
+  "visits": 3286,
+  "events_total": 2119,
+  "goatcounter_total_with_events": 5405,
   "page_loads_by_day": {
    "2026-10-02": 2,
    "2026-10-03": 9,
@@ -26624,7 +26667,8 @@
    "2026-12-17": 25,
    "2026-12-18": 20,
    "2026-12-19": 14,
-   "2026-12-20": 28
+   "2026-12-20": 29,
+   "2026-12-21": 2
   },
   "visitor_days_by_day": {
    "2026-10-08": 96,
@@ -26703,7 +26747,7 @@
   },
   "visitor_days": 861,
   "return_rate": 0.165,
-  "routes": 564,
+  "routes": 566,
   "routes_not_found": 0,
   "routes_per_visit": 0.17,
   "routes_per_visitor_day": 0.63,
@@ -29407,7 +29451,7 @@
   {
    "id": "www.bing.com",
    "name": "www.bing.com",
-   "count": 178,
+   "count": 180,
    "ref_scheme": "h"
   },
   {
@@ -29609,6 +29653,12 @@
    "ref_scheme": "h"
   },
   {
+   "id": "riyadhmetro.fyi/ar/routes/kafd-to-riyadh-gallery-mall",
+   "name": "riyadhmetro.fyi/ar/routes/kafd-to-riyadh-gallery-mall",
+   "count": 5,
+   "ref_scheme": "h"
+  },
+  {
    "id": "www.petalsearch.com",
    "name": "www.petalsearch.com",
    "count": 4,
@@ -29673,12 +29723,6 @@
    "name": "riyadhmetro.fyi/ar/stations/ad-dar-al-baida",
    "count": 3,
    "ref_scheme": "h"
-  },
-  {
-   "id": "riyadhmetro.fyi/stations/qasr-al-hokm",
-   "name": "riyadhmetro.fyi/stations/qasr-al-hokm",
-   "count": 3,
-   "ref_scheme": "h"
   }
  ],
  "languages": [
@@ -29690,7 +29734,7 @@
   {
    "id": "ara",
    "name": "Arabic",
-   "count": 1517
+   "count": 1524
   },
   {
    "id": "(unknown)",
@@ -29772,7 +29816,7 @@
   {
    "id": "SA",
    "name": "Saudi Arabia",
-   "count": 4499
+   "count": 4506
   },
   {
    "id": "US",
@@ -30034,7 +30078,7 @@
   {
    "id": "desktop",
    "name": "",
-   "count": 965
+   "count": 972
   },
   {
    "id": "desktophd",
@@ -30051,7 +30095,7 @@
   {
    "id": "Chrome",
    "name": "Chrome",
-   "count": 2975
+   "count": 2982
   },
   {
    "id": "Safari",
@@ -30082,7 +30126,7 @@
   {
    "id": "Windows",
    "name": "Windows",
-   "count": 868
+   "count": 875
   },
   {
    "id": "macOS",
