@@ -1,12 +1,12 @@
 {
  "site": "https://riyadhmetro.goatcounter.com",
- "generated": "2026-12-21T02:41:46Z",
+ "generated": "2026-12-21T09:42:06Z",
  "start": "2025-12-21",
  "end": "2026-12-22",
  "total": {
-  "total": 5409,
-  "total_events": 2121,
-  "total_utc": 5409,
+  "total": 5425,
+  "total_events": 2130,
+  "total_utc": 5425,
   "stats": [
    {
     "day": "2025-12-21",
@@ -10399,7 +10399,7 @@
      1
     ],
     "daily": 13,
-    "monthly": 614
+    "monthly": 630
    },
    {
     "day": "2026-12-02",
@@ -10972,7 +10972,7 @@
      1
     ],
     "daily": 51,
-    "weekly": 61
+    "weekly": 77
    },
    {
     "day": "2026-12-21",
@@ -10984,11 +10984,11 @@
      1,
      0,
      0,
+     12,
+     1,
+     1,
      0,
-     0,
-     0,
-     0,
-     0,
+     2,
      0,
      0,
      0,
@@ -11002,7 +11002,7 @@
      0,
      0
     ],
-    "daily": 10
+    "daily": 26
    },
    {
     "day": "2026-12-22",
@@ -11042,7 +11042,7 @@
    "path_id": 109278741,
    "title": "Interactive Riyadh Metro Map: all 6 lines",
    "event": false,
-   "count": 956,
+   "count": 958,
    "daily": {
     "2026-10-02": 2,
     "2026-10-03": 9,
@@ -11121,7 +11121,8 @@
     "2026-12-17": 9,
     "2026-12-18": 4,
     "2026-12-19": 2,
-    "2026-12-20": 13
+    "2026-12-20": 13,
+    "2026-12-21": 2
    }
   },
   {
@@ -11129,7 +11130,7 @@
    "path_id": 110432364,
    "title": "en",
    "event": true,
-   "count": 719,
+   "count": 720,
    "daily": {
     "2026-10-08": 96,
     "2026-10-09": 47,
@@ -11200,7 +11201,8 @@
     "2026-12-17": 4,
     "2026-12-18": 3,
     "2026-12-19": 3,
-    "2026-12-20": 10
+    "2026-12-20": 10,
+    "2026-12-21": 1
    }
   },
   {
@@ -11382,7 +11384,7 @@
    "path_id": 110284017,
    "title": "خريطة مترو الرياض ومخطط الرحلات: المسارات الستة",
    "event": false,
-   "count": 89,
+   "count": 90,
    "daily": {
     "2026-10-07": 1,
     "2026-10-10": 1,
@@ -11426,7 +11428,7 @@
     "2026-12-14": 1,
     "2026-12-19": 1,
     "2026-12-20": 4,
-    "2026-12-21": 1
+    "2026-12-21": 2
    }
   },
   {
@@ -12006,6 +12008,23 @@
    }
   },
   {
+   "path": "/districts/al-yasmeen",
+   "path_id": 111876907,
+   "title": "Nearest Metro Station to Al Yasmeen, Riyadh: Dr Sulaiman Al Habib, 2.1 km",
+   "event": false,
+   "count": 12,
+   "daily": {
+    "2026-10-13": 2,
+    "2026-10-14": 3,
+    "2026-10-20": 1,
+    "2026-10-22": 1,
+    "2026-10-24": 1,
+    "2026-11-01": 2,
+    "2026-11-11": 1,
+    "2026-12-21": 1
+   }
+  },
+  {
    "path": "/ar/districts/al-sahafah",
    "path_id": 110937894,
    "title": "أقرب محطة مترو لحي الصحافة في الرياض: محطة د. سليمان الحبيب (داخل الحي)",
@@ -12138,22 +12157,6 @@
    }
   },
   {
-   "path": "/districts/al-yasmeen",
-   "path_id": 111876907,
-   "title": "Nearest Metro Station to Al Yasmeen, Riyadh: Dr Sulaiman Al Habib, 2.1 km",
-   "event": false,
-   "count": 11,
-   "daily": {
-    "2026-10-13": 2,
-    "2026-10-14": 3,
-    "2026-10-20": 1,
-    "2026-10-22": 1,
-    "2026-10-24": 1,
-    "2026-11-01": 2,
-    "2026-11-11": 1
-   }
-  },
-  {
    "path": "/ar/districts/al-muhammadiyah",
    "path_id": 110846046,
    "title": "أقرب محطة مترو لحي المحمدية في الرياض: محطة التخصصي، 1.1 كم",
@@ -12183,6 +12186,22 @@
     "2026-10-12": 1,
     "2026-10-16": 2,
     "2026-11-26": 1
+   }
+  },
+  {
+   "path": "place/p_national_museum/to",
+   "path_id": 110181107,
+   "title": "en|name",
+   "event": true,
+   "count": 11,
+   "daily": {
+    "2026-10-07": 2,
+    "2026-10-08": 2,
+    "2026-10-09": 1,
+    "2026-10-10": 2,
+    "2026-10-11": 1,
+    "2026-10-25": 1,
+    "2026-12-21": 2
    }
   },
   {
@@ -12315,22 +12334,6 @@
     "2026-11-24": 1,
     "2026-11-29": 1,
     "2026-12-16": 1
-   }
-  },
-  {
-   "path": "place/p_national_museum/to",
-   "path_id": 110181107,
-   "title": "en|name",
-   "event": true,
-   "count": 10,
-   "daily": {
-    "2026-10-07": 2,
-    "2026-10-08": 2,
-    "2026-10-09": 1,
-    "2026-10-10": 2,
-    "2026-10-11": 1,
-    "2026-10-25": 1,
-    "2026-12-21": 1
    }
   },
   {
@@ -13598,6 +13601,20 @@
    }
   },
   {
+   "path": "/destinations/haraj-bin-qasim",
+   "path_id": 112974216,
+   "title": "Haraj Bin Qasim Metro Station: Ad Dar Al Baida (Blue Line)",
+   "event": false,
+   "count": 5,
+   "daily": {
+    "2026-10-19": 1,
+    "2026-10-20": 1,
+    "2026-10-31": 1,
+    "2026-11-10": 1,
+    "2026-12-21": 1
+   }
+  },
+  {
    "path": "/ar/lines/red-line",
    "path_id": 112486392,
    "title": "المسار الأحمر مترو الرياض (المسار 2): المحطات والخريطة والمواعيد",
@@ -13937,6 +13954,19 @@
    }
   },
   {
+   "path": "/ar/stations/ad-douh",
+   "path_id": 118038647,
+   "title": "محطة الدوح، مترو الرياض: المسار البرتقالي (رقم 42)",
+   "event": false,
+   "count": 4,
+   "daily": {
+    "2026-11-03": 1,
+    "2026-11-11": 1,
+    "2026-11-12": 1,
+    "2026-12-21": 1
+   }
+  },
+  {
    "path": "/ar/stations/dr-sulaiman-al-habib",
    "path_id": 117411068,
    "title": "محطة د. سليمان الحبيب، مترو الرياض: المسار الأزرق (رقم 2)",
@@ -14223,19 +14253,6 @@
     "2026-10-24": 1,
     "2026-11-04": 1,
     "2026-11-26": 1
-   }
-  },
-  {
-   "path": "/destinations/haraj-bin-qasim",
-   "path_id": 112974216,
-   "title": "Haraj Bin Qasim Metro Station: Ad Dar Al Baida (Blue Line)",
-   "event": false,
-   "count": 4,
-   "daily": {
-    "2026-10-19": 1,
-    "2026-10-20": 1,
-    "2026-10-31": 1,
-    "2026-11-10": 1
    }
   },
   {
@@ -14565,6 +14582,17 @@
    }
   },
   {
+   "path": "/ar/routes/kafd-to-riyadh-gallery-mall",
+   "path_id": 137993913,
+   "title": "من المركز المالي (كافد) إلى الرياض جاليري مول بالمترو: الوقت والسعر والخطوات",
+   "event": false,
+   "count": 3,
+   "daily": {
+    "2026-12-20": 1,
+    "2026-12-21": 2
+   }
+  },
+  {
    "path": "route/sultanah/jeddahrd",
    "path_id": 137853087,
    "title": "en|map|ok",
@@ -14770,18 +14798,6 @@
     "2026-11-03": 1,
     "2026-11-08": 1,
     "2026-11-11": 1
-   }
-  },
-  {
-   "path": "/ar/stations/ad-douh",
-   "path_id": 118038647,
-   "title": "محطة الدوح، مترو الرياض: المسار البرتقالي (رقم 42)",
-   "event": false,
-   "count": 3,
-   "daily": {
-    "2026-11-03": 1,
-    "2026-11-11": 1,
-    "2026-11-12": 1
    }
   },
   {
@@ -15203,6 +15219,17 @@
     "2026-10-19": 1,
     "2026-11-01": 1,
     "2026-11-04": 1
+   }
+  },
+  {
+   "path": "gmaps/p_national_museum/-",
+   "path_id": 112955760,
+   "title": "ar",
+   "event": true,
+   "count": 3,
+   "daily": {
+    "2026-10-19": 1,
+    "2026-12-21": 2
    }
   },
   {
@@ -15701,6 +15728,18 @@
    }
   },
   {
+   "path": "place/p_dr_sulaiman_al_habib_hospital/to",
+   "path_id": 110438650,
+   "title": "en|name",
+   "event": true,
+   "count": 3,
+   "daily": {
+    "2026-10-08": 1,
+    "2026-11-06": 1,
+    "2026-12-21": 1
+   }
+  },
+  {
    "path": "station/urubah/from",
    "path_id": 110432165,
    "title": "en|name",
@@ -15864,14 +15903,23 @@
    }
   },
   {
-   "path": "/ar/routes/kafd-to-riyadh-gallery-mall",
-   "path_id": 137993913,
-   "title": "من المركز المالي (كافد) إلى الرياض جاليري مول بالمترو: الوقت والسعر والخطوات",
-   "event": false,
+   "path": "route/p_kafd_king_abdullah_financial_district/p_national_museum",
+   "path_id": 138022731,
+   "title": "ar|search|ok",
+   "event": true,
    "count": 2,
    "daily": {
-    "2026-12-20": 1,
-    "2026-12-21": 1
+    "2026-12-21": 2
+   }
+  },
+  {
+   "path": "route/p_kafd_king_abdullah_financial_district/p_riyadh_gallery_mall",
+   "path_id": 138003210,
+   "title": "ar|link|ok",
+   "event": true,
+   "count": 2,
+   "daily": {
+    "2026-12-21": 2
    }
   },
   {
@@ -16126,6 +16174,17 @@
    "daily": {
     "2026-11-14": 1,
     "2026-12-14": 1
+   }
+  },
+  {
+   "path": "station/western/from",
+   "path_id": 122024965,
+   "title": "ar|name",
+   "event": true,
+   "count": 2,
+   "daily": {
+    "2026-11-14": 1,
+    "2026-12-21": 1
    }
   },
   {
@@ -16431,6 +16490,17 @@
    "daily": {
     "2026-11-01": 1,
     "2026-12-04": 1
+   }
+  },
+  {
+   "path": "geo/far/western",
+   "path_id": 117032651,
+   "title": "ar",
+   "event": true,
+   "count": 2,
+   "daily": {
+    "2026-10-31": 1,
+    "2026-12-21": 1
    }
   },
   {
@@ -17019,17 +17089,6 @@
    "daily": {
     "2026-10-19": 1,
     "2026-11-12": 1
-   }
-  },
-  {
-   "path": "gmaps/p_national_museum/-",
-   "path_id": 112955760,
-   "title": "ar",
-   "event": true,
-   "count": 2,
-   "daily": {
-    "2026-10-19": 1,
-    "2026-12-21": 1
    }
   },
   {
@@ -17678,17 +17737,6 @@
    }
   },
   {
-   "path": "place/p_dr_sulaiman_al_habib_hospital/to",
-   "path_id": 110438650,
-   "title": "en|name",
-   "event": true,
-   "count": 2,
-   "daily": {
-    "2026-10-08": 1,
-    "2026-11-06": 1
-   }
-  },
-  {
    "path": "route/p_king_khalid_airport_terminals_1_2/p_kafd_king_abdullah_financial_district",
    "path_id": 110437600,
    "title": "en|search|ok",
@@ -17926,8 +17974,8 @@
    }
   },
   {
-   "path": "route/p_kafd_king_abdullah_financial_district/p_national_museum",
-   "path_id": 138022731,
+   "path": "route/western/p_dr_sulaiman_al_habib_hospital",
+   "path_id": 138067311,
    "title": "ar|search|ok",
    "event": true,
    "count": 1,
@@ -17939,16 +17987,6 @@
    "path": "gmaps/p_riyadh_gallery_mall/-",
    "path_id": 138010151,
    "title": "ar",
-   "event": true,
-   "count": 1,
-   "daily": {
-    "2026-12-21": 1
-   }
-  },
-  {
-   "path": "route/p_kafd_king_abdullah_financial_district/p_riyadh_gallery_mall",
-   "path_id": 138003210,
-   "title": "ar|link|ok",
    "event": true,
    "count": 1,
    "daily": {
@@ -19536,16 +19574,6 @@
    }
   },
   {
-   "path": "station/western/from",
-   "path_id": 122024965,
-   "title": "ar|name",
-   "event": true,
-   "count": 1,
-   "daily": {
-    "2026-11-14": 1
-   }
-  },
-  {
    "path": "/districts/al-safa",
    "path_id": 121513847,
    "title": "Nearest Metro Station to Al Safa, Riyadh: Jarir District (in the district)",
@@ -20400,16 +20428,6 @@
    "path_id": 117070764,
    "title": "PIF Tower Metro Station: KAFD (Blue/Yellow/Purple lines), 11 min walk",
    "event": false,
-   "count": 1,
-   "daily": {
-    "2026-10-31": 1
-   }
-  },
-  {
-   "path": "geo/far/western",
-   "path_id": 117032651,
-   "title": "ar",
-   "event": true,
    "count": 1,
    "daily": {
     "2026-10-31": 1
@@ -26588,9 +26606,9 @@
  ],
  "summary": {
   "_about": "visits = page loads only (events excluded; GoatCounter's own total adds them). visitor_days = visit/new + visit/return, one per browser per day, counted since the visit events exist; only the map page sends them, so people who opened just a station or district page are not in it. events_total = actions inside the map.",
-  "visits": 3288,
-  "events_total": 2121,
-  "goatcounter_total_with_events": 5409,
+  "visits": 3295,
+  "events_total": 2130,
+  "goatcounter_total_with_events": 5425,
   "page_loads_by_day": {
    "2026-10-02": 2,
    "2026-10-03": 9,
@@ -26672,7 +26690,7 @@
    "2026-12-18": 20,
    "2026-12-19": 14,
    "2026-12-20": 29,
-   "2026-12-21": 4
+   "2026-12-21": 11
   },
   "visitor_days_by_day": {
    "2026-10-08": 96,
@@ -26748,11 +26766,11 @@
    "2026-12-18": 4,
    "2026-12-19": 3,
    "2026-12-20": 14,
-   "2026-12-21": 1
+   "2026-12-21": 2
   },
-  "visitor_days": 862,
+  "visitor_days": 863,
   "return_rate": 0.166,
-  "routes": 566,
+  "routes": 569,
   "routes_not_found": 0,
   "routes_per_visit": 0.17,
   "routes_per_visitor_day": 0.63,
@@ -26764,7 +26782,7 @@
    "card": 2,
    "whatsapp": 5
   },
-  "failed_search_rate": 0.073,
+  "failed_search_rate": 0.072,
   "failed_searches": [
    {
     "name": "baba sweet",
@@ -26887,11 +26905,11 @@
    "denied": 24,
    "fail": 10,
    "ok": 56,
-   "far": 11,
+   "far": 12,
    "outside": 3
   },
   "visitors_new_return": {
-   "new": 719,
+   "new": 720,
    "return": 143
   },
   "top_routes": [
@@ -27061,7 +27079,7 @@
    },
    {
     "name": "chatgpt.com",
-    "count": 18
+    "count": 20
    },
    {
     "name": "Yahoo",
@@ -27286,6 +27304,10 @@
     "count": 2
    },
    {
+    "name": "riyadhmetro.fyi/ar/routes/kafd-to-riyadh-gallery-mall",
+    "count": 2
+   },
+   {
     "name": "www.bing.com",
     "count": 1
    },
@@ -27323,10 +27345,6 @@
    },
    {
     "name": "riyadhmetro.fyi/ar/destinations/al-yamamah-university",
-    "count": 1
-   },
-   {
-    "name": "riyadhmetro.fyi/ar/districts/al-falah",
     "count": 1
    }
   ],
@@ -27754,6 +27772,16 @@
     "count": 2
    }
   ],
+  "/districts/al-yasmeen": [
+   {
+    "name": "Google",
+    "count": 10
+   },
+   {
+    "name": "chatgpt.com",
+    "count": 2
+   }
+  ],
   "/ar/districts/al-sahafah": [
    {
     "name": "Google",
@@ -27850,16 +27878,6 @@
    {
     "name": "riyadhmetro.fyi/ar/timings",
     "count": 2
-   }
-  ],
-  "/districts/al-yasmeen": [
-   {
-    "name": "Google",
-    "count": 10
-   },
-   {
-    "name": "chatgpt.com",
-    "count": 1
    }
   ],
   "/ar/districts/al-muhammadiyah": [
@@ -28643,7 +28661,7 @@
   "chatgpt.com": [
    {
     "path": "/",
-    "count": 18
+    "count": 20
    },
    {
     "path": "/map",
@@ -28738,6 +28756,10 @@
     "count": 3
    },
    {
+    "path": "/districts/al-yasmeen",
+    "count": 2
+   },
+   {
     "path": "/ar/districts/al-saadah",
     "count": 2
    },
@@ -28771,10 +28793,6 @@
    },
    {
     "path": "/ar/districts/al-rawdah",
-    "count": 1
-   },
-   {
-    "path": "/districts/al-yasmeen",
     "count": 1
    },
    {
@@ -29232,6 +29250,12 @@
     "count": 2
    }
   ],
+  "riyadhmetro.fyi/ar/routes/kafd-to-riyadh-gallery-mall": [
+   {
+    "path": "/ar.html",
+    "count": 2
+   }
+  ],
   "www.petalsearch.com": [
    {
     "path": "/ar.html",
@@ -29279,12 +29303,6 @@
    }
   ],
   "riyadhmetro.fyi/ar/destinations/al-yamamah-university": [
-   {
-    "path": "/ar.html",
-    "count": 1
-   }
-  ],
-  "riyadhmetro.fyi/ar/districts/al-falah": [
    {
     "path": "/ar.html",
     "count": 1
@@ -29442,7 +29460,7 @@
  "toprefs": [
   {
    "name": "",
-   "count": 2426,
+   "count": 2432,
    "ref_scheme": "o"
   },
   {
@@ -29454,7 +29472,7 @@
   {
    "id": "chatgpt.com",
    "name": "chatgpt.com",
-   "count": 494,
+   "count": 497,
    "ref_scheme": "c"
   },
   {
@@ -29466,7 +29484,7 @@
   {
    "id": "www.bing.com",
    "name": "www.bing.com",
-   "count": 180,
+   "count": 182,
    "ref_scheme": "h"
   },
   {
@@ -29527,6 +29545,12 @@
    "id": "search-dra.dt.dbankcloud.com",
    "name": "search-dra.dt.dbankcloud.com",
    "count": 14,
+   "ref_scheme": "h"
+  },
+  {
+   "id": "riyadhmetro.fyi/ar/routes/kafd-to-riyadh-gallery-mall",
+   "name": "riyadhmetro.fyi/ar/routes/kafd-to-riyadh-gallery-mall",
+   "count": 12,
    "ref_scheme": "h"
   },
   {
@@ -29604,12 +29628,6 @@
   {
    "id": "riyadhmetro.fyi/destinations/lulu-hypermarket-murabba",
    "name": "riyadhmetro.fyi/destinations/lulu-hypermarket-murabba",
-   "count": 7,
-   "ref_scheme": "h"
-  },
-  {
-   "id": "riyadhmetro.fyi/ar/routes/kafd-to-riyadh-gallery-mall",
-   "name": "riyadhmetro.fyi/ar/routes/kafd-to-riyadh-gallery-mall",
    "count": 7,
    "ref_scheme": "h"
   },
@@ -29744,17 +29762,17 @@
   {
    "id": "eng",
    "name": "English",
-   "count": 3715
+   "count": 3716
   },
   {
    "id": "ara",
    "name": "Arabic",
-   "count": 1526
+   "count": 1540
   },
   {
    "id": "(unknown)",
    "name": "(unknown)",
-   "count": 59
+   "count": 60
   },
   {
    "id": "rus",
@@ -29831,7 +29849,7 @@
   {
    "id": "SA",
    "name": "Saudi Arabia",
-   "count": 4510
+   "count": 4525
   },
   {
    "id": "US",
@@ -29846,7 +29864,7 @@
   {
    "id": "GB",
    "name": "United Kingdom",
-   "count": 107
+   "count": 108
   },
   {
    "id": "NL",
@@ -30083,7 +30101,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 4194
+   "count": 4203
   },
   {
    "id": "tablet",
@@ -30093,7 +30111,7 @@
   {
    "id": "desktop",
    "name": "",
-   "count": 974
+   "count": 981
   },
   {
    "id": "desktophd",
@@ -30110,12 +30128,12 @@
   {
    "id": "Chrome",
    "name": "Chrome",
-   "count": 2986
+   "count": 2993
   },
   {
    "id": "Safari",
    "name": "Safari",
-   "count": 2266
+   "count": 2275
   },
   {
    "name": "",
@@ -30131,7 +30149,7 @@
   {
    "id": "iOS",
    "name": "iOS",
-   "count": 2289
+   "count": 2298
   },
   {
    "id": "Android",
@@ -30141,7 +30159,7 @@
   {
    "id": "Windows",
    "name": "Windows",
-   "count": 877
+   "count": 884
   },
   {
    "id": "macOS",
