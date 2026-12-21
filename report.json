@@ -1,33 +1,41 @@
 {
  "host": "riyadhmetro.fyi",
- "generated": "2026-12-20",
+ "generated": "2026-12-21",
  "gsc_period": [
-  "2026-11-22",
-  "2026-12-20"
+  "2026-11-23",
+  "2026-12-21"
  ],
- "index_checked": "2026-12-20T06:26:15Z",
+ "index_checked": "2026-12-21T07:18:52Z",
  "low_ctr_queries": [
   {
    "query": "metro map riyadh",
-   "impressions": 21,
+   "impressions": 22,
    "clicks": 0,
    "position": 1,
    "page": "/map/",
-   "lost_clicks": 5.88
+   "lost_clicks": 6.16
   },
   {
-   "query": "riyadh metro map",
-   "impressions": 57,
+   "query": "riyadh metro map pdf",
+   "impressions": 11,
    "clicks": 0,
-   "position": 5.5,
-   "page": "/map/",
-   "lost_clicks": 2.85
+   "position": 1,
+   "page": "/",
+   "lost_clicks": 3.08
   },
   {
    "query": "map",
    "impressions": 7,
    "clicks": 0,
    "position": 1,
+   "page": "/map/",
+   "lost_clicks": 1.96
+  },
+  {
+   "query": "metro riyadh map",
+   "impressions": 28,
+   "clicks": 0,
+   "position": 4.2,
    "page": "/map/",
    "lost_clicks": 1.96
   },
@@ -40,23 +48,31 @@
    "lost_clicks": 1.96
   },
   {
-   "query": "metro riyadh map",
-   "impressions": 27,
+   "query": "riyadh metro map",
+   "impressions": 54,
    "clicks": 0,
-   "position": 4.3,
+   "position": 5.7,
    "page": "/map/",
-   "lost_clicks": 1.89
+   "lost_clicks": 1.62
   },
   {
-   "query": "blue line",
-   "impressions": 3,
+   "query": "riyadh metro station map",
+   "impressions": 5,
    "clicks": 0,
    "position": 1,
-   "page": "/map/",
-   "lost_clicks": 0.84
+   "page": "/stations/",
+   "lost_clicks": 1.4
   },
   {
    "query": "riyadh metro maps",
+   "impressions": 4,
+   "clicks": 0,
+   "position": 1,
+   "page": "/map/",
+   "lost_clicks": 1.12
+  },
+  {
+   "query": "blue line",
    "impressions": 3,
    "clicks": 0,
    "position": 1,
@@ -80,53 +96,55 @@
    "lost_clicks": 0.84
   },
   {
-   "query": "riyadh metro map pdf",
-   "impressions": 10,
+   "query": "clear picture",
+   "impressions": 3,
    "clicks": 0,
-   "position": 7.5,
-   "page": "/",
-   "lost_clicks": 0.3
+   "position": 1.7,
+   "page": "/map/",
+   "lost_clicks": 0.45
+  },
+  {
+   "query": "محطة استاد الملك فهد",
+   "impressions": 5,
+   "clicks": 0,
+   "position": 7,
+   "page": "/ar/stations/king-fahad-stadium/",
+   "lost_clicks": 0.15
   },
   {
    "query": "riyadh metro route map",
-   "impressions": 10,
+   "impressions": 9,
    "clicks": 0,
-   "position": 17.4,
+   "position": 19.2,
    "page": "/",
-   "lost_clicks": 0.1
+   "lost_clicks": 0.09
   },
   {
-   "query": "riyadh metro station map",
-   "impressions": 7,
+   "query": "metro map",
+   "impressions": 6,
    "clicks": 0,
-   "position": 13.3,
-   "page": "/",
-   "lost_clicks": 0.07
+   "position": 17,
+   "page": "/map/",
+   "lost_clicks": 0.06
   }
  ],
  "near_page_one": [
   {
    "query": "riyadh metro route map",
-   "impressions": 10,
-   "position": 17.4,
+   "impressions": 9,
+   "position": 19.2,
    "page": "/"
   },
   {
    "query": "خريطة المترو",
-   "impressions": 9,
-   "position": 11.9,
+   "impressions": 8,
+   "position": 13.2,
    "page": "/ar/map/"
   },
   {
-   "query": "riyadh metro station map",
-   "impressions": 7,
-   "position": 13.3,
-   "page": "/"
-  },
-  {
    "query": "metro map",
-   "impressions": 5,
-   "position": 20.2,
+   "impressions": 6,
+   "position": 17,
    "page": "/map/"
   },
   {
@@ -134,6 +152,12 @@
    "impressions": 4,
    "position": 13.8,
    "page": "/districts/al-rawdah/"
+  },
+  {
+   "query": "riyadh metro line 7 map",
+   "impressions": 4,
+   "position": 20,
+   "page": "/map/"
   },
   {
    "query": "saudi metro map",
@@ -174,18 +198,8 @@
   },
   {
    "page": "/ar/map/",
-   "impressions": 39,
-   "position": 3.1
-  },
-  {
-   "page": "/lines/yellow-line/",
-   "impressions": 33,
-   "position": 1.6
-  },
-  {
-   "page": "/lines/orange-line/",
-   "impressions": 26,
-   "position": 8.5
+   "impressions": 35,
+   "position": 3.2
   },
   {
    "page": "/ar/districts/west-oraija/",
@@ -198,34 +212,34 @@
    "position": 5.6
   },
   {
+   "page": "/ar/districts/al-shohda/",
+   "impressions": 16,
+   "position": 3.3
+  },
+  {
    "page": "/districts/al-rawdah/",
    "impressions": 15,
    "position": 5.8
   },
   {
-   "page": "/ar/destinations/haraj-bin-qasim/",
-   "impressions": 14,
-   "position": 6.7
-  },
-  {
-   "page": "/ar/districts/al-shohda/",
-   "impressions": 14,
-   "position": 3.6
-  },
-  {
    "page": "/ar/districts/east-umm-al-hamam/",
-   "impressions": 13,
-   "position": 5.2
+   "impressions": 14,
+   "position": 5.1
   },
   {
    "page": "/destinations/al-othaim-mall/",
+   "impressions": 14,
+   "position": 26.7
+  },
+  {
+   "page": "/ar/destinations/haraj-bin-qasim/",
    "impressions": 13,
-   "position": 28.2
+   "position": 6.2
   },
   {
    "page": "/ar/districts/al-khalidiyah/",
-   "impressions": 12,
-   "position": 7.4
+   "impressions": 13,
+   "position": 7.2
   },
   {
    "page": "/ar/districts/al-taawun/",
@@ -233,14 +247,24 @@
    "position": 2.5
   },
   {
-   "page": "/ar/lines/",
+   "page": "/ar/stations/king-fahad-stadium/",
    "impressions": 11,
-   "position": 2.5
+   "position": 7.5
+  },
+  {
+   "page": "/lines/red-line/",
+   "impressions": 11,
+   "position": 2.7
   },
   {
    "page": "/ar/destinations/taibah-markets/",
    "impressions": 10,
    "position": 9.7
+  },
+  {
+   "page": "/ar/districts/al-zahrah/",
+   "impressions": 10,
+   "position": 3.9
   }
  ],
  "index_by_type": {
@@ -351,20 +375,22 @@
   }
  },
  "request_today": [
-  "https://riyadhmetro.fyi/ar/districts/al-sinaiyah/"
+  "https://riyadhmetro.fyi/destinations/al-fouta-garden/",
+  "https://riyadhmetro.fyi/ar/districts/king-abdullah/",
+  "https://riyadhmetro.fyi/ar/districts/olaishah/"
  ],
  "languages": {
   "en": {
-   "impressions": 467,
+   "impressions": 483,
    "clicks": 1
   },
   "ar": {
-   "impressions": 116,
-   "clicks": 3
+   "impressions": 117,
+   "clicks": 4
   }
  },
  "suggested_history": {
-  "https://riyadhmetro.fyi/destinations/al-fouta-garden/": "2026-12-07",
+  "https://riyadhmetro.fyi/destinations/al-fouta-garden/": "2026-12-21",
   "https://riyadhmetro.fyi/ar/stations/ad-douh/": "2026-11-28",
   "https://riyadhmetro.fyi/stations/khurais-road/": "2026-12-13",
   "https://riyadhmetro.fyi/stations/king-fahad-district-2/": "2026-11-29",
@@ -380,8 +406,8 @@
   "https://riyadhmetro.fyi/ar/districts/al-marqab/": "2026-12-18",
   "https://riyadhmetro.fyi/ar/districts/al-salam/": "2026-12-19",
   "https://riyadhmetro.fyi/ar/districts/al-sinaiyah/": "2026-12-20",
-  "https://riyadhmetro.fyi/ar/districts/king-abdullah/": "2026-12-07",
-  "https://riyadhmetro.fyi/ar/districts/olaishah/": "2026-12-07",
+  "https://riyadhmetro.fyi/ar/districts/king-abdullah/": "2026-12-21",
+  "https://riyadhmetro.fyi/ar/districts/olaishah/": "2026-12-21",
   "https://riyadhmetro.fyi/ar/districts/al-wizarat/": "2026-12-10",
   "https://riyadhmetro.fyi/ar/districts/al-wusayta/": "2026-12-10",
   "https://riyadhmetro.fyi/ar/districts/ar-rabie/": "2026-12-16",
