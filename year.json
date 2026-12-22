@@ -1,12 +1,12 @@
 {
  "site": "https://riyadhmetro.goatcounter.com",
- "generated": "2026-12-22T17:16:01Z",
+ "generated": "2026-12-22T22:28:56Z",
  "start": "2025-12-22",
  "end": "2026-12-23",
  "total": {
-  "total": 5481,
+  "total": 5482,
   "total_events": 2146,
-  "total_utc": 5481,
+  "total_utc": 5482,
   "stats": [
    {
     "day": "2025-12-22",
@@ -10369,7 +10369,7 @@
      1
     ],
     "daily": 13,
-    "monthly": 686
+    "monthly": 687
    },
    {
     "day": "2026-12-02",
@@ -10972,7 +10972,7 @@
      1
     ],
     "daily": 51,
-    "weekly": 82
+    "weekly": 83
    },
    {
     "day": "2026-12-22",
@@ -11009,7 +11009,7 @@
     "hourly": [
      0,
      0,
-     0,
+     1,
      0,
      0,
      0,
@@ -11032,7 +11032,7 @@
      0,
      0
     ],
-    "daily": 0
+    "daily": 1
    }
   ]
  },
@@ -13947,6 +13947,19 @@
    }
   },
   {
+   "path": "/destinations/prince-sultan-military-medical-city",
+   "path_id": 124211728,
+   "title": "Prince Sultan Military Medical City Metro Station: Officers Club, 11 min walk",
+   "event": false,
+   "count": 4,
+   "daily": {
+    "2026-11-19": 1,
+    "2026-11-27": 1,
+    "2026-12-16": 1,
+    "2026-12-23": 1
+   }
+  },
+  {
    "path": "/ar/stations/al-wurud",
    "path_id": 124097220,
    "title": "محطة الورود، مترو الرياض: المسار الأحمر (رقم 30)",
@@ -14703,18 +14716,6 @@
     "2026-11-22": 1,
     "2026-12-05": 1,
     "2026-12-20": 1
-   }
-  },
-  {
-   "path": "/destinations/prince-sultan-military-medical-city",
-   "path_id": 124211728,
-   "title": "Prince Sultan Military Medical City Metro Station: Officers Club, 11 min walk",
-   "event": false,
-   "count": 3,
-   "daily": {
-    "2026-11-19": 1,
-    "2026-11-27": 1,
-    "2026-12-16": 1
    }
   },
   {
@@ -26697,9 +26698,9 @@
  ],
  "summary": {
   "_about": "visits = page loads only (events excluded; GoatCounter's own total adds them). visitor_days = visit/new + visit/return, one per browser per day, counted since the visit events exist; only the map page sends them, so people who opened just a station or district page are not in it. events_total = actions inside the map.",
-  "visits": 3335,
+  "visits": 3336,
   "events_total": 2146,
-  "goatcounter_total_with_events": 5481,
+  "goatcounter_total_with_events": 5482,
   "page_loads_by_day": {
    "2026-10-02": 2,
    "2026-10-03": 9,
@@ -26782,7 +26783,8 @@
    "2026-12-19": 14,
    "2026-12-20": 29,
    "2026-12-21": 31,
-   "2026-12-22": 20
+   "2026-12-22": 20,
+   "2026-12-23": 1
   },
   "visitor_days_by_day": {
    "2026-10-08": 96,
@@ -29561,7 +29563,7 @@
  "toprefs": [
   {
    "name": "",
-   "count": 2464,
+   "count": 2465,
    "ref_scheme": "o"
   },
   {
@@ -29873,7 +29875,7 @@
   {
    "id": "(unknown)",
    "name": "(unknown)",
-   "count": 65
+   "count": 66
   },
   {
    "id": "rus",
@@ -29965,7 +29967,7 @@
   {
    "id": "GB",
    "name": "United Kingdom",
-   "count": 113
+   "count": 114
   },
   {
    "id": "NL",
@@ -30202,7 +30204,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 4248
+   "count": 4249
   },
   {
    "id": "tablet",
@@ -30229,7 +30231,7 @@
   {
    "id": "Chrome",
    "name": "Chrome",
-   "count": 3024
+   "count": 3025
   },
   {
    "id": "Safari",
@@ -30255,7 +30257,7 @@
   {
    "id": "Android",
    "name": "Android",
-   "count": 1982
+   "count": 1983
   },
   {
    "id": "Windows",

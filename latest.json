@@ -1,12 +1,12 @@
 {
  "site": "https://riyadhmetro.goatcounter.com",
- "generated": "2026-12-22T17:14:55Z",
+ "generated": "2026-12-22T22:27:27Z",
  "start": "2026-11-22",
  "end": "2026-12-23",
  "total": {
-  "total": 988,
+  "total": 989,
   "total_events": 261,
-  "total_utc": 986,
+  "total_utc": 987,
   "stats": [
    {
     "day": "2026-11-22",
@@ -310,7 +310,7 @@
      1
     ],
     "daily": 13,
-    "monthly": 686
+    "monthly": 687
    },
    {
     "day": "2026-12-02",
@@ -883,7 +883,7 @@
      1
     ],
     "daily": 51,
-    "weekly": 133
+    "weekly": 134
    },
    {
     "day": "2026-12-21",
@@ -950,7 +950,7 @@
     "hourly": [
      0,
      0,
-     0,
+     1,
      0,
      0,
      0,
@@ -973,7 +973,7 @@
      0,
      0
     ],
-    "daily": 0
+    "daily": 1
    }
   ]
  },
@@ -1562,6 +1562,18 @@
    "daily": {
     "2026-12-02": 1,
     "2026-12-14": 2
+   }
+  },
+  {
+   "path": "/destinations/prince-sultan-military-medical-city",
+   "path_id": 124211728,
+   "title": "Prince Sultan Military Medical City Metro Station: Officers Club, 11 min walk",
+   "event": false,
+   "count": 3,
+   "daily": {
+    "2026-11-27": 1,
+    "2026-12-16": 1,
+    "2026-12-23": 1
    }
   },
   {
@@ -2208,17 +2220,6 @@
    "daily": {
     "2026-12-05": 1,
     "2026-12-20": 1
-   }
-  },
-  {
-   "path": "/destinations/prince-sultan-military-medical-city",
-   "path_id": 124211728,
-   "title": "Prince Sultan Military Medical City Metro Station: Officers Club, 11 min walk",
-   "event": false,
-   "count": 2,
-   "daily": {
-    "2026-11-27": 1,
-    "2026-12-16": 1
    }
   },
   {
@@ -5557,9 +5558,9 @@
  ],
  "summary": {
   "_about": "visits = page loads only (events excluded; GoatCounter's own total adds them). visitor_days = visit/new + visit/return, one per browser per day, counted since the visit events exist; only the map page sends them, so people who opened just a station or district page are not in it. events_total = actions inside the map.",
-  "visits": 727,
+  "visits": 728,
   "events_total": 261,
-  "goatcounter_total_with_events": 988,
+  "goatcounter_total_with_events": 989,
   "page_loads_by_day": {
    "2026-11-22": 19,
    "2026-11-23": 13,
@@ -5591,7 +5592,8 @@
    "2026-12-19": 14,
    "2026-12-20": 29,
    "2026-12-21": 31,
-   "2026-12-22": 20
+   "2026-12-22": 20,
+   "2026-12-23": 1
   },
   "visitor_days_by_day": {
    "2026-11-22": 3,
@@ -6346,6 +6348,16 @@
     "count": 1
    }
   ],
+  "/destinations/prince-sultan-military-medical-city": [
+   {
+    "name": "Google",
+    "count": 2
+   },
+   {
+    "name": "(direct or unknown)",
+    "count": 1
+   }
+  ],
   "/ar/stations/al-wurud": [
    {
     "name": "(direct or unknown)",
@@ -6575,12 +6587,6 @@
     "name": "chatgpt.com",
     "count": 3
    }
-  ],
-  "/ar/districts": [
-   {
-    "name": "www.bing.com",
-    "count": 3
-   }
   ]
  },
  "ref_pages": {
@@ -6683,6 +6689,10 @@
    },
    {
     "path": "/ar/destinations/prince-faisal-bin-fahd-stadium",
+    "count": 1
+   },
+   {
+    "path": "/destinations/prince-sultan-military-medical-city",
     "count": 1
    },
    {
@@ -6904,10 +6914,6 @@
     "count": 3
    },
    {
-    "path": "/ar/districts",
-    "count": 3
-   },
-   {
     "path": "/destinations/al-awwal-park",
     "count": 2
    },
@@ -7019,6 +7025,10 @@
    },
    {
     "path": "/ar/districts/al-uraija",
+    "count": 2
+   },
+   {
+    "path": "/destinations/prince-sultan-military-medical-city",
     "count": 2
    },
    {
@@ -7328,7 +7338,7 @@
  "toprefs": [
   {
    "name": "",
-   "count": 442,
+   "count": 443,
    "ref_scheme": "o"
   },
   {
@@ -7640,7 +7650,7 @@
   {
    "id": "(unknown)",
    "name": "(unknown)",
-   "count": 34
+   "count": 35
   },
   {
    "id": "rus",
@@ -7677,7 +7687,7 @@
   {
    "id": "GB",
    "name": "United Kingdom",
-   "count": 41
+   "count": 42
   },
   {
    "id": "US",
@@ -7864,7 +7874,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 619
+   "count": 620
   },
   {
    "id": "tablet",
@@ -7891,7 +7901,7 @@
   {
    "id": "Chrome",
    "name": "Chrome",
-   "count": 645
+   "count": 646
   },
   {
    "id": "Safari",
@@ -7917,7 +7927,7 @@
   {
    "id": "Android",
    "name": "Android",
-   "count": 313
+   "count": 314
   },
   {
    "id": "Windows",
