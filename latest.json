@@ -1,12 +1,12 @@
 {
  "site": "https://riyadhmetro.goatcounter.com",
- "generated": "2026-12-22T09:33:47Z",
+ "generated": "2026-12-22T17:14:55Z",
  "start": "2026-11-22",
  "end": "2026-12-23",
  "total": {
-  "total": 976,
-  "total_events": 260,
-  "total_utc": 974,
+  "total": 988,
+  "total_events": 261,
+  "total_utc": 986,
   "stats": [
    {
     "day": "2026-11-22",
@@ -310,7 +310,7 @@
      1
     ],
     "daily": 13,
-    "monthly": 674
+    "monthly": 686
    },
    {
     "day": "2026-12-02",
@@ -883,7 +883,7 @@
      1
     ],
     "daily": 51,
-    "weekly": 121
+    "weekly": 133
    },
    {
     "day": "2026-12-21",
@@ -932,18 +932,18 @@
      1,
      0,
      1,
+     1,
      0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
+     1,
+     3,
+     1,
+     2,
+     3,
+     1,
      0,
      0
     ],
-    "daily": 19
+    "daily": 31
    },
    {
     "day": "2026-12-23",
@@ -1061,7 +1061,7 @@
    "path_id": 110710457,
    "title": "Riyadh Metro Map 2026: All Lines and Stations (Image and Interactive)",
    "event": false,
-   "count": 38,
+   "count": 40,
    "daily": {
     "2026-11-23": 1,
     "2026-11-24": 2,
@@ -1082,7 +1082,8 @@
     "2026-12-15": 1,
     "2026-12-17": 3,
     "2026-12-20": 1,
-    "2026-12-21": 1
+    "2026-12-21": 1,
+    "2026-12-22": 2
    }
   },
   {
@@ -1090,7 +1091,7 @@
    "path_id": 110708664,
    "title": "en",
    "event": true,
-   "count": 33,
+   "count": 34,
    "daily": {
     "2026-11-22": 1,
     "2026-11-23": 2,
@@ -1111,7 +1112,7 @@
     "2026-12-18": 1,
     "2026-12-20": 4,
     "2026-12-21": 2,
-    "2026-12-22": 1
+    "2026-12-22": 2
    }
   },
   {
@@ -1119,7 +1120,7 @@
    "path_id": 110284017,
    "title": "خريطة مترو الرياض ومخطط الرحلات: المسارات الستة",
    "event": false,
-   "count": 27,
+   "count": 28,
    "daily": {
     "2026-11-22": 1,
     "2026-11-24": 1,
@@ -1137,7 +1138,7 @@
     "2026-12-19": 1,
     "2026-12-20": 4,
     "2026-12-21": 4,
-    "2026-12-22": 2
+    "2026-12-22": 3
    }
   },
   {
@@ -1761,6 +1762,18 @@
    }
   },
   {
+   "path": "/ar/lines/red-line",
+   "path_id": 112486392,
+   "title": "المسار الأحمر مترو الرياض (المسار 2): المحطات والخريطة والمواعيد",
+   "event": false,
+   "count": 3,
+   "daily": {
+    "2026-12-07": 1,
+    "2026-12-19": 1,
+    "2026-12-22": 1
+   }
+  },
+  {
    "path": "/ar/destinations/al-maigliah-market",
    "path_id": 112354112,
    "title": "محطة مترو سوق المعيقلية: محطة مجمع المحاكم، 9 دقائق سيراً",
@@ -2176,6 +2189,17 @@
    }
   },
   {
+   "path": "/stations/al-murooj",
+   "path_id": 125003096,
+   "title": "Al Murooj Metro Station, Riyadh: Blue Line, No. 4",
+   "event": false,
+   "count": 2,
+   "daily": {
+    "2026-11-22": 1,
+    "2026-12-22": 1
+   }
+  },
+  {
    "path": "/ar/districts/al-jarradiyah",
    "path_id": 124888071,
    "title": "أقرب محطة مترو لحي الجرادية في الرياض: محطة الجرادية (داخل الحي)",
@@ -2261,6 +2285,17 @@
    "daily": {
     "2026-11-25": 1,
     "2026-11-28": 1
+   }
+  },
+  {
+   "path": "/lines/purple-line",
+   "path_id": 117667511,
+   "title": "Riyadh Metro Purple Line (Line 6): Stations, Map and Hours",
+   "event": false,
+   "count": 2,
+   "daily": {
+    "2026-11-25": 1,
+    "2026-12-22": 1
    }
   },
   {
@@ -2429,17 +2464,6 @@
    "count": 2,
    "daily": {
     "2026-12-07": 2
-   }
-  },
-  {
-   "path": "/ar/lines/red-line",
-   "path_id": 112486392,
-   "title": "المسار الأحمر مترو الرياض (المسار 2): المحطات والخريطة والمواعيد",
-   "event": false,
-   "count": 2,
-   "daily": {
-    "2026-12-07": 1,
-    "2026-12-19": 1
    }
   },
   {
@@ -2660,6 +2684,17 @@
    }
   },
   {
+   "path": "/destinations/riyadh-gallery-mall",
+   "path_id": 110311601,
+   "title": "Riyadh Gallery Mall by Metro: Nearest Station, Walk and Route",
+   "event": false,
+   "count": 2,
+   "daily": {
+    "2026-12-03": 1,
+    "2026-12-22": 1
+   }
+  },
+  {
    "path": "place/p_national_museum/to",
    "path_id": 110181107,
    "title": "en|name",
@@ -2667,6 +2702,16 @@
    "count": 2,
    "daily": {
     "2026-12-21": 2
+   }
+  },
+  {
+   "path": "/ar/lines/purple-line",
+   "path_id": 138453885,
+   "title": "المسار البنفسجي مترو الرياض (المسار 6): المحطات والخريطة والمواعيد",
+   "event": false,
+   "count": 1,
+   "daily": {
+    "2026-12-22": 1
    }
   },
   {
@@ -4060,16 +4105,6 @@
    }
   },
   {
-   "path": "/stations/al-murooj",
-   "path_id": 125003096,
-   "title": "Al Murooj Metro Station, Riyadh: Blue Line, No. 4",
-   "event": false,
-   "count": 1,
-   "daily": {
-    "2026-11-22": 1
-   }
-  },
-  {
    "path": "/ar/stations/king-fahad-district",
    "path_id": 124513837,
    "title": "محطة حي الملك فهد، مترو الرياض: المسار الأزرق (رقم 5)",
@@ -4287,16 +4322,6 @@
    "count": 1,
    "daily": {
     "2026-11-28": 1
-   }
-  },
-  {
-   "path": "/lines/purple-line",
-   "path_id": 117667511,
-   "title": "Riyadh Metro Purple Line (Line 6): Stations, Map and Hours",
-   "event": false,
-   "count": 1,
-   "daily": {
-    "2026-11-25": 1
    }
   },
   {
@@ -4640,6 +4665,16 @@
    }
   },
   {
+   "path": "/destinations/via-riyadh",
+   "path_id": 114708692,
+   "title": "Via Riyadh Metro Station: King Saud University (Red Line)",
+   "event": false,
+   "count": 1,
+   "daily": {
+    "2026-12-22": 1
+   }
+  },
+  {
    "path": "/ar/districts/al-jazeerah",
    "path_id": 114696212,
    "title": "أقرب محطة مترو لحي الجزيرة في الرياض: محطة جامع الراجحي (داخل الحي)",
@@ -4647,6 +4682,16 @@
    "count": 1,
    "daily": {
     "2026-12-05": 1
+   }
+  },
+  {
+   "path": "/ar/districts/al-nakheel",
+   "path_id": 114640641,
+   "title": "أقرب محطة مترو لحي النخيل في الرياض: محطة المروج، 3.2 كم",
+   "event": false,
+   "count": 1,
+   "daily": {
+    "2026-12-22": 1
    }
   },
   {
@@ -4697,6 +4742,16 @@
    "count": 1,
    "daily": {
     "2026-11-29": 1
+   }
+  },
+  {
+   "path": "/ar/districts/ghobairah",
+   "path_id": 114329905,
+   "title": "أقرب محطة مترو لحي غبيرة في الرياض: محطة سكيرينة (داخل الحي)",
+   "event": false,
+   "count": 1,
+   "daily": {
+    "2026-12-22": 1
    }
   },
   {
@@ -5450,16 +5505,6 @@
    }
   },
   {
-   "path": "/destinations/riyadh-gallery-mall",
-   "path_id": 110311601,
-   "title": "Riyadh Gallery Mall by Metro: Nearest Station, Walk and Route",
-   "event": false,
-   "count": 1,
-   "daily": {
-    "2026-12-03": 1
-   }
-  },
-  {
    "path": "route/p_king_khalid_airport_terminals_1_2/p_diriyah",
    "path_id": 110284022,
    "title": "ar|link|ok",
@@ -5512,9 +5557,9 @@
  ],
  "summary": {
   "_about": "visits = page loads only (events excluded; GoatCounter's own total adds them). visitor_days = visit/new + visit/return, one per browser per day, counted since the visit events exist; only the map page sends them, so people who opened just a station or district page are not in it. events_total = actions inside the map.",
-  "visits": 716,
-  "events_total": 260,
-  "goatcounter_total_with_events": 976,
+  "visits": 727,
+  "events_total": 261,
+  "goatcounter_total_with_events": 988,
   "page_loads_by_day": {
    "2026-11-22": 19,
    "2026-11-23": 13,
@@ -5546,7 +5591,7 @@
    "2026-12-19": 14,
    "2026-12-20": 29,
    "2026-12-21": 31,
-   "2026-12-22": 9
+   "2026-12-22": 20
   },
   "visitor_days_by_day": {
    "2026-11-22": 3,
@@ -5579,10 +5624,10 @@
    "2026-12-19": 3,
    "2026-12-20": 14,
    "2026-12-21": 6,
-   "2026-12-22": 4
+   "2026-12-22": 5
   },
-  "visitor_days": 128,
-  "return_rate": 0.258,
+  "visitor_days": 129,
+  "return_rate": 0.264,
   "routes": 71,
   "routes_not_found": 0,
   "routes_per_visit": 0.1,
@@ -5611,7 +5656,7 @@
   },
   "visitors_new_return": {
    "new": 95,
-   "return": 33
+   "return": 34
   },
   "top_routes": [
    {
@@ -5830,11 +5875,11 @@
   "/map": [
    {
     "name": "www.bing.com",
-    "count": 17
+    "count": 18
    },
    {
     "name": "Google",
-    "count": 5
+    "count": 6
    },
    {
     "name": "chatgpt.com",
@@ -5868,7 +5913,7 @@
   "/ar.html": [
    {
     "name": "(direct or unknown)",
-    "count": 11
+    "count": 12
    },
    {
     "name": "riyadhmetro.fyi/ar/nearest-station",
@@ -6463,6 +6508,20 @@
     "count": 1
    }
   ],
+  "/ar/lines/red-line": [
+   {
+    "name": "(direct or unknown)",
+    "count": 1
+   },
+   {
+    "name": "www.bing.com",
+    "count": 1
+   },
+   {
+    "name": "chatgpt.com",
+    "count": 1
+   }
+  ],
   "/ar/destinations/al-maigliah-market": [
    {
     "name": "(direct or unknown)",
@@ -6522,16 +6581,6 @@
     "name": "www.bing.com",
     "count": 3
    }
-  ],
-  "/ar/districts/al-manar": [
-   {
-    "name": "(direct or unknown)",
-    "count": 2
-   },
-   {
-    "name": "www.tiktok.com",
-    "count": 1
-   }
   ]
  },
  "ref_pages": {
@@ -6542,7 +6591,7 @@
    },
    {
     "path": "/ar.html",
-    "count": 11
+    "count": 12
    },
    {
     "path": "/destinations/diriyah",
@@ -6578,10 +6627,6 @@
    },
    {
     "path": "/districts",
-    "count": 2
-   },
-   {
-    "path": "/ar/districts/al-manar",
     "count": 2
    },
    {
@@ -6666,6 +6711,10 @@
    },
    {
     "path": "/destinations/al-nakheel-mall",
+    "count": 1
+   },
+   {
+    "path": "/ar/lines/red-line",
     "count": 1
    },
    {
@@ -6805,6 +6854,10 @@
    {
     "path": "/ar/districts/al-nuzha",
     "count": 1
+   },
+   {
+    "path": "/ar/lines/red-line",
+    "count": 1
    }
   ],
   "riyadhmetro.fyi/map": [
@@ -6820,7 +6873,7 @@
   "www.bing.com": [
    {
     "path": "/map",
-    "count": 17
+    "count": 18
    },
    {
     "path": "/",
@@ -6923,6 +6976,10 @@
     "count": 1
    },
    {
+    "path": "/ar/lines/red-line",
+    "count": 1
+   },
+   {
     "path": "/districts/al-ezdihar",
     "count": 1
    },
@@ -6946,7 +7003,7 @@
   "Google": [
    {
     "path": "/map",
-    "count": 5
+    "count": 6
    },
    {
     "path": "/ar/districts/al-yamamah",
@@ -7253,10 +7310,6 @@
    {
     "path": "/ar/stations/al-wurud",
     "count": 1
-   },
-   {
-    "path": "/ar/districts/al-manar",
-    "count": 1
    }
   ],
   "riyadhmetro.fyi/ar/districts/al-yasmeen": [
@@ -7275,25 +7328,25 @@
  "toprefs": [
   {
    "name": "",
-   "count": 434,
+   "count": 442,
    "ref_scheme": "o"
   },
   {
    "id": "chatgpt.com",
    "name": "chatgpt.com",
-   "count": 179,
+   "count": 180,
    "ref_scheme": "c"
   },
   {
    "id": "www.bing.com",
    "name": "www.bing.com",
-   "count": 117,
+   "count": 118,
    "ref_scheme": "h"
   },
   {
    "id": "Google",
    "name": "Google",
-   "count": 69,
+   "count": 70,
    "ref_scheme": "g"
   },
   {
@@ -7577,17 +7630,17 @@
   {
    "id": "eng",
    "name": "English",
-   "count": 618
+   "count": 625
   },
   {
    "id": "ara",
    "name": "Arabic",
-   "count": 306
+   "count": 310
   },
   {
    "id": "(unknown)",
    "name": "(unknown)",
-   "count": 33
+   "count": 34
   },
   {
    "id": "rus",
@@ -7619,12 +7672,12 @@
   {
    "id": "SA",
    "name": "Saudi Arabia",
-   "count": 779
+   "count": 790
   },
   {
    "id": "GB",
    "name": "United Kingdom",
-   "count": 40
+   "count": 41
   },
   {
    "id": "US",
@@ -7811,7 +7864,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 608
+   "count": 619
   },
   {
    "id": "tablet",
@@ -7821,7 +7874,7 @@
   {
    "id": "desktop",
    "name": "",
-   "count": 324
+   "count": 325
   },
   {
    "id": "desktophd",
@@ -7838,12 +7891,12 @@
   {
    "id": "Chrome",
    "name": "Chrome",
-   "count": 640
+   "count": 645
   },
   {
    "id": "Safari",
    "name": "Safari",
-   "count": 282
+   "count": 289
   },
   {
    "name": "",
@@ -7859,17 +7912,17 @@
   {
    "id": "iOS",
    "name": "iOS",
-   "count": 318
-  },
-  {
-   "id": "Windows",
-   "name": "Windows",
-   "count": 311
+   "count": 325
   },
   {
    "id": "Android",
    "name": "Android",
-   "count": 309
+   "count": 313
+  },
+  {
+   "id": "Windows",
+   "name": "Windows",
+   "count": 312
   },
   {
    "id": "Linux",
