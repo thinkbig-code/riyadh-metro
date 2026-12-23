@@ -1,11 +1,11 @@
 {
  "host": "riyadhmetro.fyi",
- "generated": "2026-12-22",
+ "generated": "2026-12-23",
  "gsc_period": [
-  "2026-11-24",
-  "2026-12-22"
+  "2026-11-25",
+  "2026-12-23"
  ],
- "index_checked": "2026-12-22T07:35:39Z",
+ "index_checked": "2026-12-23T07:20:35Z",
  "low_ctr_queries": [
   {
    "query": "metro map riyadh",
@@ -17,11 +17,11 @@
   },
   {
    "query": "metro riyadh map",
-   "impressions": 38,
+   "impressions": 45,
    "clicks": 0,
-   "position": 3.3,
-   "page": "/map/",
-   "lost_clicks": 3.8
+   "position": 3.0,
+   "page": "/",
+   "lost_clicks": 4.5
   },
   {
    "query": "riyadh metro map pdf",
@@ -30,6 +30,14 @@
    "position": 1,
    "page": "/",
    "lost_clicks": 3.08
+  },
+  {
+   "query": "riyadh metro map",
+   "impressions": 69,
+   "clicks": 0,
+   "position": 7.3,
+   "page": "/map/",
+   "lost_clicks": 2.07
   },
   {
    "query": "map",
@@ -48,22 +56,6 @@
    "lost_clicks": 1.96
   },
   {
-   "query": "riyadh metro map",
-   "impressions": 61,
-   "clicks": 0,
-   "position": 8.2,
-   "page": "/map/",
-   "lost_clicks": 1.83
-  },
-  {
-   "query": "riyadh metro station map",
-   "impressions": 5,
-   "clicks": 0,
-   "position": 1,
-   "page": "/stations/",
-   "lost_clicks": 1.4
-  },
-  {
    "query": "riyadh metro maps",
    "impressions": 4,
    "clicks": 0,
@@ -72,7 +64,31 @@
    "lost_clicks": 1.12
   },
   {
+   "query": "riyadh metro station map",
+   "impressions": 4,
+   "clicks": 0,
+   "position": 1,
+   "page": "/stations/",
+   "lost_clicks": 1.12
+  },
+  {
    "query": "blue line",
+   "impressions": 3,
+   "clicks": 0,
+   "position": 1,
+   "page": "/map/",
+   "lost_clicks": 0.84
+  },
+  {
+   "query": "map riyadh metro",
+   "impressions": 3,
+   "clicks": 0,
+   "position": 1,
+   "page": "/",
+   "lost_clicks": 0.84
+  },
+  {
+   "query": "saudi metro map",
    "impressions": 3,
    "clicks": 0,
    "position": 1,
@@ -85,14 +101,6 @@
    "clicks": 0,
    "position": 1,
    "page": "/ar/map/",
-   "lost_clicks": 0.84
-  },
-  {
-   "query": "خط المترو الازرق",
-   "impressions": 3,
-   "clicks": 0,
-   "position": 1,
-   "page": "/ar/lines/",
    "lost_clicks": 0.84
   },
   {
@@ -136,22 +144,16 @@
    "page": "/"
   },
   {
-   "query": "خريطة المترو",
-   "impressions": 8,
-   "position": 13.2,
-   "page": "/ar/map/"
-  },
-  {
    "query": "metro map",
    "impressions": 7,
    "position": 14.9,
    "page": "/map/"
   },
   {
-   "query": "rawdah traffic department",
-   "impressions": 4,
-   "position": 13.8,
-   "page": "/districts/al-rawdah/"
+   "query": "خريطة المترو",
+   "impressions": 6,
+   "position": 17.3,
+   "page": "/ar/map/"
   },
   {
    "query": "riyadh metro line 7 map",
@@ -160,16 +162,16 @@
    "page": "/map/"
   },
   {
-   "query": "saudi metro map",
-   "impressions": 4,
-   "position": 20.5,
-   "page": "/map/"
-  },
-  {
    "query": "abu dhabi square",
    "impressions": 3,
    "position": 12,
    "page": "/stations/abu-dhabi-square/"
+  },
+  {
+   "query": "rawdah traffic department",
+   "impressions": 3,
+   "position": 13.7,
+   "page": "/districts/al-rawdah/"
   },
   {
    "query": "yes",
@@ -198,18 +200,18 @@
   },
   {
    "page": "/ar/map/",
-   "impressions": 35,
-   "position": 3.2
-  },
-  {
-   "page": "/ar/districts/west-oraija/",
-   "impressions": 18,
-   "position": 8
+   "impressions": 33,
+   "position": 3.4
   },
   {
    "page": "/lines/blue-line/",
-   "impressions": 18,
-   "position": 5.3
+   "impressions": 21,
+   "position": 4.7
+  },
+  {
+   "page": "/ar/districts/al-khalidiyah/",
+   "impressions": 17,
+   "position": 6.8
   },
   {
    "page": "/ar/districts/al-shohda/",
@@ -217,14 +219,19 @@
    "position": 3.2
   },
   {
-   "page": "/destinations/al-othaim-mall/",
-   "impressions": 15,
-   "position": 25.3
+   "page": "/lines/red-line/",
+   "impressions": 17,
+   "position": 3.4
   },
   {
-   "page": "/lines/red-line/",
-   "impressions": 14,
-   "position": 3.6
+   "page": "/ar/districts/west-oraija/",
+   "impressions": 16,
+   "position": 8.7
+  },
+  {
+   "page": "/destinations/al-othaim-mall/",
+   "impressions": 16,
+   "position": 24.1
   },
   {
    "page": "/ar/destinations/haraj-bin-qasim/",
@@ -232,19 +239,14 @@
    "position": 6.2
   },
   {
-   "page": "/ar/districts/al-khalidiyah/",
-   "impressions": 13,
-   "position": 7.2
-  },
-  {
    "page": "/ar/districts/east-umm-al-hamam/",
    "impressions": 13,
    "position": 5.3
   },
   {
-   "page": "/districts/al-rawdah/",
+   "page": "/destinations/smc-hospital/",
    "impressions": 12,
-   "position": 6.9
+   "position": 12.8
   },
   {
    "page": "/ar/districts/al-taawun/",
@@ -252,19 +254,19 @@
    "position": 2.5
   },
   {
-   "page": "/ar/stations/king-fahad-stadium/",
+   "page": "/districts/al-rawdah/",
    "impressions": 11,
-   "position": 7.5
+   "position": 6.3
   },
   {
-   "page": "/destinations/king-abdullah-park/",
-   "impressions": 11,
-   "position": 18.7
+   "page": "/ar/destinations/taibah-markets/",
+   "impressions": 10,
+   "position": 9.7
   },
   {
-   "page": "/destinations/smc-hospital/",
-   "impressions": 11,
-   "position": 12.5
+   "page": "/ar/districts/ar-rabwah/",
+   "impressions": 10,
+   "position": 8.1
   }
  ],
  "index_by_type": {
@@ -374,16 +376,14 @@
    "not_checked": 0
   }
  },
- "request_today": [
-  "https://riyadhmetro.fyi/ar/stations/city-centre-ishbiliyah/"
- ],
+ "request_today": [],
  "languages": {
   "en": {
-   "impressions": 520,
+   "impressions": 558,
    "clicks": 1
   },
   "ar": {
-   "impressions": 119,
+   "impressions": 116,
    "clicks": 3
   }
  },

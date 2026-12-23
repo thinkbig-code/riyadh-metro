@@ -1,12 +1,12 @@
 {
  "site": "https://riyadhmetro.goatcounter.com",
- "generated": "2026-12-23T02:56:06Z",
+ "generated": "2026-12-23T07:17:49Z",
  "start": "2026-11-23",
  "end": "2026-12-24",
  "total": {
-  "total": 957,
-  "total_events": 246,
-  "total_utc": 957,
+  "total": 963,
+  "total_events": 247,
+  "total_utc": 963,
   "stats": [
    {
     "day": "2026-11-23",
@@ -280,7 +280,7 @@
      1
     ],
     "daily": 13,
-    "monthly": 690
+    "monthly": 696
    },
    {
     "day": "2026-12-02",
@@ -883,7 +883,7 @@
      1
     ],
     "daily": 51,
-    "weekly": 86
+    "weekly": 92
    },
    {
     "day": "2026-12-22",
@@ -925,10 +925,10 @@
      1,
      2,
      0,
+     3,
+     2,
      0,
-     0,
-     0,
-     0,
+     1,
      0,
      0,
      0,
@@ -943,7 +943,7 @@
      0,
      0
     ],
-    "daily": 4
+    "daily": 10
    },
    {
     "day": "2026-12-24",
@@ -983,7 +983,7 @@
    "path_id": 109278741,
    "title": "Interactive Riyadh Metro Map: all 6 lines",
    "event": false,
-   "count": 115,
+   "count": 116,
    "daily": {
     "2026-11-23": 4,
     "2026-11-24": 3,
@@ -1013,7 +1013,8 @@
     "2026-12-19": 2,
     "2026-12-20": 13,
     "2026-12-21": 6,
-    "2026-12-22": 3
+    "2026-12-22": 3,
+    "2026-12-23": 1
    }
   },
   {
@@ -1021,7 +1022,7 @@
    "path_id": 110432364,
    "title": "en",
    "event": true,
-   "count": 92,
+   "count": 93,
    "daily": {
     "2026-11-23": 2,
     "2026-11-24": 2,
@@ -1051,7 +1052,8 @@
     "2026-12-19": 3,
     "2026-12-20": 10,
     "2026-12-21": 4,
-    "2026-12-22": 3
+    "2026-12-22": 3,
+    "2026-12-23": 1
    }
   },
   {
@@ -1138,6 +1140,22 @@
    }
   },
   {
+   "path": "/ar/map",
+   "path_id": 110886300,
+   "title": "خريطة مترو الرياض 2026: جميع المسارات والمحطات (صورة وخريطة تفاعلية)",
+   "event": false,
+   "count": 8,
+   "daily": {
+    "2026-11-25": 2,
+    "2026-11-28": 1,
+    "2026-11-29": 1,
+    "2026-12-02": 1,
+    "2026-12-06": 1,
+    "2026-12-09": 1,
+    "2026-12-23": 1
+   }
+  },
+  {
    "path": "/lines/blue-line",
    "path_id": 111981325,
    "title": "Riyadh Metro Blue Line (Line 1): Stations, Map and Hours",
@@ -1152,18 +1170,16 @@
    }
   },
   {
-   "path": "/ar/map",
-   "path_id": 110886300,
-   "title": "خريطة مترو الرياض 2026: جميع المسارات والمحطات (صورة وخريطة تفاعلية)",
+   "path": "/destinations/pakistan-embassy",
+   "path_id": 111947827,
+   "title": "Pakistan Embassy Riyadh Metro Station: King Saud University (Red Line)",
    "event": false,
-   "count": 7,
+   "count": 6,
    "daily": {
-    "2026-11-25": 2,
-    "2026-11-28": 1,
+    "2026-11-24": 2,
+    "2026-11-26": 1,
     "2026-11-29": 1,
-    "2026-12-02": 1,
-    "2026-12-06": 1,
-    "2026-12-09": 1
+    "2026-12-23": 2
    }
   },
   {
@@ -1487,18 +1503,6 @@
     "2026-12-05": 2,
     "2026-12-14": 1,
     "2026-12-21": 1
-   }
-  },
-  {
-   "path": "/destinations/pakistan-embassy",
-   "path_id": 111947827,
-   "title": "Pakistan Embassy Riyadh Metro Station: King Saud University (Red Line)",
-   "event": false,
-   "count": 4,
-   "daily": {
-    "2026-11-24": 2,
-    "2026-11-26": 1,
-    "2026-11-29": 1
    }
   },
   {
@@ -2092,6 +2096,17 @@
    "daily": {
     "2026-11-28": 1,
     "2026-12-10": 1
+   }
+  },
+  {
+   "path": "/routes/riyadh-airport-to-diplomatic-quarter",
+   "path_id": 128332139,
+   "title": "Riyadh Airport to Diplomatic Quarter by metro: Time, Fare and Steps",
+   "event": false,
+   "count": 2,
+   "daily": {
+    "2026-11-27": 1,
+    "2026-12-23": 1
    }
   },
   {
@@ -3745,16 +3760,6 @@
    }
   },
   {
-   "path": "/routes/riyadh-airport-to-diplomatic-quarter",
-   "path_id": 128332139,
-   "title": "Riyadh Airport to Diplomatic Quarter by metro: Time, Fare and Steps",
-   "event": false,
-   "count": 1,
-   "daily": {
-    "2026-11-27": 1
-   }
-  },
-  {
    "path": "/stations/kacst",
    "path_id": 128317818,
    "title": "KACST Metro Station, Riyadh: Red Line, No. 28",
@@ -5387,9 +5392,9 @@
  ],
  "summary": {
   "_about": "visits = page loads only (events excluded; GoatCounter's own total adds them). visitor_days = visit/new + visit/return, one per browser per day, counted since the visit events exist; only the map page sends them, so people who opened just a station or district page are not in it. events_total = actions inside the map.",
-  "visits": 711,
-  "events_total": 246,
-  "goatcounter_total_with_events": 957,
+  "visits": 716,
+  "events_total": 247,
+  "goatcounter_total_with_events": 963,
   "page_loads_by_day": {
    "2026-11-23": 12,
    "2026-11-24": 25,
@@ -5421,7 +5426,7 @@
    "2026-12-20": 29,
    "2026-12-21": 31,
    "2026-12-22": 20,
-   "2026-12-23": 4
+   "2026-12-23": 9
   },
   "visitor_days_by_day": {
    "2026-11-23": 4,
@@ -5453,10 +5458,11 @@
    "2026-12-19": 3,
    "2026-12-20": 14,
    "2026-12-21": 6,
-   "2026-12-22": 5
+   "2026-12-22": 5,
+   "2026-12-23": 1
   },
-  "visitor_days": 125,
-  "return_rate": 0.264,
+  "visitor_days": 126,
+  "return_rate": 0.262,
   "routes": 65,
   "routes_not_found": 0,
   "routes_per_visit": 0.09,
@@ -5484,7 +5490,7 @@
    "ok": 3
   },
   "visitors_new_return": {
-   "new": 92,
+   "new": 93,
    "return": 33
   },
   "top_routes": [
@@ -5699,6 +5705,10 @@
    {
     "name": "riyadhmetro.fyi/routes/riyadh-airport-to-diriyah",
     "count": 1
+   },
+   {
+    "name": "riyadhmetro.fyi/destinations/pakistan-embassy",
+    "count": 1
    }
   ],
   "/map": [
@@ -5789,6 +5799,28 @@
     "count": 1
    }
   ],
+  "/ar/map": [
+   {
+    "name": "www.bing.com",
+    "count": 3
+   },
+   {
+    "name": "Google",
+    "count": 2
+   },
+   {
+    "name": "(direct or unknown)",
+    "count": 1
+   },
+   {
+    "name": "riyadhmetro.fyi/ar/stations",
+    "count": 1
+   },
+   {
+    "name": "riyadhmetro.fyi/ar/lines",
+    "count": 1
+   }
+  ],
   "/lines/blue-line": [
    {
     "name": "www.bing.com",
@@ -5807,26 +5839,18 @@
     "count": 1
    }
   ],
-  "/ar/map": [
-   {
-    "name": "www.bing.com",
-    "count": 3
-   },
+  "/destinations/pakistan-embassy": [
    {
     "name": "(direct or unknown)",
-    "count": 1
+    "count": 2
    },
    {
     "name": "Google",
-    "count": 1
+    "count": 2
    },
    {
-    "name": "riyadhmetro.fyi/ar/stations",
-    "count": 1
-   },
-   {
-    "name": "riyadhmetro.fyi/ar/lines",
-    "count": 1
+    "name": "www.bing.com",
+    "count": 2
    }
   ],
   "/districts/al-olaya": [
@@ -6139,20 +6163,6 @@
     "count": 1
    }
   ],
-  "/destinations/pakistan-embassy": [
-   {
-    "name": "www.bing.com",
-    "count": 2
-   },
-   {
-    "name": "(direct or unknown)",
-    "count": 1
-   },
-   {
-    "name": "Google",
-    "count": 1
-   }
-  ],
   "/ar/destinations/riyadh-gallery-mall": [
    {
     "name": "(direct or unknown)",
@@ -6447,6 +6457,10 @@
     "count": 2
    },
    {
+    "path": "/destinations/pakistan-embassy",
+    "count": 2
+   },
+   {
     "path": "/stations",
     "count": 2
    },
@@ -6463,11 +6477,11 @@
     "count": 2
    },
    {
-    "path": "/lines/blue-line",
+    "path": "/ar/map",
     "count": 1
    },
    {
-    "path": "/ar/map",
+    "path": "/lines/blue-line",
     "count": 1
    },
    {
@@ -6512,10 +6526,6 @@
    },
    {
     "path": "/ar/districts/al-rawdah",
-    "count": 1
-   },
-   {
-    "path": "/destinations/pakistan-embassy",
     "count": 1
    },
    {
@@ -6745,6 +6755,10 @@
     "count": 3
    },
    {
+    "path": "/destinations/pakistan-embassy",
+    "count": 2
+   },
+   {
     "path": "/ar/nearest-station",
     "count": 2
    },
@@ -6758,10 +6772,6 @@
    },
    {
     "path": "/districts/east-umm-al-hamam",
-    "count": 2
-   },
-   {
-    "path": "/destinations/pakistan-embassy",
     "count": 2
    },
    {
@@ -6855,6 +6865,14 @@
     "count": 2
    },
    {
+    "path": "/ar/map",
+    "count": 2
+   },
+   {
+    "path": "/destinations/pakistan-embassy",
+    "count": 2
+   },
+   {
     "path": "/ar/districts/al-uraija",
     "count": 2
    },
@@ -6873,10 +6891,6 @@
    {
     "path": "/ar/lines/orange-line",
     "count": 2
-   },
-   {
-    "path": "/ar/map",
-    "count": 1
    },
    {
     "path": "/lines/orange-line",
@@ -6900,10 +6914,6 @@
    },
    {
     "path": "/ar/districts/al-rawdah",
-    "count": 1
-   },
-   {
-    "path": "/destinations/pakistan-embassy",
     "count": 1
    },
    {
@@ -6964,6 +6974,12 @@
    }
   ],
   "riyadhmetro.fyi/routes/riyadh-airport-to-diriyah": [
+   {
+    "path": "/",
+    "count": 1
+   }
+  ],
+  "riyadhmetro.fyi/destinations/pakistan-embassy": [
    {
     "path": "/",
     "count": 1
@@ -7085,6 +7101,12 @@
     "count": 1
    }
   ],
+  "riyadhmetro.fyi/ar/stations": [
+   {
+    "path": "/ar/map",
+    "count": 1
+   }
+  ],
   "riyadhmetro.fyi/stations/qasr-al-hokm": [
    {
     "path": "/lines/blue-line",
@@ -7094,12 +7116,6 @@
   "riyadhmetro.fyi/lines/yellow-line": [
    {
     "path": "/lines/blue-line",
-    "count": 1
-   }
-  ],
-  "riyadhmetro.fyi/ar/stations": [
-   {
-    "path": "/ar/map",
     "count": 1
    }
   ],
@@ -7161,13 +7177,13 @@
  "toprefs": [
   {
    "name": "",
-   "count": 428,
+   "count": 429,
    "ref_scheme": "o"
   },
   {
    "id": "chatgpt.com",
    "name": "chatgpt.com",
-   "count": 171,
+   "count": 172,
    "ref_scheme": "c"
   },
   {
@@ -7179,7 +7195,7 @@
   {
    "id": "Google",
    "name": "Google",
-   "count": 69,
+   "count": 71,
    "ref_scheme": "g"
   },
   {
@@ -7339,6 +7355,12 @@
    "ref_scheme": "h"
   },
   {
+   "id": "riyadhmetro.fyi/destinations/pakistan-embassy",
+   "name": "riyadhmetro.fyi/destinations/pakistan-embassy",
+   "count": 2,
+   "ref_scheme": "h"
+  },
+  {
    "id": "search.brave.com",
    "name": "search.brave.com",
    "count": 1,
@@ -7451,24 +7473,18 @@
    "name": "riyadhmetro.fyi/districts/al-nahdah",
    "count": 1,
    "ref_scheme": "h"
-  },
-  {
-   "id": "riyadhmetro.fyi/ar/districts/al-futah",
-   "name": "riyadhmetro.fyi/ar/districts/al-futah",
-   "count": 1,
-   "ref_scheme": "h"
   }
  ],
  "languages": [
   {
    "id": "eng",
    "name": "English",
-   "count": 599
+   "count": 603
   },
   {
    "id": "ara",
    "name": "Arabic",
-   "count": 304
+   "count": 306
   },
   {
    "id": "(unknown)",
@@ -7505,7 +7521,7 @@
   {
    "id": "SA",
    "name": "Saudi Arabia",
-   "count": 758
+   "count": 764
   },
   {
    "id": "GB",
@@ -7697,17 +7713,17 @@
   {
    "id": "phone",
    "name": "",
-   "count": 607
+   "count": 611
   },
   {
    "id": "tablet",
    "name": "",
-   "count": 26
+   "count": 27
   },
   {
    "id": "desktop",
    "name": "",
-   "count": 306
+   "count": 307
   },
   {
    "id": "desktophd",
@@ -7724,12 +7740,12 @@
   {
    "id": "Chrome",
    "name": "Chrome",
-   "count": 624
+   "count": 625
   },
   {
    "id": "Safari",
    "name": "Safari",
-   "count": 281
+   "count": 286
   },
   {
    "name": "",
@@ -7745,7 +7761,7 @@
   {
    "id": "iOS",
    "name": "iOS",
-   "count": 317
+   "count": 321
   },
   {
    "id": "Android",
@@ -7755,7 +7771,7 @@
   {
    "id": "Windows",
    "name": "Windows",
-   "count": 294
+   "count": 295
   },
   {
    "id": "Linux",
@@ -7765,7 +7781,7 @@
   {
    "id": "macOS",
    "name": "macOS",
-   "count": 4
+   "count": 5
   },
   {
    "name": "",

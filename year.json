@@ -1,12 +1,12 @@
 {
  "site": "https://riyadhmetro.goatcounter.com",
- "generated": "2026-12-23T02:57:26Z",
+ "generated": "2026-12-23T07:18:55Z",
  "start": "2025-12-23",
  "end": "2026-12-24",
  "total": {
-  "total": 5485,
-  "total_events": 2146,
-  "total_utc": 5485,
+  "total": 5491,
+  "total_events": 2147,
+  "total_utc": 5491,
   "stats": [
    {
     "day": "2025-12-23",
@@ -10339,7 +10339,7 @@
     ],
     "daily": 13,
     "weekly": 187,
-    "monthly": 690
+    "monthly": 696
    },
    {
     "day": "2026-12-02",
@@ -10972,7 +10972,7 @@
      0
     ],
     "daily": 31,
-    "weekly": 35
+    "weekly": 41
    },
    {
     "day": "2026-12-23",
@@ -10984,10 +10984,10 @@
      1,
      2,
      0,
+     3,
+     2,
      0,
-     0,
-     0,
-     0,
+     1,
      0,
      0,
      0,
@@ -11002,7 +11002,7 @@
      0,
      0
     ],
-    "daily": 4
+    "daily": 10
    },
    {
     "day": "2026-12-24",
@@ -11042,7 +11042,7 @@
    "path_id": 109278741,
    "title": "Interactive Riyadh Metro Map: all 6 lines",
    "event": false,
-   "count": 965,
+   "count": 966,
    "daily": {
     "2026-10-02": 2,
     "2026-10-03": 9,
@@ -11123,7 +11123,8 @@
     "2026-12-19": 2,
     "2026-12-20": 13,
     "2026-12-21": 6,
-    "2026-12-22": 3
+    "2026-12-22": 3,
+    "2026-12-23": 1
    }
   },
   {
@@ -11131,7 +11132,7 @@
    "path_id": 110432364,
    "title": "en",
    "event": true,
-   "count": 726,
+   "count": 727,
    "daily": {
     "2026-10-08": 96,
     "2026-10-09": 47,
@@ -11204,7 +11205,8 @@
     "2026-12-19": 3,
     "2026-12-20": 10,
     "2026-12-21": 4,
-    "2026-12-22": 3
+    "2026-12-22": 3,
+    "2026-12-23": 1
    }
   },
   {
@@ -11212,7 +11214,7 @@
    "path_id": 110886300,
    "title": "خريطة مترو الرياض 2026: جميع المسارات والمحطات (صورة وخريطة تفاعلية)",
    "event": false,
-   "count": 208,
+   "count": 209,
    "daily": {
     "2026-10-10": 2,
     "2026-10-11": 3,
@@ -11250,7 +11252,8 @@
     "2026-11-29": 1,
     "2026-12-02": 1,
     "2026-12-06": 1,
-    "2026-12-09": 1
+    "2026-12-09": 1,
+    "2026-12-23": 1
    }
   },
   {
@@ -11920,6 +11923,22 @@
    }
   },
   {
+   "path": "/destinations/pakistan-embassy",
+   "path_id": 111947827,
+   "title": "Pakistan Embassy Riyadh Metro Station: King Saud University (Red Line)",
+   "event": false,
+   "count": 14,
+   "daily": {
+    "2026-10-13": 1,
+    "2026-10-26": 4,
+    "2026-11-01": 3,
+    "2026-11-24": 2,
+    "2026-11-26": 1,
+    "2026-11-29": 1,
+    "2026-12-23": 2
+   }
+  },
+  {
    "path": "/ar/districts/al-yasmeen",
    "path_id": 112309648,
    "title": "أقرب محطة مترو لحي الياسمين في الرياض: محطة د. سليمان الحبيب، 2.1 كم",
@@ -12016,21 +12035,6 @@
     "2026-10-30": 1,
     "2026-11-16": 1,
     "2026-11-23": 1,
-    "2026-11-29": 1
-   }
-  },
-  {
-   "path": "/destinations/pakistan-embassy",
-   "path_id": 111947827,
-   "title": "Pakistan Embassy Riyadh Metro Station: King Saud University (Red Line)",
-   "event": false,
-   "count": 12,
-   "daily": {
-    "2026-10-13": 1,
-    "2026-10-26": 4,
-    "2026-11-01": 3,
-    "2026-11-24": 2,
-    "2026-11-26": 1,
     "2026-11-29": 1
    }
   },
@@ -16153,6 +16157,17 @@
    }
   },
   {
+   "path": "/routes/riyadh-airport-to-diplomatic-quarter",
+   "path_id": 128332139,
+   "title": "Riyadh Airport to Diplomatic Quarter by metro: Time, Fare and Steps",
+   "event": false,
+   "count": 2,
+   "daily": {
+    "2026-11-27": 1,
+    "2026-12-23": 1
+   }
+  },
+  {
    "path": "/routes/riyadh-airport-to-boulevard-city",
    "path_id": 128055464,
    "title": "Riyadh Airport to Boulevard City by metro: Time, Fare and Steps",
@@ -19151,16 +19166,6 @@
    "path": "/districts/thulaim",
    "path_id": 128348480,
    "title": "Nearest Metro Station to Thulaim, Riyadh: As Salhiyah, 0.6 km",
-   "event": false,
-   "count": 1,
-   "daily": {
-    "2026-11-27": 1
-   }
-  },
-  {
-   "path": "/routes/riyadh-airport-to-diplomatic-quarter",
-   "path_id": 128332139,
-   "title": "Riyadh Airport to Diplomatic Quarter by metro: Time, Fare and Steps",
    "event": false,
    "count": 1,
    "daily": {
@@ -26700,9 +26705,9 @@
  ],
  "summary": {
   "_about": "visits = page loads only (events excluded; GoatCounter's own total adds them). visitor_days = visit/new + visit/return, one per browser per day, counted since the visit events exist; only the map page sends them, so people who opened just a station or district page are not in it. events_total = actions inside the map.",
-  "visits": 3339,
-  "events_total": 2146,
-  "goatcounter_total_with_events": 5485,
+  "visits": 3344,
+  "events_total": 2147,
+  "goatcounter_total_with_events": 5491,
   "page_loads_by_day": {
    "2026-10-02": 2,
    "2026-10-03": 9,
@@ -26786,7 +26791,7 @@
    "2026-12-20": 29,
    "2026-12-21": 31,
    "2026-12-22": 20,
-   "2026-12-23": 4
+   "2026-12-23": 9
   },
   "visitor_days_by_day": {
    "2026-10-08": 96,
@@ -26863,9 +26868,10 @@
    "2026-12-19": 3,
    "2026-12-20": 14,
    "2026-12-21": 6,
-   "2026-12-22": 5
+   "2026-12-22": 5,
+   "2026-12-23": 1
   },
-  "visitor_days": 872,
+  "visitor_days": 873,
   "return_rate": 0.167,
   "routes": 573,
   "routes_not_found": 0,
@@ -27006,7 +27012,7 @@
    "outside": 3
   },
   "visitors_new_return": {
-   "new": 726,
+   "new": 727,
    "return": 146
   },
   "top_routes": [
@@ -27242,7 +27248,7 @@
   "/ar/map": [
    {
     "name": "Google",
-    "count": 146
+    "count": 147
    },
    {
     "name": "(direct or unknown)",
@@ -27809,6 +27815,20 @@
     "count": 3
    }
   ],
+  "/destinations/pakistan-embassy": [
+   {
+    "name": "Google",
+    "count": 8
+   },
+   {
+    "name": "(direct or unknown)",
+    "count": 4
+   },
+   {
+    "name": "www.bing.com",
+    "count": 2
+   }
+  ],
   "/ar/districts/al-yasmeen": [
    {
     "name": "chatgpt.com",
@@ -27871,20 +27891,6 @@
    {
     "name": "riyadhmetro.fyi/stations/airport-t1-2",
     "count": 1
-   }
-  ],
-  "/destinations/pakistan-embassy": [
-   {
-    "name": "Google",
-    "count": 7
-   },
-   {
-    "name": "(direct or unknown)",
-    "count": 3
-   },
-   {
-    "name": "www.bing.com",
-    "count": 2
    }
   ],
   "/districts/al-yasmeen": [
@@ -28393,6 +28399,10 @@
     "count": 4
    },
    {
+    "path": "/destinations/pakistan-embassy",
+    "count": 4
+   },
+   {
     "path": "/ar/districts/al-qadisiyah",
     "count": 3
    },
@@ -28414,10 +28424,6 @@
    },
    {
     "path": "/ar/districts/al-yasmeen",
-    "count": 3
-   },
-   {
-    "path": "/destinations/pakistan-embassy",
     "count": 3
    },
    {
@@ -28544,7 +28550,7 @@
   "Google": [
    {
     "path": "/ar/map",
-    "count": 146
+    "count": 147
    },
    {
     "path": "/map",
@@ -28607,6 +28613,10 @@
     "count": 8
    },
    {
+    "path": "/destinations/pakistan-embassy",
+    "count": 8
+   },
+   {
     "path": "/stations",
     "count": 8
    },
@@ -28636,10 +28646,6 @@
    },
    {
     "path": "/ar/destinations/taibah-markets",
-    "count": 7
-   },
-   {
-    "path": "/destinations/pakistan-embassy",
     "count": 7
    },
    {
@@ -29573,19 +29579,19 @@
  "toprefs": [
   {
    "name": "",
-   "count": 2467,
+   "count": 2468,
    "ref_scheme": "o"
   },
   {
    "id": "Google",
    "name": "Google",
-   "count": 1146,
+   "count": 1148,
    "ref_scheme": "g"
   },
   {
    "id": "chatgpt.com",
    "name": "chatgpt.com",
-   "count": 504,
+   "count": 505,
    "ref_scheme": "c"
   },
   {
@@ -29875,12 +29881,12 @@
   {
    "id": "eng",
    "name": "English",
-   "count": 3745
+   "count": 3749
   },
   {
    "id": "ara",
    "name": "Arabic",
-   "count": 1564
+   "count": 1566
   },
   {
    "id": "(unknown)",
@@ -29962,7 +29968,7 @@
   {
    "id": "SA",
    "name": "Saudi Arabia",
-   "count": 4577
+   "count": 4583
   },
   {
    "id": "US",
@@ -30214,17 +30220,17 @@
   {
    "id": "phone",
    "name": "",
-   "count": 4251
+   "count": 4255
   },
   {
    "id": "tablet",
    "name": "",
-   "count": 131
+   "count": 132
   },
   {
    "id": "desktop",
    "name": "",
-   "count": 993
+   "count": 994
   },
   {
    "id": "desktophd",
@@ -30241,12 +30247,12 @@
   {
    "id": "Chrome",
    "name": "Chrome",
-   "count": 3027
+   "count": 3028
   },
   {
    "id": "Safari",
    "name": "Safari",
-   "count": 2301
+   "count": 2306
   },
   {
    "name": "",
@@ -30262,7 +30268,7 @@
   {
    "id": "iOS",
    "name": "iOS",
-   "count": 2323
+   "count": 2327
   },
   {
    "id": "Android",
@@ -30272,12 +30278,12 @@
   {
    "id": "Windows",
    "name": "Windows",
-   "count": 894
+   "count": 895
   },
   {
    "id": "macOS",
    "name": "macOS",
-   "count": 165
+   "count": 166
   },
   {
    "id": "Linux",
