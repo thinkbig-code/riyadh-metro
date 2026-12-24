@@ -1,12 +1,12 @@
 {
  "site": "https://riyadhmetro.goatcounter.com",
- "generated": "2026-12-24T03:43:36Z",
+ "generated": "2026-12-24T07:29:35Z",
  "start": "2025-12-24",
  "end": "2026-12-25",
  "total": {
-  "total": 5524,
-  "total_events": 2158,
-  "total_utc": 5524,
+  "total": 5530,
+  "total_events": 2159,
+  "total_utc": 5530,
   "stats": [
    {
     "day": "2025-12-24",
@@ -10308,7 +10308,7 @@
      1
     ],
     "daily": 13,
-    "monthly": 729
+    "monthly": 735
    },
    {
     "day": "2026-12-02",
@@ -10972,7 +10972,7 @@
      2
     ],
     "daily": 34,
-    "weekly": 43
+    "weekly": 49
    },
    {
     "day": "2026-12-24",
@@ -10985,10 +10985,10 @@
      0,
      0,
      0,
-     0,
-     0,
-     0,
-     0,
+     2,
+     2,
+     1,
+     1,
      0,
      0,
      0,
@@ -11002,7 +11002,7 @@
      0,
      0
     ],
-    "daily": 9
+    "daily": 15
    },
    {
     "day": "2026-12-25",
@@ -11042,7 +11042,7 @@
    "path_id": 109278741,
    "title": "Interactive Riyadh Metro Map: all 6 lines",
    "event": false,
-   "count": 972,
+   "count": 973,
    "daily": {
     "2026-10-02": 2,
     "2026-10-03": 9,
@@ -11125,7 +11125,7 @@
     "2026-12-21": 6,
     "2026-12-22": 3,
     "2026-12-23": 5,
-    "2026-12-24": 2
+    "2026-12-24": 3
    }
   },
   {
@@ -11133,7 +11133,7 @@
    "path_id": 110432364,
    "title": "en",
    "event": true,
-   "count": 734,
+   "count": 735,
    "daily": {
     "2026-10-08": 96,
     "2026-10-09": 47,
@@ -11208,7 +11208,7 @@
     "2026-12-21": 4,
     "2026-12-22": 3,
     "2026-12-23": 6,
-    "2026-12-24": 2
+    "2026-12-24": 3
    }
   },
   {
@@ -12044,6 +12044,26 @@
    }
   },
   {
+   "path": "/districts/al-qadisiyah",
+   "path_id": 113291536,
+   "title": "Nearest Metro Station to Al Qadisiyah, Riyadh: King Fahad Stadium, 3.4 km",
+   "event": false,
+   "count": 12,
+   "daily": {
+    "2026-10-20": 1,
+    "2026-10-24": 2,
+    "2026-10-29": 1,
+    "2026-11-01": 1,
+    "2026-11-04": 1,
+    "2026-11-05": 1,
+    "2026-11-21": 1,
+    "2026-11-28": 1,
+    "2026-11-29": 1,
+    "2026-12-17": 1,
+    "2026-12-24": 1
+   }
+  },
+  {
    "path": "/districts/al-yasmeen",
    "path_id": 111876907,
    "title": "Nearest Metro Station to Al Yasmeen, Riyadh: Dr Sulaiman Al Habib, 2.1 km",
@@ -12151,25 +12171,6 @@
     "2026-11-01": 2,
     "2026-11-03": 1,
     "2026-12-13": 1
-   }
-  },
-  {
-   "path": "/districts/al-qadisiyah",
-   "path_id": 113291536,
-   "title": "Nearest Metro Station to Al Qadisiyah, Riyadh: King Fahad Stadium, 3.4 km",
-   "event": false,
-   "count": 11,
-   "daily": {
-    "2026-10-20": 1,
-    "2026-10-24": 2,
-    "2026-10-29": 1,
-    "2026-11-01": 1,
-    "2026-11-04": 1,
-    "2026-11-05": 1,
-    "2026-11-21": 1,
-    "2026-11-28": 1,
-    "2026-11-29": 1,
-    "2026-12-17": 1
    }
   },
   {
@@ -15299,6 +15300,18 @@
    }
   },
   {
+   "path": "/ar/stations/stc",
+   "path_id": 113281106,
+   "title": "محطة stc، مترو الرياض: المسار الأزرق والمسار الأحمر (رقم 7)",
+   "event": false,
+   "count": 3,
+   "daily": {
+    "2026-10-20": 1,
+    "2026-10-31": 1,
+    "2026-12-24": 1
+   }
+  },
+  {
    "path": "/ar/destinations/al-awwal-park",
    "path_id": 113270700,
    "title": "محطة مترو الأول بارك (ملعب النصر): محطة جامعة الملك سعود (المسار الأحمر)",
@@ -16727,6 +16740,17 @@
    }
   },
   {
+   "path": "/ar/districts/ar-rabie",
+   "path_id": 116840193,
+   "title": "أقرب محطة مترو لحي الربيع في الرياض: محطة الربيع، 1.0 كم",
+   "event": false,
+   "count": 2,
+   "daily": {
+    "2026-10-30": 1,
+    "2026-12-24": 1
+   }
+  },
+  {
    "path": "route/dhabab/p_al_batha",
    "path_id": 116703351,
    "title": "en|search|ok",
@@ -17128,17 +17152,6 @@
    "daily": {
     "2026-10-20": 1,
     "2026-11-27": 1
-   }
-  },
-  {
-   "path": "/ar/stations/stc",
-   "path_id": 113281106,
-   "title": "محطة stc، مترو الرياض: المسار الأزرق والمسار الأحمر (رقم 7)",
-   "event": false,
-   "count": 2,
-   "daily": {
-    "2026-10-20": 1,
-    "2026-10-31": 1
    }
   },
   {
@@ -18096,6 +18109,16 @@
    "daily": {
     "2026-10-07": 1,
     "2026-10-09": 1
+   }
+  },
+  {
+   "path": "/ar/stations/khalid-bin-alwaleed-road",
+   "path_id": 138911925,
+   "title": "محطة طريق خالد بن الوليد، مترو الرياض: المسار الأحمر (رقم 35)",
+   "event": false,
+   "count": 1,
+   "daily": {
+    "2026-12-24": 1
    }
   },
   {
@@ -20672,16 +20695,6 @@
    "path": "/ar/stations/al-urubah",
    "path_id": 116852083,
    "title": "محطة العروبة، مترو الرياض: المسار الأزرق (رقم 9)",
-   "event": false,
-   "count": 1,
-   "daily": {
-    "2026-10-30": 1
-   }
-  },
-  {
-   "path": "/ar/districts/ar-rabie",
-   "path_id": 116840193,
-   "title": "أقرب محطة مترو لحي الربيع في الرياض: محطة الربيع، 1.0 كم",
    "event": false,
    "count": 1,
    "daily": {
@@ -26761,9 +26774,9 @@
  ],
  "summary": {
   "_about": "visits = page loads only (events excluded; GoatCounter's own total adds them). visitor_days = visit/new + visit/return, one per browser per day, counted since the visit events exist; only the map page sends them, so people who opened just a station or district page are not in it. events_total = actions inside the map.",
-  "visits": 3366,
-  "events_total": 2158,
-  "goatcounter_total_with_events": 5524,
+  "visits": 3371,
+  "events_total": 2159,
+  "goatcounter_total_with_events": 5530,
   "page_loads_by_day": {
    "2026-10-02": 2,
    "2026-10-03": 9,
@@ -26848,7 +26861,7 @@
    "2026-12-21": 31,
    "2026-12-22": 20,
    "2026-12-23": 28,
-   "2026-12-24": 3
+   "2026-12-24": 8
   },
   "visitor_days_by_day": {
    "2026-10-08": 96,
@@ -26927,9 +26940,9 @@
    "2026-12-21": 6,
    "2026-12-22": 5,
    "2026-12-23": 6,
-   "2026-12-24": 2
+   "2026-12-24": 3
   },
-  "visitor_days": 880,
+  "visitor_days": 881,
   "return_rate": 0.166,
   "routes": 574,
   "routes_not_found": 0,
@@ -27070,7 +27083,7 @@
    "outside": 3
   },
   "visitors_new_return": {
-   "new": 734,
+   "new": 735,
    "return": 146
   },
   "top_routes": [
@@ -27224,7 +27237,7 @@
   "/": [
    {
     "name": "(direct or unknown)",
-    "count": 648
+    "count": 649
    },
    {
     "name": "tiktok_ad",
@@ -27955,6 +27968,16 @@
     "count": 1
    }
   ],
+  "/districts/al-qadisiyah": [
+   {
+    "name": "chatgpt.com",
+    "count": 9
+   },
+   {
+    "name": "Google",
+    "count": 3
+   }
+  ],
   "/districts/al-yasmeen": [
    {
     "name": "Google",
@@ -28033,16 +28056,6 @@
    {
     "name": "(direct or unknown)",
     "count": 1
-   }
-  ],
-  "/districts/al-qadisiyah": [
-   {
-    "name": "chatgpt.com",
-    "count": 8
-   },
-   {
-    "name": "Google",
-    "count": 3
    }
   ],
   "/ar/rules": [
@@ -28442,7 +28455,7 @@
   "(direct or unknown)": [
    {
     "path": "/",
-    "count": 648
+    "count": 649
    },
    {
     "path": "/ar/map",
@@ -28652,7 +28665,7 @@
    },
    {
     "path": "/districts/al-qadisiyah",
-    "count": 8
+    "count": 9
    },
    {
     "path": "/ar/destinations/prince-sultan-military-medical-city",
@@ -29679,7 +29692,7 @@
  "toprefs": [
   {
    "name": "",
-   "count": 2490,
+   "count": 2494,
    "ref_scheme": "o"
   },
   {
@@ -29691,7 +29704,7 @@
   {
    "id": "chatgpt.com",
    "name": "chatgpt.com",
-   "count": 509,
+   "count": 511,
    "ref_scheme": "c"
   },
   {
@@ -29981,12 +29994,12 @@
   {
    "id": "eng",
    "name": "English",
-   "count": 3771
+   "count": 3776
   },
   {
    "id": "ara",
    "name": "Arabic",
-   "count": 1572
+   "count": 1573
   },
   {
    "id": "(unknown)",
@@ -30068,7 +30081,7 @@
   {
    "id": "SA",
    "name": "Saudi Arabia",
-   "count": 4607
+   "count": 4613
   },
   {
    "id": "US",
@@ -30320,7 +30333,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 4278
+   "count": 4282
   },
   {
    "id": "tablet",
@@ -30330,7 +30343,7 @@
   {
    "id": "desktop",
    "name": "",
-   "count": 1002
+   "count": 1004
   },
   {
    "id": "desktophd",
@@ -30347,12 +30360,12 @@
   {
    "id": "Chrome",
    "name": "Chrome",
-   "count": 3049
+   "count": 3054
   },
   {
    "id": "Safari",
    "name": "Safari",
-   "count": 2318
+   "count": 2319
   },
   {
    "name": "",
@@ -30368,17 +30381,17 @@
   {
    "id": "iOS",
    "name": "iOS",
-   "count": 2339
+   "count": 2340
   },
   {
    "id": "Android",
    "name": "Android",
-   "count": 1997
+   "count": 2000
   },
   {
    "id": "Windows",
    "name": "Windows",
-   "count": 903
+   "count": 905
   },
   {
    "id": "macOS",

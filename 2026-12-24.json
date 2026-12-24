@@ -1,12 +1,12 @@
 {
  "site": "https://riyadhmetro.goatcounter.com",
- "generated": "2026-12-24T03:42:24Z",
+ "generated": "2026-12-24T07:28:18Z",
  "start": "2026-11-24",
  "end": "2026-12-25",
  "total": {
-  "total": 972,
-  "total_events": 246,
-  "total_utc": 971,
+  "total": 978,
+  "total_events": 247,
+  "total_utc": 977,
   "stats": [
    {
     "day": "2026-11-24",
@@ -250,7 +250,7 @@
     ],
     "daily": 13,
     "weekly": 187,
-    "monthly": 729
+    "monthly": 735
    },
    {
     "day": "2026-12-02",
@@ -883,7 +883,7 @@
      0
     ],
     "daily": 31,
-    "weekly": 74
+    "weekly": 80
    },
    {
     "day": "2026-12-23",
@@ -926,10 +926,10 @@
      0,
      0,
      0,
-     0,
-     0,
-     0,
-     0,
+     2,
+     2,
+     1,
+     1,
      0,
      0,
      0,
@@ -943,7 +943,7 @@
      0,
      0
     ],
-    "daily": 9
+    "daily": 15
    },
    {
     "day": "2026-12-25",
@@ -983,7 +983,7 @@
    "path_id": 109278741,
    "title": "Interactive Riyadh Metro Map: all 6 lines",
    "event": false,
-   "count": 118,
+   "count": 119,
    "daily": {
     "2026-11-24": 3,
     "2026-11-25": 3,
@@ -1014,7 +1014,7 @@
     "2026-12-21": 6,
     "2026-12-22": 3,
     "2026-12-23": 5,
-    "2026-12-24": 2
+    "2026-12-24": 3
    }
   },
   {
@@ -1022,7 +1022,7 @@
    "path_id": 110432364,
    "title": "en",
    "event": true,
-   "count": 98,
+   "count": 99,
    "daily": {
     "2026-11-24": 2,
     "2026-11-25": 2,
@@ -1053,7 +1053,7 @@
     "2026-12-21": 4,
     "2026-12-22": 3,
     "2026-12-23": 6,
-    "2026-12-24": 2
+    "2026-12-24": 3
    }
   },
   {
@@ -1496,6 +1496,19 @@
    }
   },
   {
+   "path": "/districts/al-qadisiyah",
+   "path_id": 113291536,
+   "title": "Nearest Metro Station to Al Qadisiyah, Riyadh: King Fahad Stadium, 3.4 km",
+   "event": false,
+   "count": 4,
+   "daily": {
+    "2026-11-28": 1,
+    "2026-11-29": 1,
+    "2026-12-17": 1,
+    "2026-12-24": 1
+   }
+  },
+  {
    "path": "/districts/east-umm-al-hamam",
    "path_id": 112535111,
    "title": "Nearest Metro Station to East Umm Al Hamam, Riyadh: Bank Albilad, 2.8 km",
@@ -1795,18 +1808,6 @@
     "2026-11-25": 1,
     "2026-12-03": 1,
     "2026-12-13": 1
-   }
-  },
-  {
-   "path": "/districts/al-qadisiyah",
-   "path_id": 113291536,
-   "title": "Nearest Metro Station to Al Qadisiyah, Riyadh: King Fahad Stadium, 3.4 km",
-   "event": false,
-   "count": 3,
-   "daily": {
-    "2026-11-28": 1,
-    "2026-11-29": 1,
-    "2026-12-17": 1
    }
   },
   {
@@ -2641,6 +2642,16 @@
    "count": 2,
    "daily": {
     "2026-12-21": 2
+   }
+  },
+  {
+   "path": "/ar/stations/khalid-bin-alwaleed-road",
+   "path_id": 138911925,
+   "title": "محطة طريق خالد بن الوليد، مترو الرياض: المسار الأحمر (رقم 35)",
+   "event": false,
+   "count": 1,
+   "daily": {
+    "2026-12-24": 1
    }
   },
   {
@@ -4274,6 +4285,16 @@
    }
   },
   {
+   "path": "/ar/districts/ar-rabie",
+   "path_id": 116840193,
+   "title": "أقرب محطة مترو لحي الربيع في الرياض: محطة الربيع، 1.0 كم",
+   "event": false,
+   "count": 1,
+   "daily": {
+    "2026-12-24": 1
+   }
+  },
+  {
    "path": "/stations/an-naseem",
    "path_id": 116780334,
    "title": "An Naseem Metro Station, Riyadh: Orange/Purple lines, No. 58",
@@ -4781,6 +4802,16 @@
    "count": 1,
    "daily": {
     "2026-11-27": 1
+   }
+  },
+  {
+   "path": "/ar/stations/stc",
+   "path_id": 113281106,
+   "title": "محطة stc، مترو الرياض: المسار الأزرق والمسار الأحمر (رقم 7)",
+   "event": false,
+   "count": 1,
+   "daily": {
+    "2026-12-24": 1
    }
   },
   {
@@ -5376,9 +5407,9 @@
  ],
  "summary": {
   "_about": "visits = page loads only (events excluded; GoatCounter's own total adds them). visitor_days = visit/new + visit/return, one per browser per day, counted since the visit events exist; only the map page sends them, so people who opened just a station or district page are not in it. events_total = actions inside the map.",
-  "visits": 726,
-  "events_total": 246,
-  "goatcounter_total_with_events": 972,
+  "visits": 731,
+  "events_total": 247,
+  "goatcounter_total_with_events": 978,
   "page_loads_by_day": {
    "2026-11-24": 25,
    "2026-11-25": 41,
@@ -5410,7 +5441,7 @@
    "2026-12-21": 31,
    "2026-12-22": 20,
    "2026-12-23": 28,
-   "2026-12-24": 3
+   "2026-12-24": 8
   },
   "visitor_days_by_day": {
    "2026-11-24": 2,
@@ -5443,13 +5474,13 @@
    "2026-12-21": 6,
    "2026-12-22": 5,
    "2026-12-23": 6,
-   "2026-12-24": 2
+   "2026-12-24": 3
   },
-  "visitor_days": 129,
-  "return_rate": 0.24,
+  "visitor_days": 130,
+  "return_rate": 0.238,
   "routes": 62,
   "routes_not_found": 0,
-  "routes_per_visit": 0.09,
+  "routes_per_visit": 0.08,
   "routes_per_visitor_day": 0.48,
   "share_rate": 0.065,
   "shares": {
@@ -5474,7 +5505,7 @@
    "ok": 3
   },
   "visitors_new_return": {
-   "new": 98,
+   "new": 99,
    "return": 31
   },
   "top_routes": [
@@ -5628,7 +5659,7 @@
   "/": [
    {
     "name": "(direct or unknown)",
-    "count": 77
+    "count": 78
    },
    {
     "name": "chatgpt.com",
@@ -6149,6 +6180,16 @@
     "count": 1
    }
   ],
+  "/districts/al-qadisiyah": [
+   {
+    "name": "chatgpt.com",
+    "count": 3
+   },
+   {
+    "name": "Google",
+    "count": 1
+   }
+  ],
   "/districts/east-umm-al-hamam": [
    {
     "name": "www.bing.com",
@@ -6377,16 +6418,6 @@
     "count": 1
    }
   ],
-  "/districts/al-qadisiyah": [
-   {
-    "name": "chatgpt.com",
-    "count": 2
-   },
-   {
-    "name": "Google",
-    "count": 1
-   }
-  ],
   "/ar/lines/red-line": [
    {
     "name": "(direct or unknown)",
@@ -6446,7 +6477,7 @@
   "(direct or unknown)": [
    {
     "path": "/",
-    "count": 77
+    "count": 78
    },
    {
     "path": "/ar.html",
@@ -6651,6 +6682,10 @@
     "count": 3
    },
    {
+    "path": "/districts/al-qadisiyah",
+    "count": 3
+   },
+   {
     "path": "/ar/districts/al-suwaidi",
     "count": 3
    },
@@ -6692,10 +6727,6 @@
    },
    {
     "path": "/ar/destinations/riyadh-railway-station",
-    "count": 2
-   },
-   {
-    "path": "/districts/al-qadisiyah",
     "count": 2
    },
    {
@@ -6945,15 +6976,15 @@
     "count": 1
    },
    {
+    "path": "/districts/al-qadisiyah",
+    "count": 1
+   },
+   {
     "path": "/districts/east-umm-al-hamam",
     "count": 1
    },
    {
     "path": "/ar/districts/al-rawdah",
-    "count": 1
-   },
-   {
-    "path": "/districts/al-qadisiyah",
     "count": 1
    },
    {
@@ -7227,13 +7258,13 @@
  "toprefs": [
   {
    "name": "",
-   "count": 433,
+   "count": 437,
    "ref_scheme": "o"
   },
   {
    "id": "chatgpt.com",
    "name": "chatgpt.com",
-   "count": 173,
+   "count": 175,
    "ref_scheme": "c"
   },
   {
@@ -7529,12 +7560,12 @@
   {
    "id": "eng",
    "name": "English",
-   "count": 607
+   "count": 612
   },
   {
    "id": "ara",
    "name": "Arabic",
-   "count": 306
+   "count": 307
   },
   {
    "id": "(unknown)",
@@ -7571,7 +7602,7 @@
   {
    "id": "SA",
    "name": "Saudi Arabia",
-   "count": 775
+   "count": 781
   },
   {
    "id": "GB",
@@ -7763,7 +7794,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 616
+   "count": 620
   },
   {
    "id": "tablet",
@@ -7773,7 +7804,7 @@
   {
    "id": "desktop",
    "name": "",
-   "count": 309
+   "count": 311
   },
   {
    "id": "desktophd",
@@ -7790,12 +7821,12 @@
   {
    "id": "Chrome",
    "name": "Chrome",
-   "count": 628
+   "count": 633
   },
   {
    "id": "Safari",
    "name": "Safari",
-   "count": 293
+   "count": 294
   },
   {
    "name": "",
@@ -7811,17 +7842,17 @@
   {
    "id": "iOS",
    "name": "iOS",
-   "count": 328
+   "count": 329
   },
   {
    "id": "Android",
    "name": "Android",
-   "count": 309
+   "count": 312
   },
   {
    "id": "Windows",
    "name": "Windows",
-   "count": 297
+   "count": 299
   },
   {
    "id": "Linux",
