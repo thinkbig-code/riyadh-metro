@@ -1,12 +1,12 @@
 {
  "site": "https://riyadhmetro.goatcounter.com",
- "generated": "2026-12-24T17:55:52Z",
+ "generated": "2026-12-24T23:15:17Z",
  "start": "2026-11-24",
  "end": "2026-12-25",
  "total": {
-  "total": 1000,
-  "total_events": 251,
-  "total_utc": 999,
+  "total": 1006,
+  "total_events": 252,
+  "total_utc": 1005,
   "stats": [
    {
     "day": "2026-11-24",
@@ -250,7 +250,7 @@
     ],
     "daily": 13,
     "weekly": 187,
-    "monthly": 757
+    "monthly": 763
    },
    {
     "day": "2026-12-02",
@@ -883,7 +883,7 @@
      0
     ],
     "daily": 31,
-    "weekly": 102
+    "weekly": 108
    },
    {
     "day": "2026-12-23",
@@ -941,14 +941,14 @@
      7,
      0,
      0,
-     0
+     3
     ],
-    "daily": 37
+    "daily": 40
    },
    {
     "day": "2026-12-25",
     "hourly": [
-     0,
+     3,
      0,
      0,
      0,
@@ -973,7 +973,7 @@
      0,
      0
     ],
-    "daily": 0
+    "daily": 3
    }
   ]
  },
@@ -983,7 +983,7 @@
    "path_id": 109278741,
    "title": "Interactive Riyadh Metro Map: all 6 lines",
    "event": false,
-   "count": 123,
+   "count": 124,
    "daily": {
     "2026-11-24": 3,
     "2026-11-25": 3,
@@ -1014,7 +1014,8 @@
     "2026-12-21": 6,
     "2026-12-22": 3,
     "2026-12-23": 5,
-    "2026-12-24": 7
+    "2026-12-24": 7,
+    "2026-12-25": 1
    }
   },
   {
@@ -1022,7 +1023,7 @@
    "path_id": 110432364,
    "title": "en",
    "event": true,
-   "count": 102,
+   "count": 103,
    "daily": {
     "2026-11-24": 2,
     "2026-11-25": 2,
@@ -1053,7 +1054,8 @@
     "2026-12-21": 4,
     "2026-12-22": 3,
     "2026-12-23": 6,
-    "2026-12-24": 6
+    "2026-12-24": 6,
+    "2026-12-25": 1
    }
   },
   {
@@ -1120,7 +1122,7 @@
    "path_id": 110284017,
    "title": "خريطة مترو الرياض ومخطط الرحلات: المسارات الستة",
    "event": false,
-   "count": 28,
+   "count": 29,
    "daily": {
     "2026-11-24": 1,
     "2026-11-25": 2,
@@ -1138,7 +1140,8 @@
     "2026-12-20": 4,
     "2026-12-21": 4,
     "2026-12-22": 3,
-    "2026-12-23": 1
+    "2026-12-23": 1,
+    "2026-12-24": 1
    }
   },
   {
@@ -1146,7 +1149,7 @@
    "path_id": 110886300,
    "title": "خريطة مترو الرياض 2026: جميع المسارات والمحطات (صورة وخريطة تفاعلية)",
    "event": false,
-   "count": 8,
+   "count": 9,
    "daily": {
     "2026-11-25": 2,
     "2026-11-28": 1,
@@ -1154,7 +1157,8 @@
     "2026-12-02": 1,
     "2026-12-06": 1,
     "2026-12-09": 1,
-    "2026-12-23": 1
+    "2026-12-23": 1,
+    "2026-12-24": 1
    }
   },
   {
@@ -1162,13 +1166,14 @@
    "path_id": 111981325,
    "title": "Riyadh Metro Blue Line (Line 1): Stations, Map and Hours",
    "event": false,
-   "count": 7,
+   "count": 8,
    "daily": {
     "2026-11-25": 1,
     "2026-12-05": 1,
     "2026-12-06": 1,
     "2026-12-15": 2,
-    "2026-12-21": 2
+    "2026-12-21": 2,
+    "2026-12-25": 1
    }
   },
   {
@@ -2217,6 +2222,17 @@
    "daily": {
     "2026-11-26": 1,
     "2026-12-10": 1
+   }
+  },
+  {
+   "path": "/ar/stations/al-margab",
+   "path_id": 126869081,
+   "title": "محطة المرقب، مترو الرياض: المسار البرتقالي (رقم 50)",
+   "event": false,
+   "count": 2,
+   "daily": {
+    "2026-11-25": 1,
+    "2026-12-24": 1
    }
   },
   {
@@ -3964,16 +3980,6 @@
    }
   },
   {
-   "path": "/ar/stations/al-margab",
-   "path_id": 126869081,
-   "title": "محطة المرقب، مترو الرياض: المسار البرتقالي (رقم 50)",
-   "event": false,
-   "count": 1,
-   "daily": {
-    "2026-11-25": 1
-   }
-  },
-  {
    "path": "/districts/al-muruj",
    "path_id": 126418131,
    "title": "Nearest Metro Station to Al Muruj, Riyadh: Al Murooj (in the district)",
@@ -5466,9 +5472,9 @@
  ],
  "summary": {
   "_about": "visits = page loads only (events excluded; GoatCounter's own total adds them). visitor_days = visit/new + visit/return, one per browser per day, counted since the visit events exist; only the map page sends them, so people who opened just a station or district page are not in it. events_total = actions inside the map.",
-  "visits": 749,
-  "events_total": 251,
-  "goatcounter_total_with_events": 1000,
+  "visits": 754,
+  "events_total": 252,
+  "goatcounter_total_with_events": 1006,
   "page_loads_by_day": {
    "2026-11-24": 25,
    "2026-11-25": 41,
@@ -5500,7 +5506,8 @@
    "2026-12-21": 31,
    "2026-12-22": 20,
    "2026-12-23": 28,
-   "2026-12-24": 26
+   "2026-12-24": 29,
+   "2026-12-25": 2
   },
   "visitor_days_by_day": {
    "2026-11-24": 2,
@@ -5533,10 +5540,11 @@
    "2026-12-21": 6,
    "2026-12-22": 5,
    "2026-12-23": 6,
-   "2026-12-24": 7
+   "2026-12-24": 7,
+   "2026-12-25": 1
   },
-  "visitor_days": 134,
-  "return_rate": 0.239,
+  "visitor_days": 135,
+  "return_rate": 0.237,
   "routes": 62,
   "routes_not_found": 0,
   "routes_per_visit": 0.08,
@@ -5564,7 +5572,7 @@
    "ok": 3
   },
   "visitors_new_return": {
-   "new": 102,
+   "new": 103,
    "return": 32
   },
   "top_routes": [
@@ -5722,7 +5730,7 @@
    },
    {
     "name": "chatgpt.com",
-    "count": 13
+    "count": 14
    },
    {
     "name": "riyadhmetro.fyi/map",
@@ -5875,6 +5883,10 @@
    {
     "name": "riyadhmetro.fyi/ar/districts/al-futah",
     "count": 1
+   },
+   {
+    "name": "riyadhmetro.fyi/ar/stations/al-margab",
+    "count": 1
    }
   ],
   "/ar/map": [
@@ -5897,6 +5909,10 @@
    {
     "name": "riyadhmetro.fyi/ar/lines",
     "count": 1
+   },
+   {
+    "name": "riyadhmetro.fyi/ar/stations/al-margab",
+    "count": 1
    }
   ],
   "/lines/blue-line": [
@@ -5906,7 +5922,7 @@
    },
    {
     "name": "(direct or unknown)",
-    "count": 1
+    "count": 2
    },
    {
     "name": "riyadhmetro.fyi/stations/qasr-al-hokm",
@@ -6563,6 +6579,10 @@
     "count": 4
    },
    {
+    "path": "/lines/blue-line",
+    "count": 2
+   },
+   {
     "path": "/destinations/pakistan-embassy",
     "count": 2
    },
@@ -6588,10 +6608,6 @@
    },
    {
     "path": "/ar/map",
-    "count": 1
-   },
-   {
-    "path": "/lines/blue-line",
     "count": 1
    },
    {
@@ -6698,7 +6714,7 @@
   "chatgpt.com": [
    {
     "path": "/",
-    "count": 13
+    "count": 14
    },
    {
     "path": "/map",
@@ -7253,6 +7269,16 @@
     "count": 1
    }
   ],
+  "riyadhmetro.fyi/ar/stations/al-margab": [
+   {
+    "path": "/ar.html",
+    "count": 1
+   },
+   {
+    "path": "/ar/map",
+    "count": 1
+   }
+  ],
   "riyadhmetro.fyi/ar/stations": [
    {
     "path": "/ar/map",
@@ -7333,13 +7359,13 @@
  "toprefs": [
   {
    "name": "",
-   "count": 451,
+   "count": 454,
    "ref_scheme": "o"
   },
   {
    "id": "chatgpt.com",
    "name": "chatgpt.com",
-   "count": 177,
+   "count": 178,
    "ref_scheme": "c"
   },
   {
@@ -7517,6 +7543,12 @@
    "ref_scheme": "h"
   },
   {
+   "id": "riyadhmetro.fyi/ar/stations/al-margab",
+   "name": "riyadhmetro.fyi/ar/stations/al-margab",
+   "count": 2,
+   "ref_scheme": "h"
+  },
+  {
    "id": "search.brave.com",
    "name": "search.brave.com",
    "count": 1,
@@ -7623,29 +7655,23 @@
    "name": "riyadhmetro.fyi/districts/al-nahdah",
    "count": 1,
    "ref_scheme": "h"
-  },
-  {
-   "id": "riyadhmetro.fyi/ar/districts/al-futah",
-   "name": "riyadhmetro.fyi/ar/districts/al-futah",
-   "count": 1,
-   "ref_scheme": "h"
   }
  ],
  "languages": [
   {
    "id": "eng",
    "name": "English",
-   "count": 623
+   "count": 625
   },
   {
    "id": "ara",
    "name": "Arabic",
-   "count": 311
+   "count": 314
   },
   {
    "id": "(unknown)",
    "name": "(unknown)",
-   "count": 42
+   "count": 43
   },
   {
    "id": "rus",
@@ -7682,12 +7708,12 @@
   {
    "id": "SA",
    "name": "Saudi Arabia",
-   "count": 791
+   "count": 796
   },
   {
    "id": "GB",
    "name": "United Kingdom",
-   "count": 49
+   "count": 50
   },
   {
    "id": "US",
@@ -7884,7 +7910,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 635
+   "count": 641
   },
   {
    "id": "tablet",
@@ -7911,7 +7937,7 @@
   {
    "id": "Chrome",
    "name": "Chrome",
-   "count": 647
+   "count": 653
   },
   {
    "id": "Safari",
@@ -7937,7 +7963,7 @@
   {
    "id": "Android",
    "name": "Android",
-   "count": 319
+   "count": 325
   },
   {
    "id": "Windows",
