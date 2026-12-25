@@ -1,12 +1,12 @@
 {
  "site": "https://riyadhmetro.goatcounter.com",
- "generated": "2026-12-25T03:22:57Z",
+ "generated": "2026-12-25T07:42:02Z",
  "start": "2026-11-25",
  "end": "2026-12-26",
  "total": {
-  "total": 971,
+  "total": 974,
   "total_events": 248,
-  "total_utc": 969,
+  "total_utc": 972,
   "stats": [
    {
     "day": "2026-11-25",
@@ -219,7 +219,7 @@
      1
     ],
     "daily": 13,
-    "monthly": 765
+    "monthly": 768
    },
    {
     "day": "2026-12-02",
@@ -883,7 +883,7 @@
      2
     ],
     "daily": 34,
-    "weekly": 79
+    "weekly": 82
    },
    {
     "day": "2026-12-24",
@@ -925,10 +925,10 @@
      0,
      1,
      0,
+     2,
      1,
      0,
-     0,
-     0,
+     1,
      0,
      0,
      0,
@@ -943,7 +943,7 @@
      0,
      0
     ],
-    "daily": 5
+    "daily": 8
    },
    {
     "day": "2026-12-26",
@@ -2554,6 +2554,17 @@
    }
   },
   {
+   "path": "/districts/al-yasmeen",
+   "path_id": 111876907,
+   "title": "Nearest Metro Station to Al Yasmeen, Riyadh: Dr Sulaiman Al Habib, 2.1 km",
+   "event": false,
+   "count": 2,
+   "daily": {
+    "2026-12-21": 1,
+    "2026-12-25": 1
+   }
+  },
+  {
    "path": "/ar/districts/al-taawun",
    "path_id": 111501833,
    "title": "أقرب محطة مترو لحي التعاون في الرياض: محطة طريق عثمان بن عفان، 3.1 كم",
@@ -2648,6 +2659,16 @@
    "count": 2,
    "daily": {
     "2026-12-21": 2
+   }
+  },
+  {
+   "path": "/ar/destinations/al-iman-general-hospital",
+   "path_id": 139130395,
+   "title": "محطة مترو مستشفى الإيمان العام: محطة مستشفى الإيمان، 3 دقائق سيراً",
+   "event": false,
+   "count": 1,
+   "daily": {
+    "2026-12-25": 1
    }
   },
   {
@@ -4571,6 +4592,16 @@
    }
   },
   {
+   "path": "/ar/destinations/al-qasr-mall",
+   "path_id": 114328700,
+   "title": "محطة مترو القصر مول: محطة سلطانة (المسار البرتقالي)",
+   "event": false,
+   "count": 1,
+   "daily": {
+    "2026-12-25": 1
+   }
+  },
+  {
    "path": "/destinations/al-hammadi-hospital",
    "path_id": 114283863,
    "title": "Al Hammadi Hospital (Olaya) Metro Station: Al Urubah, 12 min walk",
@@ -4981,16 +5012,6 @@
    }
   },
   {
-   "path": "/districts/al-yasmeen",
-   "path_id": 111876907,
-   "title": "Nearest Metro Station to Al Yasmeen, Riyadh: Dr Sulaiman Al Habib, 2.1 km",
-   "event": false,
-   "count": 1,
-   "daily": {
-    "2026-12-21": 1
-   }
-  },
-  {
    "path": "/stations/stc",
    "path_id": 111871403,
    "title": "stc Metro Station, Riyadh: Blue/Red lines, No. 7",
@@ -5363,9 +5384,9 @@
  ],
  "summary": {
   "_about": "visits = page loads only (events excluded; GoatCounter's own total adds them). visitor_days = visit/new + visit/return, one per browser per day, counted since the visit events exist; only the map page sends them, so people who opened just a station or district page are not in it. events_total = actions inside the map.",
-  "visits": 723,
+  "visits": 726,
   "events_total": 248,
-  "goatcounter_total_with_events": 971,
+  "goatcounter_total_with_events": 974,
   "page_loads_by_day": {
    "2026-11-25": 33,
    "2026-11-26": 25,
@@ -5397,7 +5418,7 @@
    "2026-12-22": 20,
    "2026-12-23": 28,
    "2026-12-24": 29,
-   "2026-12-25": 4
+   "2026-12-25": 7
   },
   "visitor_days_by_day": {
    "2026-11-25": 3,
@@ -7180,13 +7201,13 @@
  "toprefs": [
   {
    "name": "",
-   "count": 444,
+   "count": 445,
    "ref_scheme": "o"
   },
   {
    "id": "chatgpt.com",
    "name": "chatgpt.com",
-   "count": 169,
+   "count": 171,
    "ref_scheme": "c"
   },
   {
@@ -7482,17 +7503,17 @@
   {
    "id": "eng",
    "name": "English",
-   "count": 602
+   "count": 603
   },
   {
    "id": "ara",
    "name": "Arabic",
-   "count": 302
+   "count": 303
   },
   {
    "id": "(unknown)",
    "name": "(unknown)",
-   "count": 43
+   "count": 44
   },
   {
    "id": "rus",
@@ -7529,12 +7550,12 @@
   {
    "id": "SA",
    "name": "Saudi Arabia",
-   "count": 766
+   "count": 768
   },
   {
    "id": "GB",
    "name": "United Kingdom",
-   "count": 50
+   "count": 51
   },
   {
    "id": "US",
@@ -7726,7 +7747,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 620
+   "count": 623
   },
   {
    "id": "tablet",
@@ -7753,7 +7774,7 @@
   {
    "id": "Chrome",
    "name": "Chrome",
-   "count": 627
+   "count": 630
   },
   {
    "id": "Safari",
@@ -7779,7 +7800,7 @@
   {
    "id": "Android",
    "name": "Android",
-   "count": 313
+   "count": 316
   },
   {
    "id": "Windows",

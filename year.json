@@ -1,12 +1,12 @@
 {
  "site": "https://riyadhmetro.goatcounter.com",
- "generated": "2026-12-25T03:24:06Z",
+ "generated": "2026-12-25T07:43:11Z",
  "start": "2025-12-25",
  "end": "2026-12-26",
  "total": {
-  "total": 5560,
+  "total": 5563,
   "total_events": 2164,
-  "total_utc": 5560,
+  "total_utc": 5563,
   "stats": [
    {
     "day": "2025-12-25",
@@ -10278,7 +10278,7 @@
      1
     ],
     "daily": 13,
-    "monthly": 765
+    "monthly": 768
    },
    {
     "day": "2026-12-02",
@@ -10972,7 +10972,7 @@
      3
     ],
     "daily": 40,
-    "weekly": 45
+    "weekly": 48
    },
    {
     "day": "2026-12-25",
@@ -10984,10 +10984,10 @@
      0,
      1,
      0,
+     2,
      1,
      0,
-     0,
-     0,
+     1,
      0,
      0,
      0,
@@ -11002,7 +11002,7 @@
      0,
      0
     ],
-    "daily": 5
+    "daily": 8
    },
    {
     "day": "2026-12-26",
@@ -11989,6 +11989,24 @@
    }
   },
   {
+   "path": "/districts/al-yasmeen",
+   "path_id": 111876907,
+   "title": "Nearest Metro Station to Al Yasmeen, Riyadh: Dr Sulaiman Al Habib, 2.1 km",
+   "event": false,
+   "count": 13,
+   "daily": {
+    "2026-10-13": 2,
+    "2026-10-14": 3,
+    "2026-10-20": 1,
+    "2026-10-22": 1,
+    "2026-10-24": 1,
+    "2026-11-01": 2,
+    "2026-11-11": 1,
+    "2026-12-21": 1,
+    "2026-12-25": 1
+   }
+  },
+  {
    "path": "/districts/ar-rabwah",
    "path_id": 111168177,
    "title": "Nearest Metro Station to Ar Rabwah, Riyadh: Jarir District, 2.3 km",
@@ -12087,23 +12105,6 @@
     "2026-12-15": 2,
     "2026-12-21": 2,
     "2026-12-25": 1
-   }
-  },
-  {
-   "path": "/districts/al-yasmeen",
-   "path_id": 111876907,
-   "title": "Nearest Metro Station to Al Yasmeen, Riyadh: Dr Sulaiman Al Habib, 2.1 km",
-   "event": false,
-   "count": 12,
-   "daily": {
-    "2026-10-13": 2,
-    "2026-10-14": 3,
-    "2026-10-20": 1,
-    "2026-10-22": 1,
-    "2026-10-24": 1,
-    "2026-11-01": 2,
-    "2026-11-11": 1,
-    "2026-12-21": 1
    }
   },
   {
@@ -14207,6 +14208,18 @@
    }
   },
   {
+   "path": "/ar/destinations/al-qasr-mall",
+   "path_id": 114328700,
+   "title": "محطة مترو القصر مول: محطة سلطانة (المسار البرتقالي)",
+   "event": false,
+   "count": 4,
+   "daily": {
+    "2026-10-23": 1,
+    "2026-11-05": 2,
+    "2026-12-25": 1
+   }
+  },
+  {
    "path": "/ar/lines/green-line",
    "path_id": 114246206,
    "title": "المسار الأخضر مترو الرياض (المسار 5): المحطات والخريطة والمواعيد",
@@ -15276,17 +15289,6 @@
     "2026-10-24": 1,
     "2026-10-25": 1,
     "2026-12-11": 1
-   }
-  },
-  {
-   "path": "/ar/destinations/al-qasr-mall",
-   "path_id": 114328700,
-   "title": "محطة مترو القصر مول: محطة سلطانة (المسار البرتقالي)",
-   "event": false,
-   "count": 3,
-   "daily": {
-    "2026-10-23": 1,
-    "2026-11-05": 2
    }
   },
   {
@@ -18157,6 +18159,16 @@
    "daily": {
     "2026-10-07": 1,
     "2026-10-09": 1
+   }
+  },
+  {
+   "path": "/ar/destinations/al-iman-general-hospital",
+   "path_id": 139130395,
+   "title": "محطة مترو مستشفى الإيمان العام: محطة مستشفى الإيمان، 3 دقائق سيراً",
+   "event": false,
+   "count": 1,
+   "daily": {
+    "2026-12-25": 1
    }
   },
   {
@@ -26832,9 +26844,9 @@
  ],
  "summary": {
   "_about": "visits = page loads only (events excluded; GoatCounter's own total adds them). visitor_days = visit/new + visit/return, one per browser per day, counted since the visit events exist; only the map page sends them, so people who opened just a station or district page are not in it. events_total = actions inside the map.",
-  "visits": 3396,
+  "visits": 3399,
   "events_total": 2164,
-  "goatcounter_total_with_events": 5560,
+  "goatcounter_total_with_events": 5563,
   "page_loads_by_day": {
    "2026-10-02": 2,
    "2026-10-03": 9,
@@ -26920,7 +26932,7 @@
    "2026-12-22": 20,
    "2026-12-23": 28,
    "2026-12-24": 29,
-   "2026-12-25": 4
+   "2026-12-25": 7
   },
   "visitor_days_by_day": {
    "2026-10-08": 96,
@@ -28000,6 +28012,16 @@
     "count": 1
    }
   ],
+  "/districts/al-yasmeen": [
+   {
+    "name": "Google",
+    "count": 10
+   },
+   {
+    "name": "chatgpt.com",
+    "count": 3
+   }
+  ],
   "/districts/ar-rabwah": [
    {
     "name": "chatgpt.com",
@@ -28062,16 +28084,6 @@
    {
     "name": "riyadhmetro.fyi/lines/yellow-line",
     "count": 1
-   }
-  ],
-  "/districts/al-yasmeen": [
-   {
-    "name": "Google",
-    "count": 10
-   },
-   {
-    "name": "chatgpt.com",
-    "count": 2
    }
   ],
   "/ar/districts/al-sahafah": [
@@ -28812,15 +28824,15 @@
     "count": 3
    },
    {
+    "path": "/districts/al-yasmeen",
+    "count": 3
+   },
+   {
     "path": "/ar/districts/al-sahafah",
     "count": 3
    },
    {
     "path": "/ar/districts/al-rawdah",
-    "count": 2
-   },
-   {
-    "path": "/districts/al-yasmeen",
     "count": 2
    },
    {
@@ -29770,7 +29782,7 @@
  "toprefs": [
   {
    "name": "",
-   "count": 2512,
+   "count": 2513,
    "ref_scheme": "o"
   },
   {
@@ -29782,7 +29794,7 @@
   {
    "id": "chatgpt.com",
    "name": "chatgpt.com",
-   "count": 515,
+   "count": 516,
    "ref_scheme": "c"
   },
   {
@@ -30072,7 +30084,7 @@
   {
    "id": "eng",
    "name": "English",
-   "count": 3790
+   "count": 3791
   },
   {
    "id": "ara",
@@ -30082,7 +30094,7 @@
   {
    "id": "(unknown)",
    "name": "(unknown)",
-   "count": 74
+   "count": 75
   },
   {
    "id": "rus",
@@ -30164,7 +30176,7 @@
   {
    "id": "SA",
    "name": "Saudi Arabia",
-   "count": 4631
+   "count": 4632
   },
   {
    "id": "US",
@@ -30174,7 +30186,7 @@
   {
    "id": "GB",
    "name": "United Kingdom",
-   "count": 124
+   "count": 125
   },
   {
    "id": "AE",
@@ -30416,7 +30428,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 4305
+   "count": 4307
   },
   {
    "id": "tablet",
@@ -30443,7 +30455,7 @@
   {
    "id": "Chrome",
    "name": "Chrome",
-   "count": 3077
+   "count": 3079
   },
   {
    "id": "Safari",
@@ -30469,7 +30481,7 @@
   {
    "id": "Android",
    "name": "Android",
-   "count": 2015
+   "count": 2017
   },
   {
    "id": "Windows",
