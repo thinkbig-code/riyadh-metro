@@ -1,12 +1,12 @@
 {
  "site": "https://riyadhmetro.goatcounter.com",
- "generated": "2026-12-25T07:43:11Z",
+ "generated": "2026-12-25T17:57:30Z",
  "start": "2025-12-25",
  "end": "2026-12-26",
  "total": {
-  "total": 5563,
-  "total_events": 2164,
-  "total_utc": 5563,
+  "total": 5594,
+  "total_events": 2177,
+  "total_utc": 5594,
   "stats": [
    {
     "day": "2025-12-25",
@@ -10278,7 +10278,7 @@
      1
     ],
     "daily": 13,
-    "monthly": 768
+    "monthly": 799
    },
    {
     "day": "2026-12-02",
@@ -10972,7 +10972,7 @@
      3
     ],
     "daily": 40,
-    "weekly": 48
+    "weekly": 79
    },
    {
     "day": "2026-12-25",
@@ -10988,21 +10988,21 @@
      1,
      0,
      1,
+     2,
      0,
+     2,
+     1,
+     5,
+     4,
+     3,
      0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
+     3,
+     11,
      0,
      0,
      0
     ],
-    "daily": 8
+    "daily": 39
    },
    {
     "day": "2026-12-26",
@@ -11042,7 +11042,7 @@
    "path_id": 109278741,
    "title": "Interactive Riyadh Metro Map: all 6 lines",
    "event": false,
-   "count": 978,
+   "count": 982,
    "daily": {
     "2026-10-02": 2,
     "2026-10-03": 9,
@@ -11126,7 +11126,7 @@
     "2026-12-22": 3,
     "2026-12-23": 5,
     "2026-12-24": 7,
-    "2026-12-25": 1
+    "2026-12-25": 5
    }
   },
   {
@@ -11134,7 +11134,7 @@
    "path_id": 110432364,
    "title": "en",
    "event": true,
-   "count": 739,
+   "count": 742,
    "daily": {
     "2026-10-08": 96,
     "2026-10-09": 47,
@@ -11210,7 +11210,7 @@
     "2026-12-22": 3,
     "2026-12-23": 6,
     "2026-12-24": 6,
-    "2026-12-25": 1
+    "2026-12-25": 4
    }
   },
   {
@@ -11266,7 +11266,7 @@
    "path_id": 110708664,
    "title": "en",
    "event": true,
-   "count": 147,
+   "count": 148,
    "daily": {
     "2026-10-09": 2,
     "2026-10-10": 4,
@@ -11326,7 +11326,8 @@
     "2026-12-20": 4,
     "2026-12-21": 2,
     "2026-12-22": 2,
-    "2026-12-24": 1
+    "2026-12-24": 1,
+    "2026-12-25": 1
    }
   },
   {
@@ -11334,7 +11335,7 @@
    "path_id": 110710457,
    "title": "Riyadh Metro Map 2026: All Lines and Stations (Image and Interactive)",
    "event": false,
-   "count": 120,
+   "count": 121,
    "daily": {
     "2026-10-09": 2,
     "2026-10-10": 3,
@@ -11392,7 +11393,8 @@
     "2026-12-21": 1,
     "2026-12-22": 2,
     "2026-12-23": 2,
-    "2026-12-24": 2
+    "2026-12-24": 2,
+    "2026-12-25": 1
    }
   },
   {
@@ -11599,7 +11601,7 @@
    "path_id": 112354112,
    "title": "محطة مترو سوق المعيقلية: محطة مجمع المحاكم، 9 دقائق سيراً",
    "event": false,
-   "count": 25,
+   "count": 26,
    "daily": {
     "2026-10-16": 1,
     "2026-10-24": 2,
@@ -11618,7 +11620,8 @@
     "2026-11-29": 1,
     "2026-11-30": 1,
     "2026-12-02": 1,
-    "2026-12-23": 1
+    "2026-12-23": 1,
+    "2026-12-25": 1
    }
   },
   {
@@ -11935,6 +11938,26 @@
    }
   },
   {
+   "path": "/ar/destinations/taibah-markets",
+   "path_id": 112083999,
+   "title": "محطة مترو أسواق طيبة: محطة حي الملك فهد 2 (المسار الأزرق)، 4 دقائق سيراً",
+   "event": false,
+   "count": 14,
+   "daily": {
+    "2026-10-14": 1,
+    "2026-10-30": 1,
+    "2026-11-01": 1,
+    "2026-11-04": 2,
+    "2026-11-10": 1,
+    "2026-11-11": 2,
+    "2026-11-12": 1,
+    "2026-11-14": 1,
+    "2026-11-19": 2,
+    "2026-11-24": 1,
+    "2026-12-25": 1
+   }
+  },
+  {
    "path": "/destinations/pakistan-embassy",
    "path_id": 111947827,
    "title": "Pakistan Embassy Riyadh Metro Station: King Saud University (Red Line)",
@@ -11967,25 +11990,6 @@
     "2026-12-10": 2,
     "2026-12-21": 1,
     "2026-12-23": 2
-   }
-  },
-  {
-   "path": "/ar/destinations/taibah-markets",
-   "path_id": 112083999,
-   "title": "محطة مترو أسواق طيبة: محطة حي الملك فهد 2 (المسار الأزرق)، 4 دقائق سيراً",
-   "event": false,
-   "count": 13,
-   "daily": {
-    "2026-10-14": 1,
-    "2026-10-30": 1,
-    "2026-11-01": 1,
-    "2026-11-04": 2,
-    "2026-11-10": 1,
-    "2026-11-11": 2,
-    "2026-11-12": 1,
-    "2026-11-14": 1,
-    "2026-11-19": 2,
-    "2026-11-24": 1
    }
   },
   {
@@ -12401,6 +12405,20 @@
    }
   },
   {
+   "path": "/ar/districts/al-mursalat",
+   "path_id": 115154081,
+   "title": "أقرب محطة مترو لحي المرسلات في الرياض: محطة وزارة التعليم، 1.0 كم",
+   "event": false,
+   "count": 9,
+   "daily": {
+    "2026-10-26": 4,
+    "2026-10-31": 2,
+    "2026-11-01": 1,
+    "2026-11-11": 1,
+    "2026-12-25": 1
+   }
+  },
+  {
    "path": "/ar/districts/al-suwaidi",
    "path_id": 115025208,
    "title": "أقرب محطة مترو لحي السويدي في الرياض: محطة ظهرة البديعة، 2.5 كم",
@@ -12562,19 +12580,6 @@
    }
   },
   {
-   "path": "/ar/districts/al-mursalat",
-   "path_id": 115154081,
-   "title": "أقرب محطة مترو لحي المرسلات في الرياض: محطة وزارة التعليم، 1.0 كم",
-   "event": false,
-   "count": 8,
-   "daily": {
-    "2026-10-26": 4,
-    "2026-10-31": 2,
-    "2026-11-01": 1,
-    "2026-11-11": 1
-   }
-  },
-  {
    "path": "/destinations/via-riyadh",
    "path_id": 114708692,
    "title": "Via Riyadh Metro Station: King Saud University (Red Line)",
@@ -12696,6 +12701,22 @@
     "2026-11-11": 2,
     "2026-11-14": 1,
     "2026-11-22": 1
+   }
+  },
+  {
+   "path": "/ar/destinations/royal-mall",
+   "path_id": 113928867,
+   "title": "محطة مترو رويال مول: محطة stc (المسار الأزرق والمسار الأحمر)، 7 دقائق سيراً",
+   "event": false,
+   "count": 8,
+   "daily": {
+    "2026-10-21": 1,
+    "2026-10-24": 1,
+    "2026-10-25": 1,
+    "2026-10-26": 1,
+    "2026-10-31": 2,
+    "2026-11-10": 1,
+    "2026-12-25": 1
    }
   },
   {
@@ -12938,21 +12959,6 @@
     "2026-10-31": 1,
     "2026-11-06": 1,
     "2026-11-07": 2
-   }
-  },
-  {
-   "path": "/ar/destinations/royal-mall",
-   "path_id": 113928867,
-   "title": "محطة مترو رويال مول: محطة stc (المسار الأزرق والمسار الأحمر)، 7 دقائق سيراً",
-   "event": false,
-   "count": 7,
-   "daily": {
-    "2026-10-21": 1,
-    "2026-10-24": 1,
-    "2026-10-25": 1,
-    "2026-10-26": 1,
-    "2026-10-31": 2,
-    "2026-11-10": 1
    }
   },
   {
@@ -13282,6 +13288,20 @@
     "2026-12-06": 1,
     "2026-12-08": 1,
     "2026-12-23": 1
+   }
+  },
+  {
+   "path": "/ar/destinations/king-khalid-university-hospital",
+   "path_id": 113279596,
+   "title": "محطة مترو مستشفى الملك خالد الجامعي: محطة جامعة الملك سعود، 12 دقيقة سيراً",
+   "event": false,
+   "count": 6,
+   "daily": {
+    "2026-10-20": 1,
+    "2026-10-24": 1,
+    "2026-11-04": 1,
+    "2026-11-26": 1,
+    "2026-12-25": 2
    }
   },
   {
@@ -13718,6 +13738,19 @@
    }
   },
   {
+   "path": "/ar/districts/al-sinaiyah",
+   "path_id": 114059584,
+   "title": "أقرب محطة مترو لحي الصناعية: محطة المدينة الصناعية الأولى (داخل الحي)",
+   "event": false,
+   "count": 5,
+   "daily": {
+    "2026-10-22": 1,
+    "2026-11-19": 1,
+    "2026-12-09": 1,
+    "2026-12-25": 2
+   }
+  },
+  {
    "path": "/ar/stations/ministry-of-education",
    "path_id": 113925387,
    "title": "محطة وزارة التعليم، مترو الرياض: المسار الأحمر والمسار الأخضر (رقم 32)",
@@ -13825,6 +13858,19 @@
     "2026-11-10": 1,
     "2026-11-13": 1,
     "2026-12-09": 1
+   }
+  },
+  {
+   "path": "/ar/destinations/ministry-of-foreign-affairs",
+   "path_id": 111741323,
+   "title": "محطة مترو وزارة الخارجية: محطة الجوازات (المسار الأزرق)",
+   "event": false,
+   "count": 5,
+   "daily": {
+    "2026-10-12": 1,
+    "2026-10-21": 1,
+    "2026-10-22": 1,
+    "2026-12-25": 2
    }
   },
   {
@@ -14133,6 +14179,19 @@
    }
   },
   {
+   "path": "/ar/destinations/al-batha",
+   "path_id": 116553600,
+   "title": "محطة مترو البطحاء: محطة البطحاء (المسار الأزرق)، 7 دقائق سيراً",
+   "event": false,
+   "count": 4,
+   "daily": {
+    "2026-10-30": 1,
+    "2026-11-07": 1,
+    "2026-12-03": 1,
+    "2026-12-25": 1
+   }
+  },
+  {
    "path": "/destinations/smc-hospital",
    "path_id": 116530482,
    "title": "Specialized Medical Center Hospital Metro Station: Ministry of Interior, 16 min walk",
@@ -14342,19 +14401,6 @@
     "2026-10-22": 1,
     "2026-11-03": 1,
     "2026-11-30": 1
-   }
-  },
-  {
-   "path": "/ar/destinations/king-khalid-university-hospital",
-   "path_id": 113279596,
-   "title": "محطة مترو مستشفى الملك خالد الجامعي: محطة جامعة الملك سعود، 12 دقيقة سيراً",
-   "event": false,
-   "count": 4,
-   "daily": {
-    "2026-10-20": 1,
-    "2026-10-24": 1,
-    "2026-11-04": 1,
-    "2026-11-26": 1
    }
   },
   {
@@ -15022,18 +15068,6 @@
    }
   },
   {
-   "path": "/ar/destinations/al-batha",
-   "path_id": 116553600,
-   "title": "محطة مترو البطحاء: محطة البطحاء (المسار الأزرق)، 7 دقائق سيراً",
-   "event": false,
-   "count": 3,
-   "daily": {
-    "2026-10-30": 1,
-    "2026-11-07": 1,
-    "2026-12-03": 1
-   }
-  },
-  {
    "path": "geo/ok/khurais",
    "path_id": 116527186,
    "title": "en",
@@ -15313,18 +15347,6 @@
     "2026-10-22": 1,
     "2026-10-26": 1,
     "2026-11-05": 1
-   }
-  },
-  {
-   "path": "/ar/districts/al-sinaiyah",
-   "path_id": 114059584,
-   "title": "أقرب محطة مترو لحي الصناعية: محطة المدينة الصناعية الأولى (داخل الحي)",
-   "event": false,
-   "count": 3,
-   "daily": {
-    "2026-10-22": 1,
-    "2026-11-19": 1,
-    "2026-12-09": 1
    }
   },
   {
@@ -15651,18 +15673,6 @@
    "daily": {
     "2026-10-13": 2,
     "2026-10-18": 1
-   }
-  },
-  {
-   "path": "/ar/destinations/ministry-of-foreign-affairs",
-   "path_id": 111741323,
-   "title": "محطة مترو وزارة الخارجية: محطة الجوازات (المسار الأزرق)",
-   "event": false,
-   "count": 3,
-   "daily": {
-    "2026-10-12": 1,
-    "2026-10-21": 1,
-    "2026-10-22": 1
    }
   },
   {
@@ -18159,6 +18169,116 @@
    "daily": {
     "2026-10-07": 1,
     "2026-10-09": 1
+   }
+  },
+  {
+   "path": "/ar/destinations/wadi-hanifa-park",
+   "path_id": 139259115,
+   "title": "محطة مترو متنزه وادي حنيفة: محطة جامعة الملك سعود (المسار الأحمر)",
+   "event": false,
+   "count": 1,
+   "daily": {
+    "2026-12-25": 1
+   }
+  },
+  {
+   "path": "route/p_al_rajhi_grand_mosque/hilla",
+   "path_id": 139256196,
+   "title": "ar|swap|ok",
+   "event": true,
+   "count": 1,
+   "daily": {
+    "2026-12-25": 1
+   }
+  },
+  {
+   "path": "route/hilla/p_al_rajhi_grand_mosque",
+   "path_id": 139256140,
+   "title": "ar|map|ok",
+   "event": true,
+   "count": 1,
+   "daily": {
+    "2026-12-25": 1
+   }
+  },
+  {
+   "path": "view/courts/p_al_rajhi_grand_mosque",
+   "path_id": 139255784,
+   "title": "ar|details",
+   "event": true,
+   "count": 1,
+   "daily": {
+    "2026-12-25": 1
+   }
+  },
+  {
+   "path": "recent/courts/p_al_rajhi_grand_mosque",
+   "path_id": 139255777,
+   "title": "ar",
+   "event": true,
+   "count": 1,
+   "daily": {
+    "2026-12-25": 1
+   }
+  },
+  {
+   "path": "route/courts/p_al_rajhi_grand_mosque",
+   "path_id": 139255692,
+   "title": "ar|geo|ok",
+   "event": true,
+   "count": 1,
+   "daily": {
+    "2026-12-25": 1
+   }
+  },
+  {
+   "path": "geo/ok/courts",
+   "path_id": 139255691,
+   "title": "ar",
+   "event": true,
+   "count": 1,
+   "daily": {
+    "2026-12-25": 1
+   }
+  },
+  {
+   "path": "place/p_al_rajhi_grand_mosque/to",
+   "path_id": 139255637,
+   "title": "ar|name",
+   "event": true,
+   "count": 1,
+   "daily": {
+    "2026-12-25": 1
+   }
+  },
+  {
+   "path": "/destinations/shg-arena",
+   "path_id": 139250791,
+   "title": "SHG Arena Metro Station: Dr Sulaiman Al Habib, 16 min walk",
+   "event": false,
+   "count": 1,
+   "daily": {
+    "2026-12-25": 1
+   }
+  },
+  {
+   "path": "view/khaleej/hamra",
+   "path_id": 139218762,
+   "title": "en|details",
+   "event": true,
+   "count": 1,
+   "daily": {
+    "2026-12-25": 1
+   }
+  },
+  {
+   "path": "route/khaleej/hamra",
+   "path_id": 139218751,
+   "title": "en|map|ok",
+   "event": true,
+   "count": 1,
+   "daily": {
+    "2026-12-25": 1
    }
   },
   {
@@ -26844,9 +26964,9 @@
  ],
  "summary": {
   "_about": "visits = page loads only (events excluded; GoatCounter's own total adds them). visitor_days = visit/new + visit/return, one per browser per day, counted since the visit events exist; only the map page sends them, so people who opened just a station or district page are not in it. events_total = actions inside the map.",
-  "visits": 3399,
-  "events_total": 2164,
-  "goatcounter_total_with_events": 5563,
+  "visits": 3417,
+  "events_total": 2177,
+  "goatcounter_total_with_events": 5594,
   "page_loads_by_day": {
    "2026-10-02": 2,
    "2026-10-03": 9,
@@ -26932,7 +27052,7 @@
    "2026-12-22": 20,
    "2026-12-23": 28,
    "2026-12-24": 29,
-   "2026-12-25": 7
+   "2026-12-25": 25
   },
   "visitor_days_by_day": {
    "2026-10-08": 96,
@@ -27012,11 +27132,11 @@
    "2026-12-22": 5,
    "2026-12-23": 6,
    "2026-12-24": 7,
-   "2026-12-25": 1
+   "2026-12-25": 5
   },
-  "visitor_days": 886,
+  "visitor_days": 890,
   "return_rate": 0.166,
-  "routes": 574,
+  "routes": 578,
   "routes_not_found": 0,
   "routes_per_visit": 0.17,
   "routes_per_visitor_day": 0.62,
@@ -27150,13 +27270,13 @@
   "nearest_station": {
    "denied": 24,
    "fail": 10,
-   "ok": 57,
+   "ok": 58,
    "far": 12,
    "outside": 3
   },
   "visitors_new_return": {
-   "new": 739,
-   "return": 147
+   "new": 742,
+   "return": 148
   },
   "top_routes": [
    {
@@ -27309,7 +27429,7 @@
   "/": [
    {
     "name": "(direct or unknown)",
-    "count": 653
+    "count": 654
    },
    {
     "name": "tiktok_ad",
@@ -27321,7 +27441,7 @@
    },
    {
     "name": "chatgpt.com",
-    "count": 26
+    "count": 29
    },
    {
     "name": "Google",
@@ -27457,7 +27577,7 @@
    },
    {
     "name": "www.bing.com",
-    "count": 25
+    "count": 26
    },
    {
     "name": "chatgpt.com",
@@ -27703,7 +27823,7 @@
   "/ar/destinations/al-maigliah-market": [
    {
     "name": "chatgpt.com",
-    "count": 14
+    "count": 15
    },
    {
     "name": "Google",
@@ -27966,6 +28086,20 @@
     "count": 3
    }
   ],
+  "/ar/destinations/taibah-markets": [
+   {
+    "name": "Google",
+    "count": 7
+   },
+   {
+    "name": "chatgpt.com",
+    "count": 5
+   },
+   {
+    "name": "(direct or unknown)",
+    "count": 2
+   }
+  ],
   "/destinations/pakistan-embassy": [
    {
     "name": "Google",
@@ -27995,20 +28129,6 @@
    },
    {
     "name": "www.tiktok.com",
-    "count": 1
-   }
-  ],
-  "/ar/destinations/taibah-markets": [
-   {
-    "name": "Google",
-    "count": 7
-   },
-   {
-    "name": "chatgpt.com",
-    "count": 5
-   },
-   {
-    "name": "(direct or unknown)",
     "count": 1
    }
   ],
@@ -28294,6 +28414,24 @@
     "count": 10
    }
   ],
+  "/ar/districts/al-mursalat": [
+   {
+    "name": "Google",
+    "count": 4
+   },
+   {
+    "name": "(direct or unknown)",
+    "count": 3
+   },
+   {
+    "name": "chatgpt.com",
+    "count": 1
+   },
+   {
+    "name": "riyadhmetro.fyi/ar/districts",
+    "count": 1
+   }
+  ],
   "/ar/districts/al-suwaidi": [
    {
     "name": "Google",
@@ -28426,24 +28564,6 @@
     "count": 1
    }
   ],
-  "/ar/districts/al-mursalat": [
-   {
-    "name": "Google",
-    "count": 4
-   },
-   {
-    "name": "(direct or unknown)",
-    "count": 2
-   },
-   {
-    "name": "chatgpt.com",
-    "count": 1
-   },
-   {
-    "name": "riyadhmetro.fyi/ar/districts",
-    "count": 1
-   }
-  ],
   "/destinations/via-riyadh": [
    {
     "name": "chatgpt.com",
@@ -28535,7 +28655,7 @@
   "(direct or unknown)": [
    {
     "path": "/",
-    "count": 653
+    "count": 654
    },
    {
     "path": "/ar/map",
@@ -28602,11 +28722,19 @@
     "count": 3
    },
    {
+    "path": "/ar/districts/al-mursalat",
+    "count": 3
+   },
+   {
     "path": "/ar/destinations/panorama-mall",
     "count": 3
    },
    {
     "path": "/ar/destinations/sahara-mall",
+    "count": 2
+   },
+   {
+    "path": "/ar/destinations/taibah-markets",
     "count": 2
    },
    {
@@ -28623,10 +28751,6 @@
    },
    {
     "path": "/rules",
-    "count": 2
-   },
-   {
-    "path": "/ar/districts/al-mursalat",
     "count": 2
    },
    {
@@ -28647,10 +28771,6 @@
    },
    {
     "path": "/timings",
-    "count": 1
-   },
-   {
-    "path": "/ar/destinations/taibah-markets",
     "count": 1
    },
    {
@@ -28729,14 +28849,14 @@
   "chatgpt.com": [
    {
     "path": "/",
-    "count": 26
-   },
-   {
-    "path": "/map",
-    "count": 14
+    "count": 29
    },
    {
     "path": "/ar/destinations/al-maigliah-market",
+    "count": 15
+   },
+   {
+    "path": "/map",
     "count": 14
    },
    {
@@ -28780,11 +28900,11 @@
     "count": 5
    },
    {
-    "path": "/ar/districts/al-yasmeen",
+    "path": "/ar/destinations/taibah-markets",
     "count": 5
    },
    {
-    "path": "/ar/destinations/taibah-markets",
+    "path": "/ar/districts/al-yasmeen",
     "count": 5
    },
    {
@@ -28880,15 +29000,15 @@
     "count": 1
    },
    {
+    "path": "/ar/districts/al-mursalat",
+    "count": 1
+   },
+   {
     "path": "/lines/orange-line",
     "count": 1
    },
    {
     "path": "/ar/districts/al-maseef",
-    "count": 1
-   },
-   {
-    "path": "/ar/districts/al-mursalat",
     "count": 1
    }
   ],
@@ -29054,11 +29174,11 @@
     "count": 4
    },
    {
-    "path": "/ar/destinations/panorama-mall",
+    "path": "/ar/districts/al-mursalat",
     "count": 4
    },
    {
-    "path": "/ar/districts/al-mursalat",
+    "path": "/ar/destinations/panorama-mall",
     "count": 4
    },
    {
@@ -29163,7 +29283,7 @@
   "www.bing.com": [
    {
     "path": "/map",
-    "count": 25
+    "count": 26
    },
    {
     "path": "/ar/map",
@@ -29782,7 +29902,7 @@
  "toprefs": [
   {
    "name": "",
-   "count": 2513,
+   "count": 2537,
    "ref_scheme": "o"
   },
   {
@@ -29794,7 +29914,7 @@
   {
    "id": "chatgpt.com",
    "name": "chatgpt.com",
-   "count": 516,
+   "count": 520,
    "ref_scheme": "c"
   },
   {
@@ -29806,13 +29926,13 @@
   {
    "id": "www.bing.com",
    "name": "www.bing.com",
-   "count": 196,
+   "count": 197,
    "ref_scheme": "h"
   },
   {
    "id": "www.tiktok.com",
    "name": "www.tiktok.com",
-   "count": 138,
+   "count": 140,
    "ref_scheme": "h"
   },
   {
@@ -30084,17 +30204,17 @@
   {
    "id": "eng",
    "name": "English",
-   "count": 3791
+   "count": 3801
   },
   {
    "id": "ara",
    "name": "Arabic",
-   "count": 1582
+   "count": 1596
   },
   {
    "id": "(unknown)",
    "name": "(unknown)",
-   "count": 75
+   "count": 78
   },
   {
    "id": "rus",
@@ -30105,6 +30225,11 @@
    "id": "fra",
    "name": "French",
    "count": 22
+  },
+  {
+   "id": "zho",
+   "name": "Chinese",
+   "count": 15
   },
   {
    "id": "ind",
@@ -30120,11 +30245,6 @@
    "id": "deu",
    "name": "German",
    "count": 12
-  },
-  {
-   "id": "zho",
-   "name": "Chinese",
-   "count": 11
   },
   {
    "id": "por",
@@ -30176,7 +30296,7 @@
   {
    "id": "SA",
    "name": "Saudi Arabia",
-   "count": 4632
+   "count": 4657
   },
   {
    "id": "US",
@@ -30186,7 +30306,7 @@
   {
    "id": "GB",
    "name": "United Kingdom",
-   "count": 125
+   "count": 128
   },
   {
    "id": "AE",
@@ -30224,13 +30344,13 @@
    "count": 22
   },
   {
-   "id": "BR",
-   "name": "Brazil",
-   "count": 17
-  },
-  {
    "id": "ID",
    "name": "Indonesia",
+   "count": 18
+  },
+  {
+   "id": "BR",
+   "name": "Brazil",
    "count": 17
   },
   {
@@ -30251,7 +30371,7 @@
   {
    "id": "ES",
    "name": "Spain",
-   "count": 15
+   "count": 16
   },
   {
    "id": "BH",
@@ -30276,7 +30396,7 @@
   {
    "id": "VN",
    "name": "Vietnam",
-   "count": 10
+   "count": 11
   },
   {
    "id": "MX",
@@ -30428,7 +30548,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 4307
+   "count": 4337
   },
   {
    "id": "tablet",
@@ -30438,7 +30558,7 @@
   {
    "id": "desktop",
    "name": "",
-   "count": 1012
+   "count": 1013
   },
   {
    "id": "desktophd",
@@ -30455,16 +30575,16 @@
   {
    "id": "Chrome",
    "name": "Chrome",
-   "count": 3079
+   "count": 3100
   },
   {
    "id": "Safari",
    "name": "Safari",
-   "count": 2327
+   "count": 2333
   },
   {
    "name": "",
-   "count": 105
+   "count": 109
   },
   {
    "id": "Firefox",
@@ -30476,17 +30596,17 @@
   {
    "id": "iOS",
    "name": "iOS",
-   "count": 2348
+   "count": 2358
   },
   {
    "id": "Android",
    "name": "Android",
-   "count": 2017
+   "count": 2037
   },
   {
    "id": "Windows",
    "name": "Windows",
-   "count": 912
+   "count": 913
   },
   {
    "id": "macOS",
