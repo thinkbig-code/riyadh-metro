@@ -1,12 +1,12 @@
 {
  "site": "https://riyadhmetro.goatcounter.com",
- "generated": "2026-12-25T17:57:30Z",
+ "generated": "2026-12-25T23:13:26Z",
  "start": "2025-12-25",
  "end": "2026-12-26",
  "total": {
-  "total": 5594,
-  "total_events": 2177,
-  "total_utc": 5594,
+  "total": 5637,
+  "total_events": 2209,
+  "total_utc": 5637,
   "stats": [
    {
     "day": "2025-12-25",
@@ -10278,7 +10278,7 @@
      1
     ],
     "daily": 13,
-    "monthly": 799
+    "monthly": 842
    },
    {
     "day": "2026-12-02",
@@ -10972,7 +10972,7 @@
      3
     ],
     "daily": 40,
-    "weekly": 79
+    "weekly": 122
    },
    {
     "day": "2026-12-25",
@@ -10999,18 +10999,18 @@
      3,
      11,
      0,
-     0,
-     0
+     29,
+     5
     ],
-    "daily": 39
+    "daily": 73
    },
    {
     "day": "2026-12-26",
     "hourly": [
-     0,
-     0,
-     0,
-     0,
+     4,
+     3,
+     1,
+     1,
      0,
      0,
      0,
@@ -11032,7 +11032,7 @@
      0,
      0
     ],
-    "daily": 0
+    "daily": 9
    }
   ]
  },
@@ -11042,7 +11042,7 @@
    "path_id": 109278741,
    "title": "Interactive Riyadh Metro Map: all 6 lines",
    "event": false,
-   "count": 982,
+   "count": 991,
    "daily": {
     "2026-10-02": 2,
     "2026-10-03": 9,
@@ -11126,7 +11126,8 @@
     "2026-12-22": 3,
     "2026-12-23": 5,
     "2026-12-24": 7,
-    "2026-12-25": 5
+    "2026-12-25": 12,
+    "2026-12-26": 2
    }
   },
   {
@@ -11134,7 +11135,7 @@
    "path_id": 110432364,
    "title": "en",
    "event": true,
-   "count": 742,
+   "count": 751,
    "daily": {
     "2026-10-08": 96,
     "2026-10-09": 47,
@@ -11210,7 +11211,8 @@
     "2026-12-22": 3,
     "2026-12-23": 6,
     "2026-12-24": 6,
-    "2026-12-25": 4
+    "2026-12-25": 11,
+    "2026-12-26": 2
    }
   },
   {
@@ -11335,7 +11337,7 @@
    "path_id": 110710457,
    "title": "Riyadh Metro Map 2026: All Lines and Stations (Image and Interactive)",
    "event": false,
-   "count": 121,
+   "count": 122,
    "daily": {
     "2026-10-09": 2,
     "2026-10-10": 3,
@@ -11394,7 +11396,8 @@
     "2026-12-22": 2,
     "2026-12-23": 2,
     "2026-12-24": 2,
-    "2026-12-25": 1
+    "2026-12-25": 1,
+    "2026-12-26": 1
    }
   },
   {
@@ -11629,7 +11632,7 @@
    "path_id": 110295286,
    "title": "en",
    "event": true,
-   "count": 24,
+   "count": 25,
    "daily": {
     "2026-10-07": 2,
     "2026-10-08": 7,
@@ -11640,7 +11643,8 @@
     "2026-10-16": 3,
     "2026-10-17": 1,
     "2026-10-19": 1,
-    "2026-10-27": 1
+    "2026-10-27": 1,
+    "2026-12-25": 1
    }
   },
   {
@@ -11648,7 +11652,7 @@
    "path_id": 110300373,
    "title": "en|name",
    "event": true,
-   "count": 23,
+   "count": 24,
    "daily": {
     "2026-10-07": 2,
     "2026-10-08": 5,
@@ -11661,7 +11665,8 @@
     "2026-10-20": 1,
     "2026-10-23": 1,
     "2026-10-25": 2,
-    "2026-11-03": 1
+    "2026-11-03": 1,
+    "2026-12-25": 1
    }
   },
   {
@@ -15594,6 +15599,18 @@
    }
   },
   {
+   "path": "station/t12/to",
+   "path_id": 112076529,
+   "title": "en|name",
+   "event": true,
+   "count": 3,
+   "daily": {
+    "2026-10-14": 1,
+    "2026-11-06": 1,
+    "2026-12-25": 1
+   }
+  },
+  {
    "path": "station/habib/to",
    "path_id": 112043709,
    "title": "en|name",
@@ -16067,6 +16084,18 @@
    }
   },
   {
+   "path": "station/khashm/from",
+   "path_id": 110300414,
+   "title": "en|name",
+   "event": true,
+   "count": 3,
+   "daily": {
+    "2026-10-07": 1,
+    "2026-10-28": 1,
+    "2026-12-25": 1
+   }
+  },
+  {
    "path": "noresult/from/-",
    "path_id": 110298937,
    "title": "en|minisi",
@@ -16087,6 +16116,17 @@
     "2026-10-07": 1,
     "2026-10-16": 1,
     "2026-10-21": 1
+   }
+  },
+  {
+   "path": "route/officers/sportcity",
+   "path_id": 139281363,
+   "title": "ar|map|ok",
+   "event": true,
+   "count": 2,
+   "daily": {
+    "2026-12-25": 1,
+    "2026-12-26": 1
    }
   },
   {
@@ -16296,6 +16336,17 @@
    "daily": {
     "2026-11-26": 1,
     "2026-11-30": 1
+   }
+  },
+  {
+   "path": "/routes/riyadh-airport-to-olaya-street",
+   "path_id": 127502669,
+   "title": "Riyadh Airport to Olaya Street by metro: Time, Fare and Steps",
+   "event": false,
+   "count": 2,
+   "daily": {
+    "2026-11-26": 1,
+    "2026-12-26": 1
    }
   },
   {
@@ -17409,17 +17460,6 @@
    }
   },
   {
-   "path": "station/t12/to",
-   "path_id": 112076529,
-   "title": "en|name",
-   "event": true,
-   "count": 2,
-   "daily": {
-    "2026-10-14": 1,
-    "2026-11-06": 1
-   }
-  },
-  {
    "path": "route/rajhi/habib",
    "path_id": 112044555,
    "title": "en|map|ok",
@@ -18128,17 +18168,6 @@
    }
   },
   {
-   "path": "station/khashm/from",
-   "path_id": 110300414,
-   "title": "en|name",
-   "event": true,
-   "count": 2,
-   "daily": {
-    "2026-10-07": 1,
-    "2026-10-28": 1
-   }
-  },
-  {
    "path": "place/p_al_othaim_mall_rabwah/from",
    "path_id": 110299344,
    "title": "en|name",
@@ -18169,6 +18198,176 @@
    "daily": {
     "2026-10-07": 1,
     "2026-10-09": 1
+   }
+  },
+  {
+   "path": "route/passport/urubah",
+   "path_id": 139315258,
+   "title": "en|map|ok",
+   "event": true,
+   "count": 1,
+   "daily": {
+    "2026-12-26": 1
+   }
+  },
+  {
+   "path": "route/hamra/sabic",
+   "path_id": 139298858,
+   "title": "en|map|ok",
+   "event": true,
+   "count": 1,
+   "daily": {
+    "2026-12-26": 1
+   }
+  },
+  {
+   "path": "route/aziziah/kafd",
+   "path_id": 139283597,
+   "title": "en|search|ok",
+   "event": true,
+   "count": 1,
+   "daily": {
+    "2026-12-25": 1
+   }
+  },
+  {
+   "path": "station/aziziah/from",
+   "path_id": 139283596,
+   "title": "en|name",
+   "event": true,
+   "count": 1,
+   "daily": {
+    "2026-12-25": 1
+   }
+  },
+  {
+   "path": "view/officers/sportcity",
+   "path_id": 139281401,
+   "title": "ar|details",
+   "event": true,
+   "count": 1,
+   "daily": {
+    "2026-12-25": 1
+   }
+  },
+  {
+   "path": "route/yarmuk/sportcity",
+   "path_id": 139281294,
+   "title": "ar|map|ok",
+   "event": true,
+   "count": 1,
+   "daily": {
+    "2026-12-25": 1
+   }
+  },
+  {
+   "path": "route/yarmuk/ksp",
+   "path_id": 139281073,
+   "title": "ar|map|ok",
+   "event": true,
+   "count": 1,
+   "daily": {
+    "2026-12-25": 1
+   }
+  },
+  {
+   "path": "route/yarmuk/tuwaiq",
+   "path_id": 139281003,
+   "title": "ar|map|ok",
+   "event": true,
+   "count": 1,
+   "daily": {
+    "2026-12-25": 1
+   }
+  },
+  {
+   "path": "route/yarmuk/kfl",
+   "path_id": 139280868,
+   "title": "ar|map|ok",
+   "event": true,
+   "count": 1,
+   "daily": {
+    "2026-12-25": 1
+   }
+  },
+  {
+   "path": "route/yarmuk/dhabab",
+   "path_id": 139280829,
+   "title": "ar|map|ok",
+   "event": true,
+   "count": 1,
+   "daily": {
+    "2026-12-25": 1
+   }
+  },
+  {
+   "path": "route/yarmuk/kafd",
+   "path_id": 139280815,
+   "title": "ar|map|ok",
+   "event": true,
+   "count": 1,
+   "daily": {
+    "2026-12-25": 1
+   }
+  },
+  {
+   "path": "route/yarmuk/uthman",
+   "path_id": 139280722,
+   "title": "ar|map|ok",
+   "event": true,
+   "count": 1,
+   "daily": {
+    "2026-12-25": 1
+   }
+  },
+  {
+   "path": "geo/ok/khaleej",
+   "path_id": 139280464,
+   "title": "ar",
+   "event": true,
+   "count": 1,
+   "daily": {
+    "2026-12-25": 1
+   }
+  },
+  {
+   "path": "route/khashm/uthman",
+   "path_id": 139278368,
+   "title": "ar|search|ok",
+   "event": true,
+   "count": 1,
+   "daily": {
+    "2026-12-25": 1
+   }
+  },
+  {
+   "path": "station/uthman/to",
+   "path_id": 139278367,
+   "title": "ar|name",
+   "event": true,
+   "count": 1,
+   "daily": {
+    "2026-12-25": 1
+   }
+  },
+  {
+   "path": "route/uthman/p_kafd_king_abdullah_financial_district",
+   "path_id": 139278284,
+   "title": "en|search|ok",
+   "event": true,
+   "count": 1,
+   "daily": {
+    "2026-12-25": 1
+   }
+  },
+  {
+   "path": "route/uthman/t12",
+   "path_id": 139278227,
+   "title": "en|search|ok",
+   "event": true,
+   "count": 1,
+   "daily": {
+    "2026-12-25": 1
    }
   },
   {
@@ -19555,16 +19754,6 @@
    "path": "/districts/meakal",
    "path_id": 127579103,
    "title": "Nearest Metro Station to Meakal, Riyadh: Courts Complex, 0.5 km",
-   "event": false,
-   "count": 1,
-   "daily": {
-    "2026-11-26": 1
-   }
-  },
-  {
-   "path": "/routes/riyadh-airport-to-olaya-street",
-   "path_id": 127502669,
-   "title": "Riyadh Airport to Olaya Street by metro: Time, Fare and Steps",
    "event": false,
    "count": 1,
    "daily": {
@@ -26964,9 +27153,9 @@
  ],
  "summary": {
   "_about": "visits = page loads only (events excluded; GoatCounter's own total adds them). visitor_days = visit/new + visit/return, one per browser per day, counted since the visit events exist; only the map page sends them, so people who opened just a station or district page are not in it. events_total = actions inside the map.",
-  "visits": 3417,
-  "events_total": 2177,
-  "goatcounter_total_with_events": 5594,
+  "visits": 3428,
+  "events_total": 2209,
+  "goatcounter_total_with_events": 5637,
   "page_loads_by_day": {
    "2026-10-02": 2,
    "2026-10-03": 9,
@@ -27052,7 +27241,8 @@
    "2026-12-22": 20,
    "2026-12-23": 28,
    "2026-12-24": 29,
-   "2026-12-25": 25
+   "2026-12-25": 32,
+   "2026-12-26": 4
   },
   "visitor_days_by_day": {
    "2026-10-08": 96,
@@ -27132,15 +27322,16 @@
    "2026-12-22": 5,
    "2026-12-23": 6,
    "2026-12-24": 7,
-   "2026-12-25": 5
+   "2026-12-25": 12,
+   "2026-12-26": 2
   },
-  "visitor_days": 890,
-  "return_rate": 0.166,
-  "routes": 578,
+  "visitor_days": 899,
+  "return_rate": 0.165,
+  "routes": 593,
   "routes_not_found": 0,
   "routes_per_visit": 0.17,
-  "routes_per_visitor_day": 0.62,
-  "share_rate": 0.035,
+  "routes_per_visitor_day": 0.63,
+  "share_rate": 0.034,
   "shares": {
    "qr": 3,
    "send": 7,
@@ -27148,7 +27339,7 @@
    "card": 2,
    "whatsapp": 5
   },
-  "failed_search_rate": 0.072,
+  "failed_search_rate": 0.071,
   "failed_searches": [
    {
     "name": "baba sweet",
@@ -27268,14 +27459,14 @@
    }
   ],
   "nearest_station": {
-   "denied": 24,
+   "denied": 25,
    "fail": 10,
-   "ok": 58,
+   "ok": 59,
    "far": 12,
    "outside": 3
   },
   "visitors_new_return": {
-   "new": 742,
+   "new": 751,
    "return": 148
   },
   "top_routes": [
@@ -27343,7 +27534,7 @@
   "top_origins": [
    {
     "name": "uthman",
-    "count": 25
+    "count": 27
    },
    {
     "name": "p_king_khalid_airport_terminals_1_2",
@@ -27385,7 +27576,7 @@
   "top_destinations": [
    {
     "name": "p_kafd_king_abdullah_financial_district",
-    "count": 24
+    "count": 25
    },
    {
     "name": "p_king_khalid_airport_terminals_1_2",
@@ -27400,15 +27591,19 @@
     "count": 18
    },
    {
+    "name": "tuwaiq",
+    "count": 17
+   },
+   {
     "name": "jeddahrd",
     "count": 17
    },
    {
-    "name": "tuwaiq",
-    "count": 16
+    "name": "uthman",
+    "count": 17
    },
    {
-    "name": "uthman",
+    "name": "kafd",
     "count": 15
    },
    {
@@ -27417,11 +27612,7 @@
    },
    {
     "name": "t12",
-    "count": 14
-   },
-   {
-    "name": "alinma",
-    "count": 13
+    "count": 15
    }
   ]
  },
@@ -27429,7 +27620,7 @@
   "/": [
    {
     "name": "(direct or unknown)",
-    "count": 654
+    "count": 662
    },
    {
     "name": "tiktok_ad",
@@ -27472,15 +27663,15 @@
     "count": 3
    },
    {
+    "name": "www.reddit.com",
+    "count": 3
+   },
+   {
     "name": "riyadhmetro.fyi/nearest-station",
     "count": 3
    },
    {
     "name": "search-dra.dt.dbankcloud.com",
-    "count": 2
-   },
-   {
-    "name": "www.reddit.com",
     "count": 2
    },
    {
@@ -27589,7 +27780,7 @@
    },
    {
     "name": "duckduckgo.com",
-    "count": 7
+    "count": 8
    },
    {
     "name": "com.reddit.frontpage",
@@ -28655,7 +28846,7 @@
   "(direct or unknown)": [
    {
     "path": "/",
-    "count": 654
+    "count": 662
    },
    {
     "path": "/ar/map",
@@ -29384,6 +29575,16 @@
     "count": 3
    }
   ],
+  "www.reddit.com": [
+   {
+    "path": "/",
+    "count": 3
+   },
+   {
+    "path": "/map",
+    "count": 1
+   }
+  ],
   "riyadhmetro.fyi/nearest-station": [
    {
     "path": "/",
@@ -29397,16 +29598,6 @@
    },
    {
     "path": "/ar/timings",
-    "count": 1
-   }
-  ],
-  "www.reddit.com": [
-   {
-    "path": "/",
-    "count": 2
-   },
-   {
-    "path": "/map",
     "count": 1
    }
   ],
@@ -29505,7 +29696,7 @@
   "duckduckgo.com": [
    {
     "path": "/map",
-    "count": 7
+    "count": 8
    },
    {
     "path": "/timings",
@@ -29902,7 +30093,7 @@
  "toprefs": [
   {
    "name": "",
-   "count": 2537,
+   "count": 2576,
    "ref_scheme": "o"
   },
   {
@@ -29974,7 +30165,7 @@
   {
    "id": "duckduckgo.com",
    "name": "duckduckgo.com",
-   "count": 31,
+   "count": 32,
    "ref_scheme": "h"
   },
   {
@@ -30035,6 +30226,12 @@
    "id": "riyadhmetro.fyi/ar/stations",
    "name": "riyadhmetro.fyi/ar/stations",
    "count": 9,
+   "ref_scheme": "h"
+  },
+  {
+   "id": "www.reddit.com",
+   "name": "www.reddit.com",
+   "count": 8,
    "ref_scheme": "h"
   },
   {
@@ -30106,12 +30303,6 @@
   {
    "id": "www.ecosia.org",
    "name": "www.ecosia.org",
-   "count": 5,
-   "ref_scheme": "h"
-  },
-  {
-   "id": "www.reddit.com",
-   "name": "www.reddit.com",
    "count": 5,
    "ref_scheme": "h"
   },
@@ -30204,12 +30395,12 @@
   {
    "id": "eng",
    "name": "English",
-   "count": 3801
+   "count": 3824
   },
   {
    "id": "ara",
    "name": "Arabic",
-   "count": 1596
+   "count": 1616
   },
   {
    "id": "(unknown)",
@@ -30296,12 +30487,12 @@
   {
    "id": "SA",
    "name": "Saudi Arabia",
-   "count": 4657
+   "count": 4699
   },
   {
    "id": "US",
    "name": "United States",
-   "count": 176
+   "count": 177
   },
   {
    "id": "GB",
@@ -30548,7 +30739,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 4337
+   "count": 4378
   },
   {
    "id": "tablet",
@@ -30558,7 +30749,7 @@
   {
    "id": "desktop",
    "name": "",
-   "count": 1013
+   "count": 1015
   },
   {
    "id": "desktophd",
@@ -30575,12 +30766,12 @@
   {
    "id": "Chrome",
    "name": "Chrome",
-   "count": 3100
+   "count": 3106
   },
   {
    "id": "Safari",
    "name": "Safari",
-   "count": 2333
+   "count": 2370
   },
   {
    "name": "",
@@ -30596,12 +30787,12 @@
   {
    "id": "iOS",
    "name": "iOS",
-   "count": 2358
+   "count": 2395
   },
   {
    "id": "Android",
    "name": "Android",
-   "count": 2037
+   "count": 2043
   },
   {
    "id": "Windows",
