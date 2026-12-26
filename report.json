@@ -1,11 +1,11 @@
 {
  "host": "riyadhmetro.fyi",
- "generated": "2026-12-25",
+ "generated": "2026-12-26",
  "gsc_period": [
-  "2026-11-27",
-  "2026-12-25"
+  "2026-11-28",
+  "2026-12-26"
  ],
- "index_checked": "2026-12-25T07:44:56Z",
+ "index_checked": "2026-12-26T07:23:02Z",
  "low_ctr_queries": [
   {
    "query": "metro map riyadh",
@@ -17,19 +17,19 @@
   },
   {
    "query": "metro riyadh map",
-   "impressions": 48,
+   "impressions": 50,
    "clicks": 0,
-   "position": 2.9,
+   "position": 2.8,
    "page": "/",
-   "lost_clicks": 4.8
+   "lost_clicks": 5.0
   },
   {
    "query": "riyadh metro map pdf",
-   "impressions": 13,
+   "impressions": 12,
    "clicks": 0,
    "position": 1,
    "page": "/",
-   "lost_clicks": 3.64
+   "lost_clicks": 3.36
   },
   {
    "query": "riyadh metro map",
@@ -110,6 +110,14 @@
    "position": 1,
    "page": "/ar/map/",
    "lost_clicks": 0.84
+  },
+  {
+   "query": "خريطة مترو الرياض hd",
+   "impressions": 4,
+   "clicks": 0,
+   "position": 2,
+   "page": "/map/",
+   "lost_clicks": 0.6
   },
   {
    "query": "clear picture",
@@ -203,18 +211,18 @@
  "pages_no_clicks": [
   {
    "page": "/stations/",
-   "impressions": 51,
-   "position": 40.5
+   "impressions": 50,
+   "position": 41.3
   },
   {
    "page": "/ar/map/",
-   "impressions": 32,
-   "position": 3.3
+   "impressions": 39,
+   "position": 3.1
   },
   {
    "page": "/ar/districts/middle-oraija/",
-   "impressions": 29,
-   "position": 3.4
+   "impressions": 28,
+   "position": 3.5
   },
   {
    "page": "/lines/blue-line/",
@@ -222,14 +230,14 @@
    "position": 4.4
   },
   {
+   "page": "/destinations/al-othaim-mall/",
+   "impressions": 19,
+   "position": 21.7
+  },
+  {
    "page": "/ar/districts/al-shohda/",
    "impressions": 18,
    "position": 3.3
-  },
-  {
-   "page": "/destinations/al-othaim-mall/",
-   "impressions": 18,
-   "position": 22.1
   },
   {
    "page": "/ar/districts/al-khalidiyah/",
@@ -238,23 +246,23 @@
   },
   {
    "page": "/ar/districts/west-oraija/",
-   "impressions": 16,
-   "position": 8.7
-  },
-  {
-   "page": "/destinations/smc-hospital/",
-   "impressions": 13,
-   "position": 13.1
+   "impressions": 15,
+   "position": 9
   },
   {
    "page": "/ar/destinations/haraj-bin-qasim/",
-   "impressions": 12,
-   "position": 6.7
+   "impressions": 11,
+   "position": 6.5
   },
   {
-   "page": "/ar/districts/east-umm-al-hamam/",
-   "impressions": 12,
-   "position": 5.6
+   "page": "/ar/stations/king-fahad-stadium/",
+   "impressions": 11,
+   "position": 7.6
+  },
+  {
+   "page": "/destinations/smc-hospital/",
+   "impressions": 11,
+   "position": 14.1
   },
   {
    "page": "/ar/destinations/taibah-markets/",
@@ -262,19 +270,19 @@
    "position": 9.7
   },
   {
-   "page": "/ar/districts/ar-rabwah/",
+   "page": "/ar/districts/east-umm-al-hamam/",
    "impressions": 10,
-   "position": 7.8
-  },
-  {
-   "page": "/ar/stations/king-fahad-stadium/",
-   "impressions": 10,
-   "position": 8.2
+   "position": 4.8
   },
   {
    "page": "/destinations/al-shuhada-park/",
    "impressions": 10,
    "position": 30.3
+  },
+  {
+   "page": "/destinations/king-abdullah-park/",
+   "impressions": 10,
+   "position": 20.2
   }
  ],
  "index_by_type": {
@@ -334,8 +342,8 @@
    "not_checked": 0
   },
   "en districts": {
-   "indexed": 114,
-   "not_indexed": 3,
+   "indexed": 115,
+   "not_indexed": 2,
    "not_checked": 0
   },
   "en home": {
@@ -374,8 +382,8 @@
    "not_checked": 0
   },
   "en stations": {
-   "indexed": 82,
-   "not_indexed": 2,
+   "indexed": 81,
+   "not_indexed": 3,
    "not_checked": 0
   },
   "en timings": {
@@ -385,17 +393,15 @@
   }
  },
  "request_today": [
-  "https://riyadhmetro.fyi/destinations/alfaisal-university/",
-  "https://riyadhmetro.fyi/destinations/riyadh-dry-port/",
-  "https://riyadhmetro.fyi/stations/al-rajhi-grand-mosque/"
+  "https://riyadhmetro.fyi/stations/king-fahad-stadium/"
  ],
  "languages": {
   "en": {
-   "impressions": 601,
+   "impressions": 600,
    "clicks": 1
   },
   "ar": {
-   "impressions": 122,
+   "impressions": 129,
    "clicks": 3
   }
  },
@@ -429,7 +435,8 @@
   "https://riyadhmetro.fyi/destinations/security-forces-hospital/": "2026-12-24",
   "https://riyadhmetro.fyi/destinations/alfaisal-university/": "2026-12-25",
   "https://riyadhmetro.fyi/destinations/riyadh-dry-port/": "2026-12-25",
-  "https://riyadhmetro.fyi/stations/al-rajhi-grand-mosque/": "2026-12-25"
+  "https://riyadhmetro.fyi/stations/al-rajhi-grand-mosque/": "2026-12-25",
+  "https://riyadhmetro.fyi/stations/king-fahad-stadium/": "2026-12-26"
  },
  "_about": "Built by tools/gsc_report.py from gsc.json and gsc_index.json. Positions are averages over the period; lost_clicks = impressions x typical CTR for that position - clicks (a ranking aid, not a forecast)."
 }

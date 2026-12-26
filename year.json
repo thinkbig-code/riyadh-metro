@@ -1,12 +1,12 @@
 {
  "site": "https://riyadhmetro.goatcounter.com",
- "generated": "2026-12-26T03:24:00Z",
+ "generated": "2026-12-26T07:20:55Z",
  "start": "2025-12-26",
  "end": "2026-12-27",
  "total": {
-  "total": 5645,
-  "total_events": 2213,
-  "total_utc": 5645,
+  "total": 5649,
+  "total_events": 2215,
+  "total_utc": 5649,
   "stats": [
    {
     "day": "2025-12-26",
@@ -10248,7 +10248,7 @@
      1
     ],
     "daily": 13,
-    "monthly": 850
+    "monthly": 854
    },
    {
     "day": "2026-12-02",
@@ -10972,7 +10972,7 @@
      5
     ],
     "daily": 73,
-    "weekly": 90
+    "weekly": 94
    },
    {
     "day": "2026-12-26",
@@ -10986,7 +10986,7 @@
      1,
      0,
      0,
-     0,
+     4,
      0,
      0,
      0,
@@ -11002,7 +11002,7 @@
      0,
      0
     ],
-    "daily": 17
+    "daily": 21
    },
    {
     "day": "2026-12-27",
@@ -11042,7 +11042,7 @@
    "path_id": 109278741,
    "title": "Interactive Riyadh Metro Map: all 6 lines",
    "event": false,
-   "count": 993,
+   "count": 994,
    "daily": {
     "2026-10-02": 2,
     "2026-10-03": 9,
@@ -11127,7 +11127,7 @@
     "2026-12-23": 5,
     "2026-12-24": 7,
     "2026-12-25": 12,
-    "2026-12-26": 4
+    "2026-12-26": 5
    }
   },
   {
@@ -11135,7 +11135,7 @@
    "path_id": 110432364,
    "title": "en",
    "event": true,
-   "count": 752,
+   "count": 753,
    "daily": {
     "2026-10-08": 96,
     "2026-10-09": 47,
@@ -11212,7 +11212,7 @@
     "2026-12-23": 6,
     "2026-12-24": 6,
     "2026-12-25": 11,
-    "2026-12-26": 3
+    "2026-12-26": 4
    }
   },
   {
@@ -11338,7 +11338,7 @@
    "path_id": 110710457,
    "title": "Riyadh Metro Map 2026: All Lines and Stations (Image and Interactive)",
    "event": false,
-   "count": 122,
+   "count": 123,
    "daily": {
     "2026-10-09": 2,
     "2026-10-10": 3,
@@ -11398,7 +11398,7 @@
     "2026-12-23": 2,
     "2026-12-24": 2,
     "2026-12-25": 1,
-    "2026-12-26": 1
+    "2026-12-26": 2
    }
   },
   {
@@ -18203,6 +18203,16 @@
    "daily": {
     "2026-10-07": 1,
     "2026-10-09": 1
+   }
+  },
+  {
+   "path": "geo/ok/moe",
+   "path_id": 139384542,
+   "title": "ar",
+   "event": true,
+   "count": 1,
+   "daily": {
+    "2026-12-26": 1
    }
   },
   {
@@ -27158,9 +27168,9 @@
  ],
  "summary": {
   "_about": "visits = page loads only (events excluded; GoatCounter's own total adds them). visitor_days = visit/new + visit/return, one per browser per day, counted since the visit events exist; only the map page sends them, so people who opened just a station or district page are not in it. events_total = actions inside the map.",
-  "visits": 3432,
-  "events_total": 2213,
-  "goatcounter_total_with_events": 5645,
+  "visits": 3434,
+  "events_total": 2215,
+  "goatcounter_total_with_events": 5649,
   "page_loads_by_day": {
    "2026-10-02": 2,
    "2026-10-03": 9,
@@ -27247,7 +27257,7 @@
    "2026-12-23": 28,
    "2026-12-24": 29,
    "2026-12-25": 32,
-   "2026-12-26": 8
+   "2026-12-26": 10
   },
   "visitor_days_by_day": {
    "2026-10-08": 96,
@@ -27328,9 +27338,9 @@
    "2026-12-23": 6,
    "2026-12-24": 7,
    "2026-12-25": 12,
-   "2026-12-26": 4
+   "2026-12-26": 5
   },
-  "visitor_days": 901,
+  "visitor_days": 902,
   "return_rate": 0.165,
   "routes": 594,
   "routes_not_found": 0,
@@ -27466,12 +27476,12 @@
   "nearest_station": {
    "denied": 25,
    "fail": 10,
-   "ok": 59,
+   "ok": 60,
    "far": 12,
    "outside": 3
   },
   "visitors_new_return": {
-   "new": 752,
+   "new": 753,
    "return": 149
   },
   "top_routes": [
@@ -27637,7 +27647,7 @@
    },
    {
     "name": "chatgpt.com",
-    "count": 29
+    "count": 30
    },
    {
     "name": "Google",
@@ -27773,7 +27783,7 @@
    },
    {
     "name": "www.bing.com",
-    "count": 26
+    "count": 27
    },
    {
     "name": "chatgpt.com",
@@ -29045,7 +29055,7 @@
   "chatgpt.com": [
    {
     "path": "/",
-    "count": 29
+    "count": 30
    },
    {
     "path": "/ar/destinations/al-maigliah-market",
@@ -29479,7 +29489,7 @@
   "www.bing.com": [
    {
     "path": "/map",
-    "count": 26
+    "count": 27
    },
    {
     "path": "/ar/map",
@@ -30098,7 +30108,7 @@
  "toprefs": [
   {
    "name": "",
-   "count": 2583,
+   "count": 2585,
    "ref_scheme": "o"
   },
   {
@@ -30110,7 +30120,7 @@
   {
    "id": "chatgpt.com",
    "name": "chatgpt.com",
-   "count": 520,
+   "count": 521,
    "ref_scheme": "c"
   },
   {
@@ -30122,7 +30132,7 @@
   {
    "id": "www.bing.com",
    "name": "www.bing.com",
-   "count": 197,
+   "count": 198,
    "ref_scheme": "h"
   },
   {
@@ -30400,7 +30410,7 @@
   {
    "id": "eng",
    "name": "English",
-   "count": 3826
+   "count": 3830
   },
   {
    "id": "ara",
@@ -30492,7 +30502,7 @@
   {
    "id": "SA",
    "name": "Saudi Arabia",
-   "count": 4704
+   "count": 4708
   },
   {
    "id": "US",
@@ -30744,7 +30754,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 4384
+   "count": 4387
   },
   {
    "id": "tablet",
@@ -30754,7 +30764,7 @@
   {
    "id": "desktop",
    "name": "",
-   "count": 1015
+   "count": 1016
   },
   {
    "id": "desktophd",
@@ -30771,12 +30781,12 @@
   {
    "id": "Chrome",
    "name": "Chrome",
-   "count": 3113
+   "count": 3114
   },
   {
    "id": "Safari",
    "name": "Safari",
-   "count": 2371
+   "count": 2374
   },
   {
    "name": "",
@@ -30792,7 +30802,7 @@
   {
    "id": "iOS",
    "name": "iOS",
-   "count": 2396
+   "count": 2399
   },
   {
    "id": "Android",
@@ -30802,7 +30812,7 @@
   {
    "id": "Windows",
    "name": "Windows",
-   "count": 915
+   "count": 916
   },
   {
    "id": "macOS",
