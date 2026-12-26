@@ -1,12 +1,12 @@
 {
  "site": "https://riyadhmetro.goatcounter.com",
- "generated": "2026-12-26T07:20:55Z",
+ "generated": "2026-12-26T10:38:51Z",
  "start": "2025-12-26",
  "end": "2026-12-27",
  "total": {
-  "total": 5649,
-  "total_events": 2215,
-  "total_utc": 5649,
+  "total": 5654,
+  "total_events": 2216,
+  "total_utc": 5654,
   "stats": [
    {
     "day": "2025-12-26",
@@ -10248,7 +10248,7 @@
      1
     ],
     "daily": 13,
-    "monthly": 854
+    "monthly": 859
    },
    {
     "day": "2026-12-02",
@@ -10972,7 +10972,7 @@
      5
     ],
     "daily": 73,
-    "weekly": 94
+    "weekly": 99
    },
    {
     "day": "2026-12-26",
@@ -10988,10 +10988,10 @@
      0,
      4,
      0,
+     1,
      0,
-     0,
-     0,
-     0,
+     2,
+     2,
      0,
      0,
      0,
@@ -11002,7 +11002,7 @@
      0,
      0
     ],
-    "daily": 21
+    "daily": 26
    },
    {
     "day": "2026-12-27",
@@ -11135,7 +11135,7 @@
    "path_id": 110432364,
    "title": "en",
    "event": true,
-   "count": 753,
+   "count": 754,
    "daily": {
     "2026-10-08": 96,
     "2026-10-09": 47,
@@ -11212,7 +11212,7 @@
     "2026-12-23": 6,
     "2026-12-24": 6,
     "2026-12-25": 11,
-    "2026-12-26": 4
+    "2026-12-26": 5
    }
   },
   {
@@ -11220,7 +11220,7 @@
    "path_id": 110886300,
    "title": "خريطة مترو الرياض 2026: جميع المسارات والمحطات (صورة وخريطة تفاعلية)",
    "event": false,
-   "count": 210,
+   "count": 211,
    "daily": {
     "2026-10-10": 2,
     "2026-10-11": 3,
@@ -11260,7 +11260,8 @@
     "2026-12-06": 1,
     "2026-12-09": 1,
     "2026-12-23": 1,
-    "2026-12-24": 1
+    "2026-12-24": 1,
+    "2026-12-26": 1
    }
   },
   {
@@ -11406,7 +11407,7 @@
    "path_id": 110284017,
    "title": "خريطة مترو الرياض ومخطط الرحلات: المسارات الستة",
    "event": false,
-   "count": 97,
+   "count": 98,
    "daily": {
     "2026-10-07": 1,
     "2026-10-10": 1,
@@ -11453,7 +11454,8 @@
     "2026-12-21": 4,
     "2026-12-22": 3,
     "2026-12-23": 1,
-    "2026-12-24": 1
+    "2026-12-24": 1,
+    "2026-12-26": 1
    }
   },
   {
@@ -12232,6 +12234,25 @@
    }
   },
   {
+   "path": "/ar/stations",
+   "path_id": 112000986,
+   "title": "محطات مترو الرياض: القائمة الكاملة للمسارات الستة",
+   "event": false,
+   "count": 11,
+   "daily": {
+    "2026-10-14": 2,
+    "2026-10-21": 1,
+    "2026-10-22": 1,
+    "2026-10-23": 1,
+    "2026-10-24": 1,
+    "2026-10-31": 1,
+    "2026-11-03": 1,
+    "2026-11-23": 1,
+    "2026-11-29": 1,
+    "2026-12-26": 1
+   }
+  },
+  {
    "path": "/ar/districts/al-muhammadiyah",
    "path_id": 110846046,
    "title": "أقرب محطة مترو لحي المحمدية في الرياض: محطة التخصصي، 1.1 كم",
@@ -12327,24 +12348,6 @@
     "2026-11-11": 1,
     "2026-11-16": 2,
     "2026-12-08": 1
-   }
-  },
-  {
-   "path": "/ar/stations",
-   "path_id": 112000986,
-   "title": "محطات مترو الرياض: القائمة الكاملة للمسارات الستة",
-   "event": false,
-   "count": 10,
-   "daily": {
-    "2026-10-14": 2,
-    "2026-10-21": 1,
-    "2026-10-22": 1,
-    "2026-10-23": 1,
-    "2026-10-24": 1,
-    "2026-10-31": 1,
-    "2026-11-03": 1,
-    "2026-11-23": 1,
-    "2026-11-29": 1
    }
   },
   {
@@ -13133,6 +13136,20 @@
    }
   },
   {
+   "path": "/stations/al-wizarat",
+   "path_id": 117348000,
+   "title": "Al Wizarat Metro Station, Riyadh: Green Line, No. 72",
+   "event": false,
+   "count": 6,
+   "daily": {
+    "2026-11-01": 1,
+    "2026-11-11": 1,
+    "2026-11-25": 2,
+    "2026-12-15": 1,
+    "2026-12-26": 1
+   }
+  },
+  {
    "path": "/ar/destinations/riyadh-railway-station",
    "path_id": 116780654,
    "title": "محطة مترو محطة قطار الرياض: محطة سكة الحديد، دقيقتان سيراً",
@@ -13596,19 +13613,6 @@
     "2026-12-06": 1,
     "2026-12-17": 1,
     "2026-12-21": 1
-   }
-  },
-  {
-   "path": "/stations/al-wizarat",
-   "path_id": 117348000,
-   "title": "Al Wizarat Metro Station, Riyadh: Green Line, No. 72",
-   "event": false,
-   "count": 5,
-   "daily": {
-    "2026-11-01": 1,
-    "2026-11-11": 1,
-    "2026-11-25": 2,
-    "2026-12-15": 1
    }
   },
   {
@@ -27168,9 +27172,9 @@
  ],
  "summary": {
   "_about": "visits = page loads only (events excluded; GoatCounter's own total adds them). visitor_days = visit/new + visit/return, one per browser per day, counted since the visit events exist; only the map page sends them, so people who opened just a station or district page are not in it. events_total = actions inside the map.",
-  "visits": 3434,
-  "events_total": 2215,
-  "goatcounter_total_with_events": 5649,
+  "visits": 3438,
+  "events_total": 2216,
+  "goatcounter_total_with_events": 5654,
   "page_loads_by_day": {
    "2026-10-02": 2,
    "2026-10-03": 9,
@@ -27257,7 +27261,7 @@
    "2026-12-23": 28,
    "2026-12-24": 29,
    "2026-12-25": 32,
-   "2026-12-26": 10
+   "2026-12-26": 14
   },
   "visitor_days_by_day": {
    "2026-10-08": 96,
@@ -27338,9 +27342,9 @@
    "2026-12-23": 6,
    "2026-12-24": 7,
    "2026-12-25": 12,
-   "2026-12-26": 5
+   "2026-12-26": 6
   },
-  "visitor_days": 902,
+  "visitor_days": 903,
   "return_rate": 0.165,
   "routes": 594,
   "routes_not_found": 0,
@@ -27481,7 +27485,7 @@
    "outside": 3
   },
   "visitors_new_return": {
-   "new": 753,
+   "new": 754,
    "return": 149
   },
   "top_routes": [
@@ -27733,7 +27737,7 @@
    },
    {
     "name": "riyadhmetro.fyi/ar/stations",
-    "count": 3
+    "count": 4
    },
    {
     "name": "Yahoo",
@@ -27860,12 +27864,12 @@
     "count": 11
    },
    {
-    "name": "riyadhmetro.fyi",
+    "name": "Google",
     "count": 4
    },
    {
-    "name": "Google",
-    "count": 3
+    "name": "riyadhmetro.fyi",
+    "count": 4
    },
    {
     "name": "riyadhmetro.fyi/ar/timings",
@@ -28500,6 +28504,48 @@
     "count": 2
    }
   ],
+  "/ar/stations": [
+   {
+    "name": "(direct or unknown)",
+    "count": 2
+   },
+   {
+    "name": "www.bing.com",
+    "count": 1
+   },
+   {
+    "name": "riyadhmetro.fyi/ar/map",
+    "count": 1
+   },
+   {
+    "name": "riyadhmetro.fyi/ar/stations/al-malaz",
+    "count": 1
+   },
+   {
+    "name": "riyadhmetro.fyi/ar/nearest-station",
+    "count": 1
+   },
+   {
+    "name": "riyadhmetro.fyi/ar/districts",
+    "count": 1
+   },
+   {
+    "name": "riyadhmetro.fyi/ar/stations/qasr-al-hokm",
+    "count": 1
+   },
+   {
+    "name": "riyadhmetro.fyi/ar/stations/salahaddin",
+    "count": 1
+   },
+   {
+    "name": "riyadhmetro.fyi/ar/districts/ar-rabwah",
+    "count": 1
+   },
+   {
+    "name": "riyadhmetro.fyi/ar/districts/al-maizalah",
+    "count": 1
+   }
+  ],
   "/ar/districts/al-muhammadiyah": [
    {
     "name": "Google",
@@ -28569,48 +28615,6 @@
    },
    {
     "name": "riyadhmetro.fyi/ar/stations",
-    "count": 1
-   }
-  ],
-  "/ar/stations": [
-   {
-    "name": "(direct or unknown)",
-    "count": 1
-   },
-   {
-    "name": "www.bing.com",
-    "count": 1
-   },
-   {
-    "name": "riyadhmetro.fyi/ar/map",
-    "count": 1
-   },
-   {
-    "name": "riyadhmetro.fyi/ar/stations/al-malaz",
-    "count": 1
-   },
-   {
-    "name": "riyadhmetro.fyi/ar/nearest-station",
-    "count": 1
-   },
-   {
-    "name": "riyadhmetro.fyi/ar/districts",
-    "count": 1
-   },
-   {
-    "name": "riyadhmetro.fyi/ar/stations/qasr-al-hokm",
-    "count": 1
-   },
-   {
-    "name": "riyadhmetro.fyi/ar/stations/salahaddin",
-    "count": 1
-   },
-   {
-    "name": "riyadhmetro.fyi/ar/districts/ar-rabwah",
-    "count": 1
-   },
-   {
-    "name": "riyadhmetro.fyi/ar/districts/al-maizalah",
     "count": 1
    }
   ],
@@ -28952,6 +28956,10 @@
     "count": 2
    },
    {
+    "path": "/ar/stations",
+    "count": 2
+   },
+   {
     "path": "/ar/districts/al-muhammadiyah",
     "count": 2
    },
@@ -29001,10 +29009,6 @@
    },
    {
     "path": "/ar/stations/western-station",
-    "count": 1
-   },
-   {
-    "path": "/ar/stations",
     "count": 1
    },
    {
@@ -29376,6 +29380,10 @@
     "count": 5
    },
    {
+    "path": "/ar.html",
+    "count": 4
+   },
+   {
     "path": "/ar/districts/al-yasmeen",
     "count": 4
    },
@@ -29390,10 +29398,6 @@
    {
     "path": "/ar/districts/ghobairah",
     "count": 4
-   },
-   {
-    "path": "/ar.html",
-    "count": 3
    },
    {
     "path": "/timings",
@@ -29568,11 +29572,11 @@
     "count": 1
    },
    {
-    "path": "/ar/districts/al-uraija",
+    "path": "/ar/stations",
     "count": 1
    },
    {
-    "path": "/ar/stations",
+    "path": "/ar/districts/al-uraija",
     "count": 1
    },
    {
@@ -29697,7 +29701,7 @@
   "riyadhmetro.fyi/ar/stations": [
    {
     "path": "/ar/map",
-    "count": 3
+    "count": 4
    },
    {
     "path": "/ar/timings",
@@ -30108,13 +30112,13 @@
  "toprefs": [
   {
    "name": "",
-   "count": 2585,
+   "count": 2586,
    "ref_scheme": "o"
   },
   {
    "id": "Google",
    "name": "Google",
-   "count": 1153,
+   "count": 1155,
    "ref_scheme": "g"
   },
   {
@@ -30180,7 +30184,7 @@
   {
    "id": "duckduckgo.com",
    "name": "duckduckgo.com",
-   "count": 32,
+   "count": 33,
    "ref_scheme": "h"
   },
   {
@@ -30214,6 +30218,12 @@
    "ref_scheme": "h"
   },
   {
+   "id": "riyadhmetro.fyi/ar/stations",
+   "name": "riyadhmetro.fyi/ar/stations",
+   "count": 10,
+   "ref_scheme": "h"
+  },
+  {
    "id": "riyadhmetro.fyi/lines/orange-line",
    "name": "riyadhmetro.fyi/lines/orange-line",
    "count": 10,
@@ -30234,12 +30244,6 @@
   {
    "id": "riyadhmetro.fyi/stations",
    "name": "riyadhmetro.fyi/stations",
-   "count": 9,
-   "ref_scheme": "h"
-  },
-  {
-   "id": "riyadhmetro.fyi/ar/stations",
-   "name": "riyadhmetro.fyi/ar/stations",
    "count": 9,
    "ref_scheme": "h"
   },
@@ -30410,12 +30414,12 @@
   {
    "id": "eng",
    "name": "English",
-   "count": 3830
+   "count": 3833
   },
   {
    "id": "ara",
    "name": "Arabic",
-   "count": 1621
+   "count": 1623
   },
   {
    "id": "(unknown)",
@@ -30502,7 +30506,7 @@
   {
    "id": "SA",
    "name": "Saudi Arabia",
-   "count": 4708
+   "count": 4713
   },
   {
    "id": "US",
@@ -30754,7 +30758,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 4387
+   "count": 4392
   },
   {
    "id": "tablet",
@@ -30781,12 +30785,12 @@
   {
    "id": "Chrome",
    "name": "Chrome",
-   "count": 3114
+   "count": 3117
   },
   {
    "id": "Safari",
    "name": "Safari",
-   "count": 2374
+   "count": 2376
   },
   {
    "name": "",
@@ -30802,12 +30806,12 @@
   {
    "id": "iOS",
    "name": "iOS",
-   "count": 2399
+   "count": 2401
   },
   {
    "id": "Android",
    "name": "Android",
-   "count": 2048
+   "count": 2051
   },
   {
    "id": "Windows",
