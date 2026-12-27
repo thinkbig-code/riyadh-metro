@@ -1,12 +1,12 @@
 {
  "site": "https://riyadhmetro.goatcounter.com",
- "generated": "2026-12-27T00:05:54Z",
+ "generated": "2026-12-27T06:36:35Z",
  "start": "2025-12-27",
  "end": "2026-12-28",
  "total": {
-  "total": 5702,
-  "total_events": 2243,
-  "total_utc": 5702,
+  "total": 5715,
+  "total_events": 2250,
+  "total_utc": 5715,
   "stats": [
    {
     "day": "2025-12-27",
@@ -10219,7 +10219,7 @@
      1
     ],
     "daily": 13,
-    "monthly": 907
+    "monthly": 920
    },
    {
     "day": "2026-12-02",
@@ -10973,7 +10973,7 @@
      3
     ],
     "daily": 61,
-    "weekly": 74
+    "weekly": 87
    },
    {
     "day": "2026-12-27",
@@ -10984,11 +10984,11 @@
      5,
      0,
      0,
+     3,
+     2,
      0,
-     0,
-     0,
-     0,
-     0,
+     2,
+     6,
      0,
      0,
      0,
@@ -11003,7 +11003,7 @@
      0,
      0
     ],
-    "daily": 13
+    "daily": 26
    },
    {
     "day": "2026-12-28",
@@ -11043,7 +11043,7 @@
    "path_id": 109278741,
    "title": "Interactive Riyadh Metro Map: all 6 lines",
    "event": false,
-   "count": 1003,
+   "count": 1004,
    "daily": {
     "2026-10-02": 2,
     "2026-10-03": 9,
@@ -11129,7 +11129,7 @@
     "2026-12-24": 7,
     "2026-12-25": 12,
     "2026-12-26": 12,
-    "2026-12-27": 2
+    "2026-12-27": 3
    }
   },
   {
@@ -11137,7 +11137,7 @@
    "path_id": 110432364,
    "title": "en",
    "event": true,
-   "count": 759,
+   "count": 761,
    "daily": {
     "2026-10-08": 96,
     "2026-10-09": 47,
@@ -11215,7 +11215,7 @@
     "2026-12-24": 6,
     "2026-12-25": 11,
     "2026-12-26": 9,
-    "2026-12-27": 1
+    "2026-12-27": 3
    }
   },
   {
@@ -11272,7 +11272,7 @@
    "path_id": 110708664,
    "title": "en",
    "event": true,
-   "count": 153,
+   "count": 154,
    "daily": {
     "2026-10-09": 2,
     "2026-10-10": 4,
@@ -11335,7 +11335,7 @@
     "2026-12-24": 1,
     "2026-12-25": 1,
     "2026-12-26": 4,
-    "2026-12-27": 1
+    "2026-12-27": 2
    }
   },
   {
@@ -11411,7 +11411,7 @@
    "path_id": 110284017,
    "title": "خريطة مترو الرياض ومخطط الرحلات: المسارات الستة",
    "event": false,
-   "count": 98,
+   "count": 100,
    "daily": {
     "2026-10-07": 1,
     "2026-10-10": 1,
@@ -11459,7 +11459,8 @@
     "2026-12-22": 3,
     "2026-12-23": 1,
     "2026-12-24": 1,
-    "2026-12-26": 1
+    "2026-12-26": 1,
+    "2026-12-27": 2
    }
   },
   {
@@ -11939,7 +11940,7 @@
    "path_id": 114059743,
    "title": "أقرب محطة مترو لحي الريان في الرياض: محطة طريق هارون الرشيد، 3.4 كم",
    "event": false,
-   "count": 14,
+   "count": 15,
    "daily": {
     "2026-10-22": 1,
     "2026-10-23": 1,
@@ -11952,7 +11953,8 @@
     "2026-12-06": 1,
     "2026-12-16": 1,
     "2026-12-18": 1,
-    "2026-12-19": 1
+    "2026-12-19": 1,
+    "2026-12-27": 1
    }
   },
   {
@@ -12453,6 +12455,24 @@
    }
   },
   {
+   "path": "/ar/districts/al-nuzha",
+   "path_id": 114063834,
+   "title": "أقرب محطة مترو لحي النزهة في الرياض: محطة النزهة، 1.1 كم",
+   "event": false,
+   "count": 9,
+   "daily": {
+    "2026-10-22": 1,
+    "2026-10-24": 1,
+    "2026-11-01": 1,
+    "2026-11-04": 1,
+    "2026-11-10": 1,
+    "2026-12-04": 1,
+    "2026-12-10": 1,
+    "2026-12-16": 1,
+    "2026-12-27": 1
+   }
+  },
+  {
    "path": "/destinations/al-nakheel-mall",
    "path_id": 113432636,
    "title": "Al Nakheel Mall Metro Station: Riyadh Exhibition Center (Red Line)",
@@ -12688,23 +12708,6 @@
     "2026-12-10": 2,
     "2026-12-12": 1,
     "2026-12-15": 1
-   }
-  },
-  {
-   "path": "/ar/districts/al-nuzha",
-   "path_id": 114063834,
-   "title": "أقرب محطة مترو لحي النزهة في الرياض: محطة النزهة، 1.1 كم",
-   "event": false,
-   "count": 8,
-   "daily": {
-    "2026-10-22": 1,
-    "2026-10-24": 1,
-    "2026-11-01": 1,
-    "2026-11-04": 1,
-    "2026-11-10": 1,
-    "2026-12-04": 1,
-    "2026-12-10": 1,
-    "2026-12-16": 1
    }
   },
   {
@@ -13625,6 +13628,20 @@
    }
   },
   {
+   "path": "/ar/stations/ad-douh",
+   "path_id": 118038647,
+   "title": "محطة الدوح، مترو الرياض: المسار البرتقالي (رقم 42)",
+   "event": false,
+   "count": 5,
+   "daily": {
+    "2026-11-03": 1,
+    "2026-11-11": 1,
+    "2026-11-12": 1,
+    "2026-12-21": 1,
+    "2026-12-27": 1
+   }
+  },
+  {
    "path": "/ar/stations/harun-ar-rashid-road",
    "path_id": 117982322,
    "title": "محطة طريق هارون الرشيد، مترو الرياض: المسار البرتقالي (رقم 57)",
@@ -14161,19 +14178,6 @@
     "2026-11-04": 1,
     "2026-12-06": 2,
     "2026-12-22": 1
-   }
-  },
-  {
-   "path": "/ar/stations/ad-douh",
-   "path_id": 118038647,
-   "title": "محطة الدوح، مترو الرياض: المسار البرتقالي (رقم 42)",
-   "event": false,
-   "count": 4,
-   "daily": {
-    "2026-11-03": 1,
-    "2026-11-11": 1,
-    "2026-11-12": 1,
-    "2026-12-21": 1
    }
   },
   {
@@ -17804,6 +17808,17 @@
    }
   },
   {
+   "path": "station/hokm/from",
+   "path_id": 110881699,
+   "title": "en|name",
+   "event": true,
+   "count": 2,
+   "daily": {
+    "2026-10-10": 1,
+    "2026-12-27": 1
+   }
+  },
+  {
    "path": "route/p_king_khalid_airport_terminals_1_2/p_kingdom_centre",
    "path_id": 110802061,
    "title": "ar|link|ok",
@@ -18279,6 +18294,36 @@
    "daily": {
     "2026-10-07": 1,
     "2026-10-09": 1
+   }
+  },
+  {
+   "path": "route/hokm/p_al_nakheel_mall",
+   "path_id": 139646088,
+   "title": "ar|search|ok",
+   "event": true,
+   "count": 1,
+   "daily": {
+    "2026-12-27": 1
+   }
+  },
+  {
+   "path": "place/p_al_nakheel_mall/to",
+   "path_id": 139645968,
+   "title": "ar|name",
+   "event": true,
+   "count": 1,
+   "daily": {
+    "2026-12-27": 1
+   }
+  },
+  {
+   "path": "route/baida/uthman",
+   "path_id": 139599824,
+   "title": "en|map|ok",
+   "event": true,
+   "count": 1,
+   "daily": {
+    "2026-12-27": 1
    }
   },
   {
@@ -24722,16 +24767,6 @@
    }
   },
   {
-   "path": "station/hokm/from",
-   "path_id": 110881699,
-   "title": "en|name",
-   "event": true,
-   "count": 1,
-   "daily": {
-    "2026-10-10": 1
-   }
-  },
-  {
    "path": "view/dhabab/hokm",
    "path_id": 110854126,
    "title": "en|details",
@@ -27284,9 +27319,9 @@
  ],
  "summary": {
   "_about": "visits = page loads only (events excluded; GoatCounter's own total adds them). visitor_days = visit/new + visit/return, one per browser per day, counted since the visit events exist; only the map page sends them, so people who opened just a station or district page are not in it. events_total = actions inside the map.",
-  "visits": 3459,
-  "events_total": 2243,
-  "goatcounter_total_with_events": 5702,
+  "visits": 3465,
+  "events_total": 2250,
+  "goatcounter_total_with_events": 5715,
   "page_loads_by_day": {
    "2026-10-02": 2,
    "2026-10-03": 9,
@@ -27374,7 +27409,7 @@
    "2026-12-24": 29,
    "2026-12-25": 32,
    "2026-12-26": 33,
-   "2026-12-27": 2
+   "2026-12-27": 8
   },
   "visitor_days_by_day": {
    "2026-10-08": 96,
@@ -27456,11 +27491,11 @@
    "2026-12-24": 7,
    "2026-12-25": 12,
    "2026-12-26": 13,
-   "2026-12-27": 2
+   "2026-12-27": 5
   },
-  "visitor_days": 912,
+  "visitor_days": 915,
   "return_rate": 0.168,
-  "routes": 600,
+  "routes": 602,
   "routes_not_found": 0,
   "routes_per_visit": 0.17,
   "routes_per_visitor_day": 0.63,
@@ -27472,7 +27507,7 @@
    "card": 2,
    "whatsapp": 5
   },
-  "failed_search_rate": 0.07,
+  "failed_search_rate": 0.069,
   "failed_searches": [
    {
     "name": "baba sweet",
@@ -27599,8 +27634,8 @@
    "outside": 3
   },
   "visitors_new_return": {
-   "new": 759,
-   "return": 153
+   "new": 761,
+   "return": 154
   },
   "top_routes": [
    {
@@ -27716,11 +27751,11 @@
     "count": 22
    },
    {
-    "name": "museum",
-    "count": 20
+    "name": "uthman",
+    "count": 21
    },
    {
-    "name": "uthman",
+    "name": "museum",
     "count": 20
    },
    {
@@ -27753,7 +27788,7 @@
   "/": [
    {
     "name": "(direct or unknown)",
-    "count": 668
+    "count": 669
    },
    {
     "name": "tiktok_ad",
@@ -27975,7 +28010,7 @@
   "/ar.html": [
    {
     "name": "(direct or unknown)",
-    "count": 25
+    "count": 27
    },
    {
     "name": "riyadhmetro.fyi/ar/nearest-station",
@@ -28407,7 +28442,7 @@
   "/ar/districts/al-rayan": [
    {
     "name": "chatgpt.com",
-    "count": 6
+    "count": 7
    },
    {
     "name": "Google",
@@ -28774,6 +28809,20 @@
     "count": 4
    }
   ],
+  "/ar/districts/al-nuzha": [
+   {
+    "name": "Google",
+    "count": 6
+   },
+   {
+    "name": "chatgpt.com",
+    "count": 2
+   },
+   {
+    "name": "(direct or unknown)",
+    "count": 1
+   }
+  ],
   "/destinations/al-nakheel-mall": [
    {
     "name": "Google",
@@ -28971,23 +29020,13 @@
     "name": "chatgpt.com",
     "count": 2
    }
-  ],
-  "/ar/districts/al-nuzha": [
-   {
-    "name": "Google",
-    "count": 6
-   },
-   {
-    "name": "chatgpt.com",
-    "count": 2
-   }
   ]
  },
  "ref_pages": {
   "(direct or unknown)": [
    {
     "path": "/",
-    "count": 668
+    "count": 669
    },
    {
     "path": "/ar/map",
@@ -28995,7 +29034,7 @@
    },
    {
     "path": "/ar.html",
-    "count": 25
+    "count": 27
    },
    {
     "path": "/ar/districts/qurtubah",
@@ -29134,6 +29173,10 @@
     "count": 1
    },
    {
+    "path": "/ar/districts/al-nuzha",
+    "count": 1
+   },
+   {
     "path": "/destinations/al-nakheel-mall",
     "count": 1
    },
@@ -29212,6 +29255,10 @@
     "count": 7
    },
    {
+    "path": "/ar/districts/al-rayan",
+    "count": 7
+   },
+   {
     "path": "/ar/stations/western-station",
     "count": 7
    },
@@ -29221,10 +29268,6 @@
    },
    {
     "path": "/districts/al-arid",
-    "count": 6
-   },
-   {
-    "path": "/ar/districts/al-rayan",
     "count": 6
    },
    {
@@ -29296,6 +29339,10 @@
     "count": 2
    },
    {
+    "path": "/ar/districts/al-nuzha",
+    "count": 2
+   },
+   {
     "path": "/ar/destinations/panorama-mall",
     "count": 2
    },
@@ -29309,10 +29356,6 @@
    },
    {
     "path": "/ar/districts/al-yamamah",
-    "count": 2
-   },
-   {
-    "path": "/ar/districts/al-nuzha",
     "count": 2
    },
    {
@@ -29466,15 +29509,15 @@
     "count": 6
    },
    {
+    "path": "/ar/districts/al-nuzha",
+    "count": 6
+   },
+   {
     "path": "/destinations/al-nakheel-mall",
     "count": 6
    },
    {
     "path": "/ar/districts/al-yamamah",
-    "count": 6
-   },
-   {
-    "path": "/ar/districts/al-nuzha",
     "count": 6
    },
    {
@@ -30244,7 +30287,7 @@
  "toprefs": [
   {
    "name": "",
-   "count": 2614,
+   "count": 2626,
    "ref_scheme": "o"
   },
   {
@@ -30256,7 +30299,7 @@
   {
    "id": "chatgpt.com",
    "name": "chatgpt.com",
-   "count": 525,
+   "count": 526,
    "ref_scheme": "c"
   },
   {
@@ -30546,12 +30589,12 @@
   {
    "id": "eng",
    "name": "English",
-   "count": 3868
+   "count": 3872
   },
   {
    "id": "ara",
    "name": "Arabic",
-   "count": 1635
+   "count": 1644
   },
   {
    "id": "(unknown)",
@@ -30638,7 +30681,7 @@
   {
    "id": "SA",
    "name": "Saudi Arabia",
-   "count": 4754
+   "count": 4767
   },
   {
    "id": "US",
@@ -30890,7 +30933,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 4434
+   "count": 4442
   },
   {
    "id": "tablet",
@@ -30900,7 +30943,7 @@
   {
    "id": "desktop",
    "name": "",
-   "count": 1022
+   "count": 1027
   },
   {
    "id": "desktophd",
@@ -30917,12 +30960,12 @@
   {
    "id": "Chrome",
    "name": "Chrome",
-   "count": 3152
+   "count": 3161
   },
   {
    "id": "Safari",
    "name": "Safari",
-   "count": 2389
+   "count": 2393
   },
   {
    "name": "",
@@ -30938,17 +30981,17 @@
   {
    "id": "iOS",
    "name": "iOS",
-   "count": 2414
+   "count": 2418
   },
   {
    "id": "Android",
    "name": "Android",
-   "count": 2080
+   "count": 2084
   },
   {
    "id": "Windows",
    "name": "Windows",
-   "count": 922
+   "count": 927
   },
   {
    "id": "macOS",
