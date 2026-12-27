@@ -1,12 +1,12 @@
 {
  "site": "https://riyadhmetro.goatcounter.com",
- "generated": "2026-12-27T07:19:48Z",
+ "generated": "2026-12-27T14:00:31Z",
  "start": "2025-12-27",
  "end": "2026-12-28",
  "total": {
-  "total": 5716,
-  "total_events": 2250,
-  "total_utc": 5716,
+  "total": 5732,
+  "total_events": 2251,
+  "total_utc": 5732,
   "stats": [
    {
     "day": "2025-12-27",
@@ -10219,7 +10219,7 @@
      1
     ],
     "daily": 13,
-    "monthly": 921
+    "monthly": 937
    },
    {
     "day": "2026-12-02",
@@ -10973,7 +10973,7 @@
      3
     ],
     "daily": 61,
-    "weekly": 88
+    "weekly": 104
    },
    {
     "day": "2026-12-27",
@@ -10989,13 +10989,13 @@
      0,
      2,
      6,
+     2,
+     3,
+     5,
+     0,
      1,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
+     3,
+     3,
      0,
      0,
      0,
@@ -11003,7 +11003,7 @@
      0,
      0
     ],
-    "daily": 27
+    "daily": 43
    },
    {
     "day": "2026-12-28",
@@ -11043,7 +11043,7 @@
    "path_id": 109278741,
    "title": "Interactive Riyadh Metro Map: all 6 lines",
    "event": false,
-   "count": 1004,
+   "count": 1006,
    "daily": {
     "2026-10-02": 2,
     "2026-10-03": 9,
@@ -11129,7 +11129,7 @@
     "2026-12-24": 7,
     "2026-12-25": 12,
     "2026-12-26": 12,
-    "2026-12-27": 3
+    "2026-12-27": 5
    }
   },
   {
@@ -11272,7 +11272,7 @@
    "path_id": 110708664,
    "title": "en",
    "event": true,
-   "count": 154,
+   "count": 155,
    "daily": {
     "2026-10-09": 2,
     "2026-10-10": 4,
@@ -11335,7 +11335,7 @@
     "2026-12-24": 1,
     "2026-12-25": 1,
     "2026-12-26": 4,
-    "2026-12-27": 2
+    "2026-12-27": 3
    }
   },
   {
@@ -11828,6 +11828,25 @@
    }
   },
   {
+   "path": "/ar/districts/middle-oraija",
+   "path_id": 110973042,
+   "title": "أقرب محطة مترو لحي العريجاء الوسطى في الرياض: محطة شارع عائشة بنت أبي بكر، 1.0 كم",
+   "event": false,
+   "count": 17,
+   "daily": {
+    "2026-10-10": 2,
+    "2026-10-13": 1,
+    "2026-10-16": 5,
+    "2026-10-20": 1,
+    "2026-11-01": 2,
+    "2026-11-03": 1,
+    "2026-11-11": 2,
+    "2026-11-14": 1,
+    "2026-11-26": 1,
+    "2026-12-27": 1
+   }
+  },
+  {
    "path": "/ar/destinations/sahara-mall",
    "path_id": 114050969,
    "title": "محطة مترو صحارى مول وحياة مول: محطة طريق الملك عبدالعزيز، 6 دقائق سيراً",
@@ -11869,24 +11888,6 @@
     "2026-11-23": 1,
     "2026-11-30": 1,
     "2026-12-14": 1
-   }
-  },
-  {
-   "path": "/ar/districts/middle-oraija",
-   "path_id": 110973042,
-   "title": "أقرب محطة مترو لحي العريجاء الوسطى في الرياض: محطة شارع عائشة بنت أبي بكر، 1.0 كم",
-   "event": false,
-   "count": 16,
-   "daily": {
-    "2026-10-10": 2,
-    "2026-10-13": 1,
-    "2026-10-16": 5,
-    "2026-10-20": 1,
-    "2026-11-01": 2,
-    "2026-11-03": 1,
-    "2026-11-11": 2,
-    "2026-11-14": 1,
-    "2026-11-26": 1
    }
   },
   {
@@ -12363,6 +12364,23 @@
    }
   },
   {
+   "path": "/destinations/al-nakheel-mall",
+   "path_id": 113432636,
+   "title": "Al Nakheel Mall Metro Station: Riyadh Exhibition Center (Red Line)",
+   "event": false,
+   "count": 10,
+   "daily": {
+    "2026-10-21": 2,
+    "2026-11-04": 2,
+    "2026-11-05": 1,
+    "2026-11-12": 1,
+    "2026-11-25": 1,
+    "2026-12-03": 1,
+    "2026-12-13": 1,
+    "2026-12-27": 1
+   }
+  },
+  {
    "path": "/ar/districts/al-wisham",
    "path_id": 110894791,
    "title": "أقرب محطة مترو لحي الوشام في الرياض: محطة المتحف الوطني، 1.7 كم",
@@ -12471,22 +12489,6 @@
     "2026-12-10": 1,
     "2026-12-16": 1,
     "2026-12-27": 1
-   }
-  },
-  {
-   "path": "/destinations/al-nakheel-mall",
-   "path_id": 113432636,
-   "title": "Al Nakheel Mall Metro Station: Riyadh Exhibition Center (Red Line)",
-   "event": false,
-   "count": 9,
-   "daily": {
-    "2026-10-21": 2,
-    "2026-11-04": 2,
-    "2026-11-05": 1,
-    "2026-11-12": 1,
-    "2026-11-25": 1,
-    "2026-12-03": 1,
-    "2026-12-13": 1
    }
   },
   {
@@ -12985,6 +12987,22 @@
    }
   },
   {
+   "path": "/destinations/riyadh-north-railway-station",
+   "path_id": 114042550,
+   "title": "Riyadh North Railway Station Metro Station: PNU",
+   "event": false,
+   "count": 7,
+   "daily": {
+    "2026-10-22": 1,
+    "2026-10-31": 1,
+    "2026-11-10": 1,
+    "2026-11-20": 1,
+    "2026-12-01": 1,
+    "2026-12-25": 1,
+    "2026-12-27": 1
+   }
+  },
+  {
    "path": "/ar/districts/al-falah",
    "path_id": 113320014,
    "title": "أقرب محطة مترو لحي الفلاح في الرياض: محطة سابك، 1.1 كم",
@@ -13192,6 +13210,19 @@
    }
   },
   {
+   "path": "/destinations/saudi-german-hospital",
+   "path_id": 115051823,
+   "title": "Saudi German Hospital Metro Station: Dr Sulaiman Al Habib, 20 min walk",
+   "event": false,
+   "count": 6,
+   "daily": {
+    "2026-10-25": 1,
+    "2026-11-19": 2,
+    "2026-12-26": 1,
+    "2026-12-27": 2
+   }
+  },
+  {
    "path": "/ar/stations/king-fahad-stadium",
    "path_id": 114971598,
    "title": "محطة استاد الملك فهد، مترو الرياض: المسار الأحمر (رقم 39)",
@@ -13259,21 +13290,6 @@
     "2026-11-07": 1,
     "2026-11-11": 1,
     "2026-11-25": 1
-   }
-  },
-  {
-   "path": "/destinations/riyadh-north-railway-station",
-   "path_id": 114042550,
-   "title": "Riyadh North Railway Station Metro Station: PNU",
-   "event": false,
-   "count": 6,
-   "daily": {
-    "2026-10-22": 1,
-    "2026-10-31": 1,
-    "2026-11-10": 1,
-    "2026-11-20": 1,
-    "2026-12-01": 1,
-    "2026-12-25": 1
    }
   },
   {
@@ -13584,6 +13600,20 @@
     "2026-12-12": 1,
     "2026-12-15": 1,
     "2026-12-26": 1
+   }
+  },
+  {
+   "path": "/destinations/prince-sultan-military-medical-city",
+   "path_id": 124211728,
+   "title": "Prince Sultan Military Medical City Metro Station: Officers Club, 11 min walk",
+   "event": false,
+   "count": 5,
+   "daily": {
+    "2026-11-19": 1,
+    "2026-11-27": 1,
+    "2026-12-16": 1,
+    "2026-12-23": 1,
+    "2026-12-27": 1
    }
   },
   {
@@ -14106,19 +14136,6 @@
    }
   },
   {
-   "path": "/destinations/prince-sultan-military-medical-city",
-   "path_id": 124211728,
-   "title": "Prince Sultan Military Medical City Metro Station: Officers Club, 11 min walk",
-   "event": false,
-   "count": 4,
-   "daily": {
-    "2026-11-19": 1,
-    "2026-11-27": 1,
-    "2026-12-16": 1,
-    "2026-12-23": 1
-   }
-  },
-  {
    "path": "/ar/stations/al-wurud",
    "path_id": 124097220,
    "title": "محطة الورود، مترو الرياض: المسار الأحمر (رقم 30)",
@@ -14141,6 +14158,18 @@
     "2026-11-29": 1,
     "2026-12-05": 1,
     "2026-12-08": 1
+   }
+  },
+  {
+   "path": "/ar/destinations/king-faisal-specialist-hospital",
+   "path_id": 121180505,
+   "title": "محطة مترو مستشفى الملك فيصل التخصصي: محطة وزارة الداخلية (المسار الأزرق)",
+   "event": false,
+   "count": 4,
+   "daily": {
+    "2026-11-11": 2,
+    "2026-11-26": 1,
+    "2026-12-27": 1
    }
   },
   {
@@ -14204,6 +14233,18 @@
     "2026-10-31": 1,
     "2026-11-01": 2,
     "2026-12-19": 1
+   }
+  },
+  {
+   "path": "/ar/districts/al-quds",
+   "path_id": 116890905,
+   "title": "أقرب محطة مترو لحي القدس في الرياض: محطة طريق خالد بن الوليد (داخل الحي)",
+   "event": false,
+   "count": 4,
+   "daily": {
+    "2026-10-30": 1,
+    "2026-11-01": 1,
+    "2026-12-27": 2
    }
   },
   {
@@ -14280,18 +14321,6 @@
     "2026-10-26": 1,
     "2026-11-11": 2,
     "2026-11-26": 1
-   }
-  },
-  {
-   "path": "/destinations/saudi-german-hospital",
-   "path_id": 115051823,
-   "title": "Saudi German Hospital Metro Station: Dr Sulaiman Al Habib, 20 min walk",
-   "event": false,
-   "count": 4,
-   "daily": {
-    "2026-10-25": 1,
-    "2026-11-19": 2,
-    "2026-12-26": 1
    }
   },
   {
@@ -14889,6 +14918,18 @@
    }
   },
   {
+   "path": "/districts/al-shumaisi",
+   "path_id": 127370036,
+   "title": "Nearest Metro Station to Al Shumaisi, Riyadh: Al Jarradiyah, 0.7 km",
+   "event": false,
+   "count": 3,
+   "daily": {
+    "2026-11-26": 1,
+    "2026-12-10": 1,
+    "2026-12-27": 1
+   }
+  },
+  {
    "path": "/ar/districts/al-jarradiyah",
    "path_id": 124888071,
    "title": "أقرب محطة مترو لحي الجرادية في الرياض: محطة الجرادية (داخل الحي)",
@@ -14945,17 +14986,6 @@
    "daily": {
     "2026-11-12": 1,
     "2026-11-22": 1,
-    "2026-11-26": 1
-   }
-  },
-  {
-   "path": "/ar/destinations/king-faisal-specialist-hospital",
-   "path_id": 121180505,
-   "title": "محطة مترو مستشفى الملك فيصل التخصصي: محطة وزارة الداخلية (المسار الأزرق)",
-   "event": false,
-   "count": 3,
-   "daily": {
-    "2026-11-11": 2,
     "2026-11-26": 1
    }
   },
@@ -15415,6 +15445,18 @@
     "2026-10-22": 1,
     "2026-10-26": 1,
     "2026-11-05": 1
+   }
+  },
+  {
+   "path": "/ar/stations/first-industrial-city",
+   "path_id": 113720340,
+   "title": "محطة المدينة الصناعية الأولى، مترو الرياض: المسار البرتقالي (رقم 52)",
+   "event": false,
+   "count": 3,
+   "daily": {
+    "2026-10-21": 1,
+    "2026-12-16": 1,
+    "2026-12-27": 1
    }
   },
   {
@@ -16414,17 +16456,6 @@
    }
   },
   {
-   "path": "/districts/al-shumaisi",
-   "path_id": 127370036,
-   "title": "Nearest Metro Station to Al Shumaisi, Riyadh: Al Jarradiyah, 0.7 km",
-   "event": false,
-   "count": 2,
-   "daily": {
-    "2026-11-26": 1,
-    "2026-12-10": 1
-   }
-  },
-  {
    "path": "/ar/stations/al-margab",
    "path_id": 126869081,
    "title": "محطة المرقب، مترو الرياض: المسار البرتقالي (رقم 50)",
@@ -16838,17 +16869,6 @@
    }
   },
   {
-   "path": "/ar/districts/al-quds",
-   "path_id": 116890905,
-   "title": "أقرب محطة مترو لحي القدس في الرياض: محطة طريق خالد بن الوليد (داخل الحي)",
-   "event": false,
-   "count": 2,
-   "daily": {
-    "2026-10-30": 1,
-    "2026-11-01": 1
-   }
-  },
-  {
    "path": "geo/ok/hamra",
    "path_id": 116874546,
    "title": "ar",
@@ -17068,6 +17088,17 @@
    }
   },
   {
+   "path": "/ar/stations/aishah-bint-abi-bakr-street",
+   "path_id": 115082254,
+   "title": "محطة شارع عائشة بنت أبي بكر، مترو الرياض: المسار البرتقالي (رقم 44)",
+   "event": false,
+   "count": 2,
+   "daily": {
+    "2026-10-25": 1,
+    "2026-12-27": 1
+   }
+  },
+  {
    "path": "/stations/uthman-bin-affan-road",
    "path_id": 115031199,
    "title": "Uthman Bin Affan Road Metro Station, Riyadh: Yellow/Purple lines, No. 62",
@@ -17253,17 +17284,6 @@
    }
   },
   {
-   "path": "/ar/stations/first-industrial-city",
-   "path_id": 113720340,
-   "title": "محطة المدينة الصناعية الأولى، مترو الرياض: المسار البرتقالي (رقم 52)",
-   "event": false,
-   "count": 2,
-   "daily": {
-    "2026-10-21": 1,
-    "2026-12-16": 1
-   }
-  },
-  {
    "path": "/destinations/al-maigliah-market",
    "path_id": 113720147,
    "title": "Al Maigliah Market Metro Station: Courts Complex (Orange Line), 9 min walk",
@@ -17413,6 +17433,17 @@
    "daily": {
     "2026-10-19": 1,
     "2026-11-12": 1
+   }
+  },
+  {
+   "path": "/districts/al-shohda",
+   "path_id": 112954885,
+   "title": "Nearest Metro Station to Al Shohda, Riyadh: Granada (in the district)",
+   "event": false,
+   "count": 2,
+   "daily": {
+    "2026-10-19": 1,
+    "2026-12-27": 1
    }
   },
   {
@@ -21738,16 +21769,6 @@
    }
   },
   {
-   "path": "/ar/stations/aishah-bint-abi-bakr-street",
-   "path_id": 115082254,
-   "title": "محطة شارع عائشة بنت أبي بكر، مترو الرياض: المسار البرتقالي (رقم 44)",
-   "event": false,
-   "count": 1,
-   "daily": {
-    "2026-10-25": 1
-   }
-  },
-  {
    "path": "geo/ok/andalus",
    "path_id": 115077253,
    "title": "en",
@@ -22772,16 +22793,6 @@
    "path_id": 112955698,
    "title": "ar|link|ok",
    "event": true,
-   "count": 1,
-   "daily": {
-    "2026-10-19": 1
-   }
-  },
-  {
-   "path": "/districts/al-shohda",
-   "path_id": 112954885,
-   "title": "Nearest Metro Station to Al Shohda, Riyadh: Granada (in the district)",
-   "event": false,
    "count": 1,
    "daily": {
     "2026-10-19": 1
@@ -27320,9 +27331,9 @@
  ],
  "summary": {
   "_about": "visits = page loads only (events excluded; GoatCounter's own total adds them). visitor_days = visit/new + visit/return, one per browser per day, counted since the visit events exist; only the map page sends them, so people who opened just a station or district page are not in it. events_total = actions inside the map.",
-  "visits": 3466,
-  "events_total": 2250,
-  "goatcounter_total_with_events": 5716,
+  "visits": 3481,
+  "events_total": 2251,
+  "goatcounter_total_with_events": 5732,
   "page_loads_by_day": {
    "2026-10-02": 2,
    "2026-10-03": 9,
@@ -27410,7 +27421,7 @@
    "2026-12-24": 29,
    "2026-12-25": 32,
    "2026-12-26": 33,
-   "2026-12-27": 9
+   "2026-12-27": 24
   },
   "visitor_days_by_day": {
    "2026-10-08": 96,
@@ -27492,10 +27503,10 @@
    "2026-12-24": 7,
    "2026-12-25": 12,
    "2026-12-26": 13,
-   "2026-12-27": 5
+   "2026-12-27": 6
   },
-  "visitor_days": 915,
-  "return_rate": 0.168,
+  "visitor_days": 916,
+  "return_rate": 0.169,
   "routes": 602,
   "routes_not_found": 0,
   "routes_per_visit": 0.17,
@@ -27636,7 +27647,7 @@
   },
   "visitors_new_return": {
    "new": 761,
-   "return": 154
+   "return": 155
   },
   "top_routes": [
    {
@@ -27801,7 +27812,7 @@
    },
    {
     "name": "chatgpt.com",
-    "count": 34
+    "count": 35
    },
    {
     "name": "Google",
@@ -28338,6 +28349,12 @@
     "count": 1
    }
   ],
+  "/ar/districts/middle-oraija": [
+   {
+    "name": "Google",
+    "count": 17
+   }
+  ],
   "/ar/destinations/sahara-mall": [
    {
     "name": "chatgpt.com",
@@ -28380,12 +28397,6 @@
    {
     "name": "riyadhmetro.fyi/ar/stations/western-station",
     "count": 1
-   }
-  ],
-  "/ar/districts/middle-oraija": [
-   {
-    "name": "Google",
-    "count": 16
    }
   ],
   "/timings": [
@@ -28776,6 +28787,20 @@
     "count": 1
    }
   ],
+  "/destinations/al-nakheel-mall": [
+   {
+    "name": "Google",
+    "count": 6
+   },
+   {
+    "name": "(direct or unknown)",
+    "count": 2
+   },
+   {
+    "name": "www.bing.com",
+    "count": 2
+   }
+  ],
   "/ar/districts/al-wisham": [
    {
     "name": "Google",
@@ -28817,20 +28842,6 @@
    },
    {
     "name": "chatgpt.com",
-    "count": 2
-   },
-   {
-    "name": "(direct or unknown)",
-    "count": 1
-   }
-  ],
-  "/destinations/al-nakheel-mall": [
-   {
-    "name": "Google",
-    "count": 6
-   },
-   {
-    "name": "www.bing.com",
     "count": 2
    },
    {
@@ -29126,6 +29137,10 @@
     "count": 2
    },
    {
+    "path": "/destinations/al-nakheel-mall",
+    "count": 2
+   },
+   {
     "path": "/rules",
     "count": 2
    },
@@ -29178,10 +29193,6 @@
     "count": 1
    },
    {
-    "path": "/destinations/al-nakheel-mall",
-    "count": 1
-   },
-   {
     "path": "/ar/districts/east-umm-al-hamam",
     "count": 1
    },
@@ -29225,7 +29236,7 @@
   "chatgpt.com": [
    {
     "path": "/",
-    "count": 34
+    "count": 35
    },
    {
     "path": "/ar/destinations/al-maigliah-market",
@@ -29414,15 +29425,15 @@
     "count": 22
    },
    {
+    "path": "/ar/districts/middle-oraija",
+    "count": 17
+   },
+   {
     "path": "/ar/districts/qurtubah",
     "count": 16
    },
    {
     "path": "/ar/districts/al-rawdah",
-    "count": 16
-   },
-   {
-    "path": "/ar/districts/middle-oraija",
     "count": 16
    },
    {
@@ -29510,11 +29521,11 @@
     "count": 6
    },
    {
-    "path": "/ar/districts/al-nuzha",
+    "path": "/destinations/al-nakheel-mall",
     "count": 6
    },
    {
-    "path": "/destinations/al-nakheel-mall",
+    "path": "/ar/districts/al-nuzha",
     "count": 6
    },
    {
@@ -30288,19 +30299,19 @@
  "toprefs": [
   {
    "name": "",
-   "count": 2627,
+   "count": 2633,
    "ref_scheme": "o"
   },
   {
    "id": "Google",
    "name": "Google",
-   "count": 1156,
+   "count": 1158,
    "ref_scheme": "g"
   },
   {
    "id": "chatgpt.com",
    "name": "chatgpt.com",
-   "count": 526,
+   "count": 529,
    "ref_scheme": "c"
   },
   {
@@ -30312,7 +30323,7 @@
   {
    "id": "www.bing.com",
    "name": "www.bing.com",
-   "count": 202,
+   "count": 205,
    "ref_scheme": "h"
   },
   {
@@ -30590,17 +30601,17 @@
   {
    "id": "eng",
    "name": "English",
-   "count": 3872
+   "count": 3882
   },
   {
    "id": "ara",
    "name": "Arabic",
-   "count": 1644
+   "count": 1649
   },
   {
    "id": "(unknown)",
    "name": "(unknown)",
-   "count": 81
+   "count": 82
   },
   {
    "id": "rus",
@@ -30682,17 +30693,17 @@
   {
    "id": "SA",
    "name": "Saudi Arabia",
-   "count": 4767
+   "count": 4778
   },
   {
    "id": "US",
    "name": "United States",
-   "count": 177
+   "count": 181
   },
   {
    "id": "GB",
    "name": "United Kingdom",
-   "count": 131
+   "count": 132
   },
   {
    "id": "AE",
@@ -30934,7 +30945,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 4443
+   "count": 4451
   },
   {
    "id": "tablet",
@@ -30944,7 +30955,7 @@
   {
    "id": "desktop",
    "name": "",
-   "count": 1027
+   "count": 1035
   },
   {
    "id": "desktophd",
@@ -30961,16 +30972,16 @@
   {
    "id": "Chrome",
    "name": "Chrome",
-   "count": 3161
+   "count": 3173
   },
   {
    "id": "Safari",
    "name": "Safari",
-   "count": 2394
+   "count": 2396
   },
   {
    "name": "",
-   "count": 109
+   "count": 111
   },
   {
    "id": "Firefox",
@@ -30982,35 +30993,35 @@
   {
    "id": "iOS",
    "name": "iOS",
-   "count": 2419
+   "count": 2421
   },
   {
    "id": "Android",
    "name": "Android",
-   "count": 2084
+   "count": 2090
   },
   {
    "id": "Windows",
    "name": "Windows",
-   "count": 927
+   "count": 931
   },
   {
    "id": "macOS",
    "name": "macOS",
-   "count": 166
+   "count": 167
   },
   {
    "id": "Linux",
    "name": "Linux",
-   "count": 110
+   "count": 111
+  },
+  {
+   "name": "",
+   "count": 7
   },
   {
    "id": "Chrome OS",
    "name": "Chrome OS",
-   "count": 5
-  },
-  {
-   "name": "",
    "count": 5
   }
  ],
