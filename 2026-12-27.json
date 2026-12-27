@@ -1,12 +1,12 @@
 {
  "site": "https://riyadhmetro.goatcounter.com",
- "generated": "2026-12-27T06:35:30Z",
+ "generated": "2026-12-27T07:18:36Z",
  "start": "2026-11-27",
  "end": "2026-12-28",
  "total": {
-  "total": 1052,
+  "total": 1053,
   "total_events": 324,
-  "total_utc": 1042,
+  "total_utc": 1043,
   "stats": [
    {
     "day": "2026-11-27",
@@ -159,7 +159,7 @@
      1
     ],
     "daily": 13,
-    "monthly": 920
+    "monthly": 921
    },
    {
     "day": "2026-12-02",
@@ -883,7 +883,7 @@
      5
     ],
     "daily": 73,
-    "weekly": 160
+    "weekly": 161
    },
    {
     "day": "2026-12-26",
@@ -929,7 +929,7 @@
      0,
      2,
      6,
-     0,
+     1,
      0,
      0,
      0,
@@ -943,7 +943,7 @@
      0,
      0
     ],
-    "daily": 26
+    "daily": 27
    },
    {
     "day": "2026-12-28",
@@ -1189,6 +1189,19 @@
    }
   },
   {
+   "path": "/ar/districts/al-yasmeen",
+   "path_id": 112309648,
+   "title": "أقرب محطة مترو لحي الياسمين في الرياض: محطة د. سليمان الحبيب، 2.1 كم",
+   "event": false,
+   "count": 6,
+   "daily": {
+    "2026-12-10": 2,
+    "2026-12-21": 1,
+    "2026-12-23": 2,
+    "2026-12-27": 1
+   }
+  },
+  {
    "path": "/districts/al-dar-al-baida",
    "path_id": 121814206,
    "title": "Nearest Metro Station to Al Dar Al Baida, Riyadh: Ad Dar Al Baida (in the district)",
@@ -1240,18 +1253,6 @@
     "2026-12-02": 1,
     "2026-12-23": 1,
     "2026-12-25": 1
-   }
-  },
-  {
-   "path": "/ar/districts/al-yasmeen",
-   "path_id": 112309648,
-   "title": "أقرب محطة مترو لحي الياسمين في الرياض: محطة د. سليمان الحبيب، 2.1 كم",
-   "event": false,
-   "count": 5,
-   "daily": {
-    "2026-12-10": 2,
-    "2026-12-21": 1,
-    "2026-12-23": 2
    }
   },
   {
@@ -5734,9 +5735,9 @@
  ],
  "summary": {
   "_about": "visits = page loads only (events excluded; GoatCounter's own total adds them). visitor_days = visit/new + visit/return, one per browser per day, counted since the visit events exist; only the map page sends them, so people who opened just a station or district page are not in it. events_total = actions inside the map.",
-  "visits": 728,
+  "visits": 729,
   "events_total": 324,
-  "goatcounter_total_with_events": 1052,
+  "goatcounter_total_with_events": 1053,
   "page_loads_by_day": {
    "2026-11-27": 22,
    "2026-11-28": 20,
@@ -5768,7 +5769,7 @@
    "2026-12-24": 29,
    "2026-12-25": 32,
    "2026-12-26": 33,
-   "2026-12-27": 8
+   "2026-12-27": 9
   },
   "visitor_days_by_day": {
    "2026-11-27": 2,
@@ -6192,6 +6193,20 @@
     "count": 1
    }
   ],
+  "/ar/districts/al-yasmeen": [
+   {
+    "name": "chatgpt.com",
+    "count": 3
+   },
+   {
+    "name": "(direct or unknown)",
+    "count": 2
+   },
+   {
+    "name": "www.tiktok.com",
+    "count": 1
+   }
+  ],
   "/districts/al-dar-al-baida": [
    {
     "name": "(direct or unknown)",
@@ -6233,20 +6248,6 @@
    },
    {
     "name": "chatgpt.com",
-    "count": 1
-   }
-  ],
-  "/ar/districts/al-yasmeen": [
-   {
-    "name": "chatgpt.com",
-    "count": 3
-   },
-   {
-    "name": "(direct or unknown)",
-    "count": 1
-   },
-   {
-    "name": "www.tiktok.com",
     "count": 1
    }
   ],
@@ -6816,6 +6817,10 @@
     "count": 3
    },
    {
+    "path": "/ar/districts/al-yasmeen",
+    "count": 2
+   },
+   {
     "path": "/districts/al-dar-al-baida",
     "count": 2
    },
@@ -6845,10 +6850,6 @@
    },
    {
     "path": "/ar/districts/al-rayan",
-    "count": 1
-   },
-   {
-    "path": "/ar/districts/al-yasmeen",
     "count": 1
    },
    {
@@ -6954,11 +6955,11 @@
     "count": 4
    },
    {
-    "path": "/ar/destinations/sahara-mall",
+    "path": "/ar/districts/al-yasmeen",
     "count": 3
    },
    {
-    "path": "/ar/districts/al-yasmeen",
+    "path": "/ar/destinations/sahara-mall",
     "count": 3
    },
    {
@@ -7540,7 +7541,7 @@
  "toprefs": [
   {
    "name": "",
-   "count": 538,
+   "count": 539,
    "ref_scheme": "o"
   },
   {
@@ -7852,7 +7853,7 @@
   {
    "id": "(unknown)",
    "name": "(unknown)",
-   "count": 49
+   "count": 50
   },
   {
    "id": "zho",
@@ -7894,7 +7895,7 @@
   {
    "id": "GB",
    "name": "United Kingdom",
-   "count": 56
+   "count": 57
   },
   {
    "id": "US",
@@ -8076,7 +8077,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 719
+   "count": 720
   },
   {
    "id": "tablet",
@@ -8108,7 +8109,7 @@
   {
    "id": "Safari",
    "name": "Safari",
-   "count": 342
+   "count": 343
   },
   {
    "name": "",
@@ -8124,7 +8125,7 @@
   {
    "id": "iOS",
    "name": "iOS",
-   "count": 381
+   "count": 382
   },
   {
    "id": "Android",

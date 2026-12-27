@@ -1,64 +1,61 @@
 # Search opportunities: riyadhmetro.fyi
 
-Updated 2026-12-26. Search data 2026-11-28 to 2026-12-26 (about 2 days behind). Index statuses checked up to 2026-12-26.
+Updated 2026-12-27. Search data 2026-11-29 to 2026-12-27 (about 2 days behind). Index statuses checked up to 2026-12-27.
 
 ## 1. Fewer clicks than the position should bring
 Improve the title or description of the page, or the page itself.
 
 | Query | Impr. | Clicks | Pos. | Page |
 |---|---|---|---|---|
+| metro riyadh map | 49 | 0 | 1.0 | / |
 | metro map riyadh | 35 | 0 | 1.0 | /map/ |
-| metro riyadh map | 50 | 0 | 2.8 | / |
+| riyadh metro map | 76 | 0 | 4.5 | /map/ |
 | riyadh metro map pdf | 12 | 0 | 1.0 | / |
-| riyadh metro map | 77 | 0 | 5.6 | /map/ |
 | map | 7 | 0 | 1.0 | /map/ |
 | saudi metro map | 5 | 0 | 1.0 | /map/ |
+| محطات المسار البرتقالي | 5 | 0 | 1.0 | /ar/lines/orange-line/ |
 | map riyadh metro | 4 | 0 | 1.0 | / |
-| riyadh metro maps | 4 | 0 | 1.0 | /map/ |
 | riyadh metro station map | 4 | 0 | 1.0 | /stations/ |
-| محطات المسار البرتقالي | 4 | 0 | 1.0 | /ar/lines/orange-line/ |
 | blue line | 3 | 0 | 1.0 | /map/ |
 | metro lines riyadh | 3 | 0 | 1.0 | /map/ |
 | خريطة المترو الرياض | 3 | 0 | 1.0 | /ar/map/ |
 | خريطة مترو الرياض hd | 4 | 0 | 2.0 | /map/ |
 | clear picture | 3 | 0 | 1.7 | /map/ |
+| riyadh metro route map | 8 | 0 | 10.0 | / |
 | محطة استاد الملك فهد | 5 | 0 | 7.0 | /ar/stations/king-fahad-stadium/ |
-| riyadh metro route map | 9 | 0 | 19.2 | / |
-| metro map | 7 | 0 | 14.9 | /map/ |
+| نعم | 3 | 0 | 10.0 | /ar/districts/al-muhammadiyah/ |
 
 ## 2. Just below page 1 (positions 11-20)
 
 | Query | Impr. | Pos. | Page |
 |---|---|---|---|
-| riyadh metro route map | 9 | 19.2 | / |
 | خريطة المترو | 7 | 15.0 | /ar/map/ |
-| metro map | 7 | 14.9 | /map/ |
+| riyadh metro maps | 5 | 19.2 | /map/ |
 | metro station map | 4 | 17.2 | /map/ |
 | riyadh metro line 7 map | 4 | 20.0 | /map/ |
 | abu dhabi square | 3 | 12.0 | /stations/abu-dhabi-square/ |
-| yes | 3 | 14.7 | /destinations/wadi-namar-park/ |
-| مترو | 3 | 11.0 | /ar/districts/al-yamamah/ |
-| نعم | 2 | 13.0 | /ar/districts/al-muhammadiyah/ |
+| yes | 2 | 18.0 | /destinations/wadi-namar-park/ |
+| مترو | 2 | 14.0 | /ar/districts/al-yamamah/ |
 
 ## 3. Pages seen but never clicked
 
 | Page | Impr. | Pos. |
 |---|---|---|
-| /stations/ | 50 | 41.3 |
-| /ar/map/ | 39 | 3.1 |
-| /ar/districts/middle-oraija/ | 28 | 3.5 |
+| /ar/map/ | 55 | 1.7 |
+| /stations/ | 49 | 40.7 |
+| /ar/districts/middle-oraija/ | 29 | 3.6 |
 | /lines/blue-line/ | 24 | 4.4 |
-| /destinations/al-othaim-mall/ | 19 | 21.7 |
-| /ar/districts/al-shohda/ | 18 | 3.3 |
-| /ar/districts/al-khalidiyah/ | 16 | 7.1 |
-| /ar/districts/west-oraija/ | 15 | 9.0 |
-| /ar/destinations/haraj-bin-qasim/ | 11 | 6.5 |
+| /destinations/al-othaim-mall/ | 17 | 16.8 |
+| /ar/districts/al-shohda/ | 16 | 3.4 |
+| /ar/districts/al-khalidiyah/ | 15 | 7.1 |
+| /ar/districts/west-oraija/ | 15 | 8.5 |
+| /ar/destinations/haraj-bin-qasim/ | 14 | 5.6 |
+| /ar/destinations/taibah-markets/ | 12 | 9.3 |
+| /ar/districts/east-umm-al-hamam/ | 12 | 4.7 |
+| /destinations/smc-hospital/ | 12 | 13.8 |
 | /ar/stations/king-fahad-stadium/ | 11 | 7.6 |
-| /destinations/smc-hospital/ | 11 | 14.1 |
-| /ar/destinations/taibah-markets/ | 10 | 9.7 |
-| /ar/districts/east-umm-al-hamam/ | 10 | 4.8 |
-| /destinations/al-shuhada-park/ | 10 | 30.3 |
 | /destinations/king-abdullah-park/ | 10 | 20.2 |
+| /lines/purple-line/ | 10 | 10.1 |
 
 ## 4. Index
 
@@ -89,12 +86,12 @@ Improve the title or description of the page, or the page itself.
 Request indexing by hand today (Search Console, URL inspection; skip any that already show as indexed):
 
 ```
-https://riyadhmetro.fyi/stations/king-fahad-stadium/
+https://riyadhmetro.fyi/stations/khurais-road/
 ```
 
 ## 5. English and Arabic searches
 
 | | Impressions | Clicks |
 |---|---|---|
-| English (top queries) | 600 | 1 |
-| Arabic (top queries) | 129 | 3 |
+| English (top queries) | 612 | 1 |
+| Arabic (top queries) | 136 | 4 |

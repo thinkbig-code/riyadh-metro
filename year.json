@@ -1,12 +1,12 @@
 {
  "site": "https://riyadhmetro.goatcounter.com",
- "generated": "2026-12-27T06:36:35Z",
+ "generated": "2026-12-27T07:19:48Z",
  "start": "2025-12-27",
  "end": "2026-12-28",
  "total": {
-  "total": 5715,
+  "total": 5716,
   "total_events": 2250,
-  "total_utc": 5715,
+  "total_utc": 5716,
   "stats": [
    {
     "day": "2025-12-27",
@@ -10219,7 +10219,7 @@
      1
     ],
     "daily": 13,
-    "monthly": 920
+    "monthly": 921
    },
    {
     "day": "2026-12-02",
@@ -10973,7 +10973,7 @@
      3
     ],
     "daily": 61,
-    "weekly": 87
+    "weekly": 88
    },
    {
     "day": "2026-12-27",
@@ -10989,7 +10989,7 @@
      0,
      2,
      6,
-     0,
+     1,
      0,
      0,
      0,
@@ -11003,7 +11003,7 @@
      0,
      0
     ],
-    "daily": 26
+    "daily": 27
    },
    {
     "day": "2026-12-28",
@@ -11958,6 +11958,26 @@
    }
   },
   {
+   "path": "/ar/districts/al-yasmeen",
+   "path_id": 112309648,
+   "title": "أقرب محطة مترو لحي الياسمين في الرياض: محطة د. سليمان الحبيب، 2.1 كم",
+   "event": false,
+   "count": 14,
+   "daily": {
+    "2026-10-16": 1,
+    "2026-10-18": 1,
+    "2026-10-31": 2,
+    "2026-11-04": 1,
+    "2026-11-05": 1,
+    "2026-11-15": 1,
+    "2026-11-18": 1,
+    "2026-12-10": 2,
+    "2026-12-21": 1,
+    "2026-12-23": 2,
+    "2026-12-27": 1
+   }
+  },
+  {
    "path": "/ar/destinations/taibah-markets",
    "path_id": 112083999,
    "title": "محطة مترو أسواق طيبة: محطة حي الملك فهد 2 (المسار الأزرق)، 4 دقائق سيراً",
@@ -11990,25 +12010,6 @@
     "2026-11-24": 2,
     "2026-11-26": 1,
     "2026-11-29": 1,
-    "2026-12-23": 2
-   }
-  },
-  {
-   "path": "/ar/districts/al-yasmeen",
-   "path_id": 112309648,
-   "title": "أقرب محطة مترو لحي الياسمين في الرياض: محطة د. سليمان الحبيب، 2.1 كم",
-   "event": false,
-   "count": 13,
-   "daily": {
-    "2026-10-16": 1,
-    "2026-10-18": 1,
-    "2026-10-31": 2,
-    "2026-11-04": 1,
-    "2026-11-05": 1,
-    "2026-11-15": 1,
-    "2026-11-18": 1,
-    "2026-12-10": 2,
-    "2026-12-21": 1,
     "2026-12-23": 2
    }
   },
@@ -27319,9 +27320,9 @@
  ],
  "summary": {
   "_about": "visits = page loads only (events excluded; GoatCounter's own total adds them). visitor_days = visit/new + visit/return, one per browser per day, counted since the visit events exist; only the map page sends them, so people who opened just a station or district page are not in it. events_total = actions inside the map.",
-  "visits": 3465,
+  "visits": 3466,
   "events_total": 2250,
-  "goatcounter_total_with_events": 5715,
+  "goatcounter_total_with_events": 5716,
   "page_loads_by_day": {
    "2026-10-02": 2,
    "2026-10-03": 9,
@@ -27409,7 +27410,7 @@
    "2026-12-24": 29,
    "2026-12-25": 32,
    "2026-12-26": 33,
-   "2026-12-27": 8
+   "2026-12-27": 9
   },
   "visitor_days_by_day": {
    "2026-10-08": 96,
@@ -28453,6 +28454,24 @@
     "count": 3
    }
   ],
+  "/ar/districts/al-yasmeen": [
+   {
+    "name": "chatgpt.com",
+    "count": 5
+   },
+   {
+    "name": "(direct or unknown)",
+    "count": 4
+   },
+   {
+    "name": "Google",
+    "count": 4
+   },
+   {
+    "name": "www.tiktok.com",
+    "count": 1
+   }
+  ],
   "/ar/destinations/taibah-markets": [
    {
     "name": "Google",
@@ -28479,24 +28498,6 @@
    {
     "name": "www.bing.com",
     "count": 2
-   }
-  ],
-  "/ar/districts/al-yasmeen": [
-   {
-    "name": "chatgpt.com",
-    "count": 5
-   },
-   {
-    "name": "Google",
-    "count": 4
-   },
-   {
-    "name": "(direct or unknown)",
-    "count": 3
-   },
-   {
-    "name": "www.tiktok.com",
-    "count": 1
    }
   ],
   "/districts/al-yasmeen": [
@@ -29065,6 +29066,10 @@
     "count": 4
    },
    {
+    "path": "/ar/districts/al-yasmeen",
+    "count": 4
+   },
+   {
     "path": "/destinations/pakistan-embassy",
     "count": 4
    },
@@ -29086,10 +29091,6 @@
    },
    {
     "path": "/ar/districts/al-rayan",
-    "count": 3
-   },
-   {
-    "path": "/ar/districts/al-yasmeen",
     "count": 3
    },
    {
@@ -29275,11 +29276,11 @@
     "count": 5
    },
    {
-    "path": "/ar/destinations/taibah-markets",
+    "path": "/ar/districts/al-yasmeen",
     "count": 5
    },
    {
-    "path": "/ar/districts/al-yasmeen",
+    "path": "/ar/destinations/taibah-markets",
     "count": 5
    },
    {
@@ -30287,7 +30288,7 @@
  "toprefs": [
   {
    "name": "",
-   "count": 2626,
+   "count": 2627,
    "ref_scheme": "o"
   },
   {
@@ -30599,7 +30600,7 @@
   {
    "id": "(unknown)",
    "name": "(unknown)",
-   "count": 80
+   "count": 81
   },
   {
    "id": "rus",
@@ -30691,7 +30692,7 @@
   {
    "id": "GB",
    "name": "United Kingdom",
-   "count": 130
+   "count": 131
   },
   {
    "id": "AE",
@@ -30933,7 +30934,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 4442
+   "count": 4443
   },
   {
    "id": "tablet",
@@ -30965,7 +30966,7 @@
   {
    "id": "Safari",
    "name": "Safari",
-   "count": 2393
+   "count": 2394
   },
   {
    "name": "",
@@ -30981,7 +30982,7 @@
   {
    "id": "iOS",
    "name": "iOS",
-   "count": 2418
+   "count": 2419
   },
   {
    "id": "Android",
