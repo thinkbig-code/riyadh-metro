@@ -1,12 +1,12 @@
 {
  "site": "https://riyadhmetro.goatcounter.com",
- "generated": "2026-12-28T08:13:50Z",
+ "generated": "2026-12-28T12:28:21Z",
  "start": "2026-11-28",
  "end": "2026-12-29",
  "total": {
-  "total": 1061,
-  "total_events": 325,
-  "total_utc": 1060,
+  "total": 1071,
+  "total_events": 331,
+  "total_utc": 1070,
   "stats": [
    {
     "day": "2026-11-28",
@@ -129,7 +129,7 @@
      1
     ],
     "daily": 13,
-    "monthly": 955
+    "monthly": 965
    },
    {
     "day": "2026-12-02",
@@ -883,7 +883,7 @@
      3
     ],
     "daily": 61,
-    "weekly": 122
+    "weekly": 132
    },
    {
     "day": "2026-12-27",
@@ -931,7 +931,7 @@
      1,
      1,
      0,
-     0,
+     10,
      0,
      0,
      0,
@@ -943,7 +943,7 @@
      0,
      0
     ],
-    "daily": 8
+    "daily": 18
    },
    {
     "day": "2026-12-29",
@@ -1022,7 +1022,7 @@
    "path_id": 110432364,
    "title": "en",
    "event": true,
-   "count": 121,
+   "count": 123,
    "daily": {
     "2026-11-28": 1,
     "2026-11-29": 8,
@@ -1053,7 +1053,7 @@
     "2026-12-25": 11,
     "2026-12-26": 9,
     "2026-12-27": 5,
-    "2026-12-28": 1
+    "2026-12-28": 3
    }
   },
   {
@@ -1061,7 +1061,7 @@
    "path_id": 110710457,
    "title": "Riyadh Metro Map 2026: All Lines and Stations (Image and Interactive)",
    "event": false,
-   "count": 44,
+   "count": 45,
    "daily": {
     "2026-11-30": 2,
     "2026-12-02": 3,
@@ -1085,7 +1085,7 @@
     "2026-12-25": 1,
     "2026-12-26": 4,
     "2026-12-27": 1,
-    "2026-12-28": 1
+    "2026-12-28": 2
    }
   },
   {
@@ -1445,6 +1445,17 @@
     "2026-12-05": 2,
     "2026-12-14": 1,
     "2026-12-21": 1
+   }
+  },
+  {
+   "path": "/ru.html",
+   "path_id": 112351595,
+   "title": "Интерактивная схема метро Эр-Рияда: все 6 линий",
+   "event": false,
+   "count": 4,
+   "daily": {
+    "2026-11-30": 2,
+    "2026-12-28": 2
    }
   },
   {
@@ -2469,16 +2480,6 @@
    }
   },
   {
-   "path": "/ru.html",
-   "path_id": 112351595,
-   "title": "Интерактивная схема метро Эр-Рияда: все 6 линий",
-   "event": false,
-   "count": 2,
-   "daily": {
-    "2026-11-30": 2
-   }
-  },
-  {
    "path": "/ar/destinations/wadi-namar-park",
    "path_id": 112323556,
    "title": "محطة مترو منتزه وادي نمار: محطة سلطانة (المسار البرتقالي)",
@@ -2650,6 +2651,17 @@
    }
   },
   {
+   "path": "place/p_king_khalid_airport_terminals_1_2/to",
+   "path_id": 110315048,
+   "title": "en|name",
+   "event": true,
+   "count": 2,
+   "daily": {
+    "2026-11-29": 1,
+    "2026-12-28": 1
+   }
+  },
+  {
    "path": "station/takhassussi/from",
    "path_id": 110313209,
    "title": "en|name",
@@ -2658,6 +2670,16 @@
    "daily": {
     "2026-11-29": 1,
     "2026-12-27": 1
+   }
+  },
+  {
+   "path": "geo/ok/urubah",
+   "path_id": 110302101,
+   "title": "en",
+   "event": true,
+   "count": 2,
+   "daily": {
+    "2026-12-28": 2
    }
   },
   {
@@ -4684,6 +4706,16 @@
    }
   },
   {
+   "path": "route/urubah/p_king_khalid_airport_terminals_1_2",
+   "path_id": 116857284,
+   "title": "ar|popular|ok",
+   "event": true,
+   "count": 1,
+   "daily": {
+    "2026-12-28": 1
+   }
+  },
+  {
    "path": "/ar/districts/ar-rabie",
    "path_id": 116840193,
    "title": "أقرب محطة مترو لحي الربيع في الرياض: محطة الربيع، 1.0 كم",
@@ -5234,6 +5266,16 @@
    }
   },
   {
+   "path": "/destinations/u-walk",
+   "path_id": 112527155,
+   "title": "U Walk Metro Station: King Salman Oasis (Red Line)",
+   "event": false,
+   "count": 1,
+   "daily": {
+    "2026-12-28": 1
+   }
+  },
+  {
    "path": "/stations/al-malaz",
    "path_id": 112456364,
    "title": "Al Malaz Metro Station, Riyadh: Orange Line, No. 54",
@@ -5594,16 +5636,6 @@
    }
   },
   {
-   "path": "place/p_king_khalid_airport_terminals_1_2/to",
-   "path_id": 110315048,
-   "title": "en|name",
-   "event": true,
-   "count": 1,
-   "daily": {
-    "2026-11-29": 1
-   }
-  },
-  {
    "path": "route/takhassussi/p_king_khalid_airport_terminals_3_4",
    "path_id": 110313255,
    "title": "en|search|ok",
@@ -5696,9 +5728,9 @@
  ],
  "summary": {
   "_about": "visits = page loads only (events excluded; GoatCounter's own total adds them). visitor_days = visit/new + visit/return, one per browser per day, counted since the visit events exist; only the map page sends them, so people who opened just a station or district page are not in it. events_total = actions inside the map.",
-  "visits": 736,
-  "events_total": 325,
-  "goatcounter_total_with_events": 1061,
+  "visits": 740,
+  "events_total": 331,
+  "goatcounter_total_with_events": 1071,
   "page_loads_by_day": {
    "2026-11-28": 20,
    "2026-11-29": 31,
@@ -5730,7 +5762,7 @@
    "2026-12-25": 32,
    "2026-12-26": 33,
    "2026-12-27": 31,
-   "2026-12-28": 7
+   "2026-12-28": 11
   },
   "visitor_days_by_day": {
    "2026-11-28": 1,
@@ -5763,11 +5795,11 @@
    "2026-12-25": 12,
    "2026-12-26": 13,
    "2026-12-27": 8,
-   "2026-12-28": 1
+   "2026-12-28": 3
   },
-  "visitor_days": 159,
-  "return_rate": 0.239,
-  "routes": 88,
+  "visitor_days": 161,
+  "return_rate": 0.236,
+  "routes": 89,
   "routes_not_found": 0,
   "routes_per_visit": 0.12,
   "routes_per_visitor_day": 0.55,
@@ -5777,7 +5809,7 @@
    "send": 2,
    "copy": 1
   },
-  "failed_search_rate": 0.097,
+  "failed_search_rate": 0.094,
   "failed_searches": [
    {
     "name": "اقرب طريق قطار من قريب مني",
@@ -5793,13 +5825,13 @@
    }
   ],
   "nearest_station": {
+   "ok": 6,
    "fail": 2,
    "denied": 2,
-   "ok": 4,
    "far": 1
   },
   "visitors_new_return": {
-   "new": 121,
+   "new": 123,
    "return": 38
   },
   "top_routes": [
@@ -5924,11 +5956,11 @@
     "count": 6
    },
    {
-    "name": "t12",
-    "count": 4
+    "name": "p_king_khalid_airport_terminals_1_2",
+    "count": 5
    },
    {
-    "name": "p_king_khalid_airport_terminals_1_2",
+    "name": "t12",
     "count": 4
    },
    {
@@ -6027,7 +6059,7 @@
    },
    {
     "name": "Google",
-    "count": 9
+    "count": 10
    },
    {
     "name": "duckduckgo.com",
@@ -6438,6 +6470,16 @@
     "count": 1
    }
   ],
+  "/ru.html": [
+   {
+    "name": "Yandex",
+    "count": 3
+   },
+   {
+    "name": "(direct or unknown)",
+    "count": 1
+   }
+  ],
   "/districts/ar-rabwah": [
    {
     "name": "chatgpt.com",
@@ -6755,20 +6797,6 @@
     "name": "www.bing.com",
     "count": 3
    }
-  ],
-  "/destinations/pakistan-embassy": [
-   {
-    "name": "(direct or unknown)",
-    "count": 1
-   },
-   {
-    "name": "Google",
-    "count": 1
-   },
-   {
-    "name": "www.bing.com",
-    "count": 1
-   }
   ]
  },
  "ref_pages": {
@@ -6882,6 +6910,10 @@
     "count": 1
    },
    {
+    "path": "/ru.html",
+    "count": 1
+   },
+   {
     "path": "/ar/destinations/prince-faisal-bin-fahd-stadium",
     "count": 1
    },
@@ -6935,10 +6967,6 @@
    },
    {
     "path": "/ar/destinations/panorama-mall",
-    "count": 1
-   },
-   {
-    "path": "/destinations/pakistan-embassy",
     "count": 1
    }
   ],
@@ -7220,10 +7248,6 @@
    {
     "path": "/ar/nearest-station",
     "count": 1
-   },
-   {
-    "path": "/destinations/pakistan-embassy",
-    "count": 1
    }
   ],
   "www.reddit.com": [
@@ -7235,7 +7259,7 @@
   "Google": [
    {
     "path": "/map",
-    "count": 9
+    "count": 10
    },
    {
     "path": "/ar/districts/al-yamamah",
@@ -7311,10 +7335,6 @@
    },
    {
     "path": "/ar/nearest-station",
-    "count": 1
-   },
-   {
-    "path": "/destinations/pakistan-embassy",
     "count": 1
    }
   ],
@@ -7542,6 +7562,12 @@
     "count": 1
    }
   ],
+  "Yandex": [
+   {
+    "path": "/ru.html",
+    "count": 3
+   }
+  ],
   "riyadhmetro.fyi/stations/al-aziziah": [
    {
     "path": "/districts/al-aziziyah",
@@ -7558,13 +7584,13 @@
  "toprefs": [
   {
    "name": "",
-   "count": 541,
+   "count": 544,
    "ref_scheme": "o"
   },
   {
    "id": "chatgpt.com",
    "name": "chatgpt.com",
-   "count": 166,
+   "count": 167,
    "ref_scheme": "c"
   },
   {
@@ -7576,7 +7602,7 @@
   {
    "id": "Google",
    "name": "Google",
-   "count": 71,
+   "count": 72,
    "ref_scheme": "g"
   },
   {
@@ -7616,6 +7642,12 @@
    "ref_scheme": "h"
   },
   {
+   "id": "Yandex",
+   "name": "Yandex",
+   "count": 9,
+   "ref_scheme": "g"
+  },
+  {
    "id": "Yahoo",
    "name": "Yahoo",
    "count": 6,
@@ -7644,12 +7676,6 @@
    "name": "riyadhmetro.fyi/ar/lines/red-line",
    "count": 6,
    "ref_scheme": "h"
-  },
-  {
-   "id": "Yandex",
-   "name": "Yandex",
-   "count": 4,
-   "ref_scheme": "g"
   },
   {
    "id": "riyadhmetro.fyi/ar/map",
@@ -7860,12 +7886,12 @@
   {
    "id": "eng",
    "name": "English",
-   "count": 634
+   "count": 635
   },
   {
    "id": "ara",
    "name": "Arabic",
-   "count": 348
+   "count": 349
   },
   {
    "id": "(unknown)",
@@ -7873,14 +7899,14 @@
    "count": 52
   },
   {
+   "id": "rus",
+   "name": "Russian",
+   "count": 15
+  },
+  {
    "id": "zho",
    "name": "Chinese",
    "count": 13
-  },
-  {
-   "id": "rus",
-   "name": "Russian",
-   "count": 7
   },
   {
    "id": "spa",
@@ -7907,7 +7933,7 @@
   {
    "id": "SA",
    "name": "Saudi Arabia",
-   "count": 859
+   "count": 869
   },
   {
    "id": "GB",
@@ -8094,7 +8120,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 729
+   "count": 738
   },
   {
    "id": "tablet",
@@ -8104,7 +8130,7 @@
   {
    "id": "desktop",
    "name": "",
-   "count": 283
+   "count": 284
   },
   {
    "id": "desktophd",
@@ -8121,12 +8147,12 @@
   {
    "id": "Chrome",
    "name": "Chrome",
-   "count": 657
+   "count": 658
   },
   {
    "id": "Safari",
    "name": "Safari",
-   "count": 347
+   "count": 356
   },
   {
    "name": "",
@@ -8142,7 +8168,7 @@
   {
    "id": "iOS",
    "name": "iOS",
-   "count": 386
+   "count": 395
   },
   {
    "id": "Android",
@@ -8152,7 +8178,7 @@
   {
    "id": "Windows",
    "name": "Windows",
-   "count": 266
+   "count": 267
   },
   {
    "id": "Linux",

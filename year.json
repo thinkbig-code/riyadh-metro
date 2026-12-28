@@ -1,12 +1,12 @@
 {
  "site": "https://riyadhmetro.goatcounter.com",
- "generated": "2026-12-28T08:15:11Z",
+ "generated": "2026-12-28T12:29:38Z",
  "start": "2025-12-28",
  "end": "2026-12-29",
  "total": {
-  "total": 5750,
-  "total_events": 2255,
-  "total_utc": 5750,
+  "total": 5760,
+  "total_events": 2261,
+  "total_utc": 5760,
   "stats": [
    {
     "day": "2025-12-28",
@@ -10189,7 +10189,7 @@
      1
     ],
     "daily": 13,
-    "monthly": 955
+    "monthly": 965
    },
    {
     "day": "2026-12-02",
@@ -10973,7 +10973,7 @@
      0
     ],
     "daily": 53,
-    "weekly": 61
+    "weekly": 71
    },
    {
     "day": "2026-12-28",
@@ -10991,7 +10991,7 @@
      1,
      1,
      0,
-     0,
+     10,
      0,
      0,
      0,
@@ -11003,7 +11003,7 @@
      0,
      0
     ],
-    "daily": 8
+    "daily": 18
    },
    {
     "day": "2026-12-29",
@@ -11138,7 +11138,7 @@
    "path_id": 110432364,
    "title": "en",
    "event": true,
-   "count": 764,
+   "count": 766,
    "daily": {
     "2026-10-08": 96,
     "2026-10-09": 47,
@@ -11217,7 +11217,7 @@
     "2026-12-25": 11,
     "2026-12-26": 9,
     "2026-12-27": 5,
-    "2026-12-28": 1
+    "2026-12-28": 3
    }
   },
   {
@@ -11345,7 +11345,7 @@
    "path_id": 110710457,
    "title": "Riyadh Metro Map 2026: All Lines and Stations (Image and Interactive)",
    "event": false,
-   "count": 127,
+   "count": 128,
    "daily": {
     "2026-10-09": 2,
     "2026-10-10": 3,
@@ -11407,7 +11407,7 @@
     "2026-12-25": 1,
     "2026-12-26": 4,
     "2026-12-27": 1,
-    "2026-12-28": 1
+    "2026-12-28": 2
    }
   },
   {
@@ -12019,6 +12019,27 @@
    }
   },
   {
+   "path": "place/p_king_khalid_airport_terminals_1_2/to",
+   "path_id": 110315048,
+   "title": "en|name",
+   "event": true,
+   "count": 14,
+   "daily": {
+    "2026-10-07": 1,
+    "2026-10-08": 3,
+    "2026-10-12": 1,
+    "2026-10-14": 1,
+    "2026-10-22": 1,
+    "2026-10-24": 1,
+    "2026-10-28": 1,
+    "2026-10-30": 1,
+    "2026-11-16": 1,
+    "2026-11-23": 1,
+    "2026-11-29": 1,
+    "2026-12-28": 1
+   }
+  },
+  {
    "path": "/districts/al-yasmeen",
    "path_id": 111876907,
    "title": "Nearest Metro Station to Al Yasmeen, Riyadh: Dr Sulaiman Al Habib, 2.1 km",
@@ -12076,26 +12097,6 @@
     "2026-11-30": 1,
     "2026-12-06": 1,
     "2026-12-14": 1
-   }
-  },
-  {
-   "path": "place/p_king_khalid_airport_terminals_1_2/to",
-   "path_id": 110315048,
-   "title": "en|name",
-   "event": true,
-   "count": 13,
-   "daily": {
-    "2026-10-07": 1,
-    "2026-10-08": 3,
-    "2026-10-12": 1,
-    "2026-10-14": 1,
-    "2026-10-22": 1,
-    "2026-10-24": 1,
-    "2026-10-28": 1,
-    "2026-10-30": 1,
-    "2026-11-16": 1,
-    "2026-11-23": 1,
-    "2026-11-29": 1
    }
   },
   {
@@ -13423,6 +13424,18 @@
    }
   },
   {
+   "path": "/ru.html",
+   "path_id": 112351595,
+   "title": "Интерактивная схема метро Эр-Рияда: все 6 линий",
+   "event": false,
+   "count": 6,
+   "daily": {
+    "2026-10-16": 2,
+    "2026-11-30": 2,
+    "2026-12-28": 2
+   }
+  },
+  {
    "path": "/ar/districts/al-fayha",
    "path_id": 112330224,
    "title": "أقرب محطة مترو لحي الفيحاء في الرياض: محطة طريق هارون الرشيد (داخل الحي)",
@@ -14610,6 +14623,18 @@
    }
   },
   {
+   "path": "/destinations/u-walk",
+   "path_id": 112527155,
+   "title": "U Walk Metro Station: King Salman Oasis (Red Line)",
+   "event": false,
+   "count": 4,
+   "daily": {
+    "2026-10-17": 2,
+    "2026-10-31": 1,
+    "2026-12-28": 1
+   }
+  },
+  {
    "path": "/destinations/sahara-mall",
    "path_id": 112492787,
    "title": "Sahara Mall and Hayat Mall Metro Station: King Abdulaziz Road, 6 min walk",
@@ -14630,17 +14655,6 @@
    "count": 4,
    "daily": {
     "2026-10-16": 4
-   }
-  },
-  {
-   "path": "/ru.html",
-   "path_id": 112351595,
-   "title": "Интерактивная схема метро Эр-Рияда: все 6 линий",
-   "event": false,
-   "count": 4,
-   "daily": {
-    "2026-10-16": 2,
-    "2026-11-30": 2
    }
   },
   {
@@ -14820,6 +14834,18 @@
     "2026-10-22": 1,
     "2026-11-29": 1,
     "2026-12-27": 1
+   }
+  },
+  {
+   "path": "geo/ok/urubah",
+   "path_id": 110302101,
+   "title": "en",
+   "event": true,
+   "count": 4,
+   "daily": {
+    "2026-10-07": 1,
+    "2026-10-08": 1,
+    "2026-12-28": 2
    }
   },
   {
@@ -15643,17 +15669,6 @@
     "2026-10-17": 1,
     "2026-10-29": 1,
     "2026-12-26": 1
-   }
-  },
-  {
-   "path": "/destinations/u-walk",
-   "path_id": 112527155,
-   "title": "U Walk Metro Station: King Salman Oasis (Red Line)",
-   "event": false,
-   "count": 3,
-   "daily": {
-    "2026-10-17": 2,
-    "2026-10-31": 1
    }
   },
   {
@@ -16931,6 +16946,17 @@
    "daily": {
     "2026-10-30": 1,
     "2026-10-31": 1
+   }
+  },
+  {
+   "path": "route/urubah/p_king_khalid_airport_terminals_1_2",
+   "path_id": 116857284,
+   "title": "ar|popular|ok",
+   "event": true,
+   "count": 2,
+   "daily": {
+    "2026-10-30": 1,
+    "2026-12-28": 1
    }
   },
   {
@@ -18259,17 +18285,6 @@
    "daily": {
     "2026-10-07": 1,
     "2026-10-11": 1
-   }
-  },
-  {
-   "path": "geo/ok/urubah",
-   "path_id": 110302101,
-   "title": "en",
-   "event": true,
-   "count": 2,
-   "daily": {
-    "2026-10-07": 1,
-    "2026-10-08": 1
    }
   },
   {
@@ -21342,16 +21357,6 @@
    "path": "station/urubah/to",
    "path_id": 116857426,
    "title": "ar|name",
-   "event": true,
-   "count": 1,
-   "daily": {
-    "2026-10-30": 1
-   }
-  },
-  {
-   "path": "route/urubah/p_king_khalid_airport_terminals_1_2",
-   "path_id": 116857284,
-   "title": "ar|popular|ok",
    "event": true,
    "count": 1,
    "daily": {
@@ -27351,9 +27356,9 @@
  ],
  "summary": {
   "_about": "visits = page loads only (events excluded; GoatCounter's own total adds them). visitor_days = visit/new + visit/return, one per browser per day, counted since the visit events exist; only the map page sends them, so people who opened just a station or district page are not in it. events_total = actions inside the map.",
-  "visits": 3495,
-  "events_total": 2255,
-  "goatcounter_total_with_events": 5750,
+  "visits": 3499,
+  "events_total": 2261,
+  "goatcounter_total_with_events": 5760,
   "page_loads_by_day": {
    "2026-10-02": 2,
    "2026-10-03": 9,
@@ -27442,7 +27447,7 @@
    "2026-12-25": 32,
    "2026-12-26": 33,
    "2026-12-27": 31,
-   "2026-12-28": 7
+   "2026-12-28": 11
   },
   "visitor_days_by_day": {
    "2026-10-08": 96,
@@ -27525,11 +27530,11 @@
    "2026-12-25": 12,
    "2026-12-26": 13,
    "2026-12-27": 8,
-   "2026-12-28": 1
+   "2026-12-28": 3
   },
-  "visitor_days": 919,
-  "return_rate": 0.169,
-  "routes": 602,
+  "visitor_days": 921,
+  "return_rate": 0.168,
+  "routes": 603,
   "routes_not_found": 0,
   "routes_per_visit": 0.17,
   "routes_per_visitor_day": 0.63,
@@ -27667,12 +27672,12 @@
   "nearest_station": {
    "denied": 26,
    "fail": 10,
-   "ok": 60,
+   "ok": 62,
    "far": 12,
    "outside": 3
   },
   "visitors_new_return": {
-   "new": 764,
+   "new": 766,
    "return": 155
   },
   "top_routes": [
@@ -27759,6 +27764,10 @@
     "count": 14
    },
    {
+    "name": "urubah",
+    "count": 14
+   },
+   {
     "name": "sabic",
     "count": 14
    },
@@ -27773,10 +27782,6 @@
    {
     "name": "ksu",
     "count": 13
-   },
-   {
-    "name": "urubah",
-    "count": 13
    }
   ],
   "top_destinations": [
@@ -27786,7 +27791,7 @@
    },
    {
     "name": "p_king_khalid_airport_terminals_1_2",
-    "count": 22
+    "count": 23
    },
    {
     "name": "uthman",
@@ -27974,7 +27979,7 @@
   "/map": [
    {
     "name": "Google",
-    "count": 47
+    "count": 48
    },
    {
     "name": "www.bing.com",
@@ -29436,7 +29441,7 @@
    },
    {
     "path": "/map",
-    "count": 47
+    "count": 48
    },
    {
     "path": "/ar/districts/al-qadisiyah",
@@ -30333,19 +30338,19 @@
  "toprefs": [
   {
    "name": "",
-   "count": 2642,
+   "count": 2645,
    "ref_scheme": "o"
   },
   {
    "id": "Google",
    "name": "Google",
-   "count": 1162,
+   "count": 1163,
    "ref_scheme": "g"
   },
   {
    "id": "chatgpt.com",
    "name": "chatgpt.com",
-   "count": 530,
+   "count": 531,
    "ref_scheme": "c"
   },
   {
@@ -30421,6 +30426,12 @@
    "ref_scheme": "h"
   },
   {
+   "id": "Yandex",
+   "name": "Yandex",
+   "count": 14,
+   "ref_scheme": "g"
+  },
+  {
    "id": "riyadhmetro.fyi/ar/routes/kafd-to-riyadh-gallery-mall",
    "name": "riyadhmetro.fyi/ar/routes/kafd-to-riyadh-gallery-mall",
    "count": 12,
@@ -30455,12 +30466,6 @@
    "name": "riyadhmetro.fyi/ar/stations/khurais-road",
    "count": 10,
    "ref_scheme": "h"
-  },
-  {
-   "id": "Yandex",
-   "name": "Yandex",
-   "count": 9,
-   "ref_scheme": "g"
   },
   {
    "id": "riyadhmetro.fyi/stations",
@@ -30635,12 +30640,12 @@
   {
    "id": "eng",
    "name": "English",
-   "count": 3888
+   "count": 3889
   },
   {
    "id": "ara",
    "name": "Arabic",
-   "count": 1659
+   "count": 1660
   },
   {
    "id": "(unknown)",
@@ -30650,7 +30655,7 @@
   {
    "id": "rus",
    "name": "Russian",
-   "count": 26
+   "count": 34
   },
   {
    "id": "fra",
@@ -30727,7 +30732,7 @@
   {
    "id": "SA",
    "name": "Saudi Arabia",
-   "count": 4793
+   "count": 4803
   },
   {
    "id": "US",
@@ -30979,7 +30984,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 4467
+   "count": 4476
   },
   {
    "id": "tablet",
@@ -30989,7 +30994,7 @@
   {
    "id": "desktop",
    "name": "",
-   "count": 1037
+   "count": 1038
   },
   {
    "id": "desktophd",
@@ -31006,12 +31011,12 @@
   {
    "id": "Chrome",
    "name": "Chrome",
-   "count": 3184
+   "count": 3185
   },
   {
    "id": "Safari",
    "name": "Safari",
-   "count": 2403
+   "count": 2412
   },
   {
    "name": "",
@@ -31027,7 +31032,7 @@
   {
    "id": "iOS",
    "name": "iOS",
-   "count": 2428
+   "count": 2437
   },
   {
    "id": "Android",
@@ -31037,7 +31042,7 @@
   {
    "id": "Windows",
    "name": "Windows",
-   "count": 932
+   "count": 933
   },
   {
    "id": "macOS",
