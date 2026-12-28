@@ -1,12 +1,12 @@
 {
  "site": "https://riyadhmetro.goatcounter.com",
- "generated": "2026-12-28T03:20:22Z",
+ "generated": "2026-12-28T08:15:11Z",
  "start": "2025-12-28",
  "end": "2026-12-29",
  "total": {
-  "total": 5744,
-  "total_events": 2254,
-  "total_utc": 5744,
+  "total": 5750,
+  "total_events": 2255,
+  "total_utc": 5750,
   "stats": [
    {
     "day": "2025-12-28",
@@ -10189,7 +10189,7 @@
      1
     ],
     "daily": 13,
-    "monthly": 949
+    "monthly": 955
    },
    {
     "day": "2026-12-02",
@@ -10973,7 +10973,7 @@
      0
     ],
     "daily": 53,
-    "weekly": 55
+    "weekly": 61
    },
    {
     "day": "2026-12-28",
@@ -10985,11 +10985,11 @@
      1,
      0,
      0,
+     2,
      0,
-     0,
-     0,
-     0,
-     0,
+     2,
+     1,
+     1,
      0,
      0,
      0,
@@ -11003,7 +11003,7 @@
      0,
      0
     ],
-    "daily": 2
+    "daily": 8
    },
    {
     "day": "2026-12-29",
@@ -11043,7 +11043,7 @@
    "path_id": 109278741,
    "title": "Interactive Riyadh Metro Map: all 6 lines",
    "event": false,
-   "count": 1007,
+   "count": 1008,
    "daily": {
     "2026-10-02": 2,
     "2026-10-03": 9,
@@ -11129,7 +11129,8 @@
     "2026-12-24": 7,
     "2026-12-25": 12,
     "2026-12-26": 12,
-    "2026-12-27": 6
+    "2026-12-27": 6,
+    "2026-12-28": 1
    }
   },
   {
@@ -11137,7 +11138,7 @@
    "path_id": 110432364,
    "title": "en",
    "event": true,
-   "count": 763,
+   "count": 764,
    "daily": {
     "2026-10-08": 96,
     "2026-10-09": 47,
@@ -11215,7 +11216,8 @@
     "2026-12-24": 6,
     "2026-12-25": 11,
     "2026-12-26": 9,
-    "2026-12-27": 5
+    "2026-12-27": 5,
+    "2026-12-28": 1
    }
   },
   {
@@ -11343,7 +11345,7 @@
    "path_id": 110710457,
    "title": "Riyadh Metro Map 2026: All Lines and Stations (Image and Interactive)",
    "event": false,
-   "count": 126,
+   "count": 127,
    "daily": {
     "2026-10-09": 2,
     "2026-10-10": 3,
@@ -11404,7 +11406,8 @@
     "2026-12-24": 2,
     "2026-12-25": 1,
     "2026-12-26": 4,
-    "2026-12-27": 1
+    "2026-12-27": 1,
+    "2026-12-28": 1
    }
   },
   {
@@ -12248,6 +12251,25 @@
    }
   },
   {
+   "path": "/ar/districts/al-nuzha",
+   "path_id": 114063834,
+   "title": "أقرب محطة مترو لحي النزهة في الرياض: محطة النزهة، 1.1 كم",
+   "event": false,
+   "count": 11,
+   "daily": {
+    "2026-10-22": 1,
+    "2026-10-24": 1,
+    "2026-11-01": 1,
+    "2026-11-04": 1,
+    "2026-11-10": 1,
+    "2026-12-04": 1,
+    "2026-12-10": 1,
+    "2026-12-16": 1,
+    "2026-12-27": 1,
+    "2026-12-28": 2
+   }
+  },
+  {
    "path": "/ar/rules",
    "path_id": 113228104,
    "title": "قواعد وغرامات مترو الرياض 2026: التذاكر وبطاقة درب والأخطاء الشائعة",
@@ -12473,24 +12495,6 @@
     "2026-11-10": 1,
     "2026-11-11": 2,
     "2026-11-25": 3
-   }
-  },
-  {
-   "path": "/ar/districts/al-nuzha",
-   "path_id": 114063834,
-   "title": "أقرب محطة مترو لحي النزهة في الرياض: محطة النزهة، 1.1 كم",
-   "event": false,
-   "count": 9,
-   "daily": {
-    "2026-10-22": 1,
-    "2026-10-24": 1,
-    "2026-11-01": 1,
-    "2026-11-04": 1,
-    "2026-11-10": 1,
-    "2026-12-04": 1,
-    "2026-12-10": 1,
-    "2026-12-16": 1,
-    "2026-12-27": 1
    }
   },
   {
@@ -15394,6 +15398,18 @@
    }
   },
   {
+   "path": "/ar/districts/al-shohda",
+   "path_id": 114703526,
+   "title": "أقرب محطة مترو لحي الشهداء في الرياض: محطة غرناطة (داخل الحي)",
+   "event": false,
+   "count": 3,
+   "daily": {
+    "2026-10-24": 1,
+    "2026-10-31": 1,
+    "2026-12-28": 1
+   }
+  },
+  {
    "path": "/ar/stations/granada",
    "path_id": 114703262,
    "title": "محطة غرناطة، مترو الرياض: المسار البنفسجي (رقم 79)",
@@ -17134,17 +17150,6 @@
    "daily": {
     "2026-10-25": 1,
     "2026-12-22": 1
-   }
-  },
-  {
-   "path": "/ar/districts/al-shohda",
-   "path_id": 114703526,
-   "title": "أقرب محطة مترو لحي الشهداء في الرياض: محطة غرناطة (داخل الحي)",
-   "event": false,
-   "count": 2,
-   "daily": {
-    "2026-10-24": 1,
-    "2026-10-31": 1
    }
   },
   {
@@ -27346,9 +27351,9 @@
  ],
  "summary": {
   "_about": "visits = page loads only (events excluded; GoatCounter's own total adds them). visitor_days = visit/new + visit/return, one per browser per day, counted since the visit events exist; only the map page sends them, so people who opened just a station or district page are not in it. events_total = actions inside the map.",
-  "visits": 3490,
-  "events_total": 2254,
-  "goatcounter_total_with_events": 5744,
+  "visits": 3495,
+  "events_total": 2255,
+  "goatcounter_total_with_events": 5750,
   "page_loads_by_day": {
    "2026-10-02": 2,
    "2026-10-03": 9,
@@ -27437,7 +27442,7 @@
    "2026-12-25": 32,
    "2026-12-26": 33,
    "2026-12-27": 31,
-   "2026-12-28": 2
+   "2026-12-28": 7
   },
   "visitor_days_by_day": {
    "2026-10-08": 96,
@@ -27519,9 +27524,10 @@
    "2026-12-24": 7,
    "2026-12-25": 12,
    "2026-12-26": 13,
-   "2026-12-27": 8
+   "2026-12-27": 8,
+   "2026-12-28": 1
   },
-  "visitor_days": 918,
+  "visitor_days": 919,
   "return_rate": 0.169,
   "routes": 602,
   "routes_not_found": 0,
@@ -27666,7 +27672,7 @@
    "outside": 3
   },
   "visitors_new_return": {
-   "new": 763,
+   "new": 764,
    "return": 155
   },
   "top_routes": [
@@ -27832,7 +27838,7 @@
    },
    {
     "name": "chatgpt.com",
-    "count": 35
+    "count": 36
    },
    {
     "name": "Google",
@@ -27972,7 +27978,7 @@
    },
    {
     "name": "www.bing.com",
-    "count": 27
+    "count": 28
    },
    {
     "name": "chatgpt.com",
@@ -28717,6 +28723,24 @@
     "count": 1
    }
   ],
+  "/ar/districts/al-nuzha": [
+   {
+    "name": "Google",
+    "count": 6
+   },
+   {
+    "name": "(direct or unknown)",
+    "count": 2
+   },
+   {
+    "name": "chatgpt.com",
+    "count": 2
+   },
+   {
+    "name": "www.tiktok.com",
+    "count": 1
+   }
+  ],
   "/ar/rules": [
    {
     "name": "www.bing.com",
@@ -28853,20 +28877,6 @@
    {
     "name": "chatgpt.com",
     "count": 4
-   }
-  ],
-  "/ar/districts/al-nuzha": [
-   {
-    "name": "Google",
-    "count": 6
-   },
-   {
-    "name": "chatgpt.com",
-    "count": 2
-   },
-   {
-    "name": "(direct or unknown)",
-    "count": 1
    }
   ],
   "/ar/districts/east-umm-al-hamam": [
@@ -29149,6 +29159,10 @@
     "count": 2
    },
    {
+    "path": "/ar/districts/al-nuzha",
+    "count": 2
+   },
+   {
     "path": "/ar/rules",
     "count": 2
    },
@@ -29209,10 +29223,6 @@
     "count": 1
    },
    {
-    "path": "/ar/districts/al-nuzha",
-    "count": 1
-   },
-   {
     "path": "/ar/districts/east-umm-al-hamam",
     "count": 1
    },
@@ -29256,7 +29266,7 @@
   "chatgpt.com": [
    {
     "path": "/",
-    "count": 35
+    "count": 36
    },
    {
     "path": "/ar/destinations/al-maigliah-market",
@@ -29537,15 +29547,15 @@
     "count": 6
    },
    {
+    "path": "/ar/districts/al-nuzha",
+    "count": 6
+   },
+   {
     "path": "/ar/districts/al-uraija",
     "count": 6
    },
    {
     "path": "/destinations/al-nakheel-mall",
-    "count": 6
-   },
-   {
-    "path": "/ar/districts/al-nuzha",
     "count": 6
    },
    {
@@ -29690,7 +29700,7 @@
   "www.bing.com": [
    {
     "path": "/map",
-    "count": 27
+    "count": 28
    },
    {
     "path": "/ar/map",
@@ -30259,6 +30269,10 @@
     "count": 1
    },
    {
+    "path": "/ar/districts/al-nuzha",
+    "count": 1
+   },
+   {
     "path": "/ar/districts/al-uraija",
     "count": 1
    },
@@ -30319,19 +30333,19 @@
  "toprefs": [
   {
    "name": "",
-   "count": 2640,
+   "count": 2642,
    "ref_scheme": "o"
   },
   {
    "id": "Google",
    "name": "Google",
-   "count": 1161,
+   "count": 1162,
    "ref_scheme": "g"
   },
   {
    "id": "chatgpt.com",
    "name": "chatgpt.com",
-   "count": 529,
+   "count": 530,
    "ref_scheme": "c"
   },
   {
@@ -30343,13 +30357,13 @@
   {
    "id": "www.bing.com",
    "name": "www.bing.com",
-   "count": 205,
+   "count": 206,
    "ref_scheme": "h"
   },
   {
    "id": "www.tiktok.com",
    "name": "www.tiktok.com",
-   "count": 140,
+   "count": 141,
    "ref_scheme": "h"
   },
   {
@@ -30621,12 +30635,12 @@
   {
    "id": "eng",
    "name": "English",
-   "count": 3887
+   "count": 3888
   },
   {
    "id": "ara",
    "name": "Arabic",
-   "count": 1655
+   "count": 1659
   },
   {
    "id": "(unknown)",
@@ -30646,7 +30660,7 @@
   {
    "id": "zho",
    "name": "Chinese",
-   "count": 15
+   "count": 16
   },
   {
    "id": "ind",
@@ -30713,12 +30727,12 @@
   {
    "id": "SA",
    "name": "Saudi Arabia",
-   "count": 4788
+   "count": 4793
   },
   {
    "id": "US",
    "name": "United States",
-   "count": 182
+   "count": 183
   },
   {
    "id": "GB",
@@ -30965,7 +30979,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 4462
+   "count": 4467
   },
   {
    "id": "tablet",
@@ -30975,7 +30989,7 @@
   {
    "id": "desktop",
    "name": "",
-   "count": 1036
+   "count": 1037
   },
   {
    "id": "desktophd",
@@ -30992,12 +31006,12 @@
   {
    "id": "Chrome",
    "name": "Chrome",
-   "count": 3179
+   "count": 3184
   },
   {
    "id": "Safari",
    "name": "Safari",
-   "count": 2402
+   "count": 2403
   },
   {
    "name": "",
@@ -31013,17 +31027,17 @@
   {
    "id": "iOS",
    "name": "iOS",
-   "count": 2427
+   "count": 2428
   },
   {
    "id": "Android",
    "name": "Android",
-   "count": 2095
+   "count": 2099
   },
   {
    "id": "Windows",
    "name": "Windows",
-   "count": 931
+   "count": 932
   },
   {
    "id": "macOS",
