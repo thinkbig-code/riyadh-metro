@@ -1,12 +1,12 @@
 {
  "site": "https://riyadhmetro.goatcounter.com",
- "generated": "2026-12-29T08:23:57Z",
+ "generated": "2026-12-29T13:59:37Z",
  "start": "2025-12-29",
  "end": "2026-12-30",
  "total": {
-  "total": 5819,
-  "total_events": 2290,
-  "total_utc": 5819,
+  "total": 5841,
+  "total_events": 2302,
+  "total_utc": 5841,
   "stats": [
    {
     "day": "2025-12-29",
@@ -10159,7 +10159,7 @@
      1
     ],
     "daily": 13,
-    "monthly": 1024
+    "monthly": 1046
    },
    {
     "day": "2026-12-02",
@@ -10973,7 +10973,7 @@
      1
     ],
     "daily": 53,
-    "weekly": 77
+    "weekly": 99
    },
    {
     "day": "2026-12-29",
@@ -10990,12 +10990,12 @@
      4,
      1,
      4,
+     2,
+     6,
      1,
      0,
-     0,
-     0,
-     0,
-     0,
+     2,
+     12,
      0,
      0,
      0,
@@ -11003,7 +11003,7 @@
      0,
      0
     ],
-    "daily": 24
+    "daily": 46
    },
    {
     "day": "2026-12-30",
@@ -11043,7 +11043,7 @@
    "path_id": 109278741,
    "title": "Interactive Riyadh Metro Map: all 6 lines",
    "event": false,
-   "count": 1018,
+   "count": 1020,
    "daily": {
     "2026-10-02": 2,
     "2026-10-03": 9,
@@ -11131,7 +11131,7 @@
     "2026-12-26": 12,
     "2026-12-27": 6,
     "2026-12-28": 4,
-    "2026-12-29": 7
+    "2026-12-29": 9
    }
   },
   {
@@ -11139,7 +11139,7 @@
    "path_id": 110432364,
    "title": "en",
    "event": true,
-   "count": 772,
+   "count": 774,
    "daily": {
     "2026-10-08": 96,
     "2026-10-09": 47,
@@ -11219,7 +11219,7 @@
     "2026-12-26": 9,
     "2026-12-27": 5,
     "2026-12-28": 5,
-    "2026-12-29": 4
+    "2026-12-29": 6
    }
   },
   {
@@ -11276,7 +11276,7 @@
    "path_id": 110708664,
    "title": "en",
    "event": true,
-   "count": 158,
+   "count": 159,
    "daily": {
     "2026-10-09": 2,
     "2026-10-10": 4,
@@ -11341,7 +11341,7 @@
     "2026-12-26": 4,
     "2026-12-27": 3,
     "2026-12-28": 1,
-    "2026-12-29": 2
+    "2026-12-29": 3
    }
   },
   {
@@ -11420,7 +11420,7 @@
    "path_id": 110284017,
    "title": "خريطة مترو الرياض ومخطط الرحلات: المسارات الستة",
    "event": false,
-   "count": 102,
+   "count": 103,
    "daily": {
     "2026-10-07": 1,
     "2026-10-10": 1,
@@ -11470,7 +11470,8 @@
     "2026-12-24": 1,
     "2026-12-26": 1,
     "2026-12-27": 3,
-    "2026-12-28": 1
+    "2026-12-28": 1,
+    "2026-12-29": 1
    }
   },
   {
@@ -11536,6 +11537,34 @@
    }
   },
   {
+   "path": "/ar/nearest-station",
+   "path_id": 112000992,
+   "title": "أقرب محطة مترو إلي في الرياض: ابحث بموقعك",
+   "event": false,
+   "count": 31,
+   "daily": {
+    "2026-10-14": 1,
+    "2026-10-16": 1,
+    "2026-10-19": 1,
+    "2026-10-20": 1,
+    "2026-10-25": 2,
+    "2026-10-30": 2,
+    "2026-10-31": 1,
+    "2026-11-01": 4,
+    "2026-11-04": 1,
+    "2026-11-05": 3,
+    "2026-11-10": 2,
+    "2026-11-11": 4,
+    "2026-11-24": 1,
+    "2026-11-26": 1,
+    "2026-11-27": 1,
+    "2026-11-28": 1,
+    "2026-11-29": 1,
+    "2026-12-26": 1,
+    "2026-12-29": 2
+   }
+  },
+  {
    "path": "/ar/lines",
    "path_id": 112883345,
    "title": "مسارات مترو الرياض (خطوط المترو): المسارات الستة ومحطاتها",
@@ -11562,33 +11591,6 @@
     "2026-11-15": 1,
     "2026-11-18": 1,
     "2026-11-25": 1
-   }
-  },
-  {
-   "path": "/ar/nearest-station",
-   "path_id": 112000992,
-   "title": "أقرب محطة مترو إلي في الرياض: ابحث بموقعك",
-   "event": false,
-   "count": 29,
-   "daily": {
-    "2026-10-14": 1,
-    "2026-10-16": 1,
-    "2026-10-19": 1,
-    "2026-10-20": 1,
-    "2026-10-25": 2,
-    "2026-10-30": 2,
-    "2026-10-31": 1,
-    "2026-11-01": 4,
-    "2026-11-04": 1,
-    "2026-11-05": 3,
-    "2026-11-10": 2,
-    "2026-11-11": 4,
-    "2026-11-24": 1,
-    "2026-11-26": 1,
-    "2026-11-27": 1,
-    "2026-11-28": 1,
-    "2026-11-29": 1,
-    "2026-12-26": 1
    }
   },
   {
@@ -11624,7 +11626,7 @@
    "path_id": 110295286,
    "title": "en",
    "event": true,
-   "count": 27,
+   "count": 28,
    "daily": {
     "2026-10-07": 2,
     "2026-10-08": 7,
@@ -11638,7 +11640,8 @@
     "2026-10-27": 1,
     "2026-12-25": 1,
     "2026-12-27": 1,
-    "2026-12-28": 1
+    "2026-12-28": 1,
+    "2026-12-29": 1
    }
   },
   {
@@ -12590,6 +12593,23 @@
    }
   },
   {
+   "path": "/districts/qurtubah",
+   "path_id": 110768019,
+   "title": "Nearest Metro Station to Qurtubah, Riyadh: SABIC, 2.6 km",
+   "event": false,
+   "count": 9,
+   "daily": {
+    "2026-10-09": 1,
+    "2026-10-17": 1,
+    "2026-10-18": 1,
+    "2026-10-25": 1,
+    "2026-11-01": 1,
+    "2026-11-27": 1,
+    "2026-12-15": 2,
+    "2026-12-29": 1
+   }
+  },
+  {
    "path": "/ar/destinations/prince-sultan-military-medical-city",
    "path_id": 118170944,
    "title": "محطة مترو مدينة الأمير سلطان الطبية العسكرية: محطة نادي الضباط",
@@ -12867,22 +12887,6 @@
     "2026-10-25": 2,
     "2026-11-21": 1,
     "2026-12-14": 1
-   }
-  },
-  {
-   "path": "/districts/qurtubah",
-   "path_id": 110768019,
-   "title": "Nearest Metro Station to Qurtubah, Riyadh: SABIC, 2.6 km",
-   "event": false,
-   "count": 8,
-   "daily": {
-    "2026-10-09": 1,
-    "2026-10-17": 1,
-    "2026-10-18": 1,
-    "2026-10-25": 1,
-    "2026-11-01": 1,
-    "2026-11-27": 1,
-    "2026-12-15": 2
    }
   },
   {
@@ -13420,6 +13424,19 @@
    }
   },
   {
+   "path": "app/open/-",
+   "path_id": 113252275,
+   "title": "en",
+   "event": true,
+   "count": 6,
+   "daily": {
+    "2026-10-20": 1,
+    "2026-12-17": 1,
+    "2026-12-28": 2,
+    "2026-12-29": 2
+   }
+  },
+  {
    "path": "/districts/al-murabba",
    "path_id": 112555949,
    "title": "Nearest Metro Station to Al Murabba, Riyadh: Passport Department (in the district)",
@@ -13575,6 +13592,20 @@
     "2026-10-21": 1,
     "2026-10-23": 2,
     "2026-10-25": 1
+   }
+  },
+  {
+   "path": "geo/ok/granadia",
+   "path_id": 110423149,
+   "title": "en",
+   "event": true,
+   "count": 6,
+   "daily": {
+    "2026-10-08": 1,
+    "2026-10-09": 1,
+    "2026-10-24": 2,
+    "2026-10-26": 1,
+    "2026-12-29": 1
    }
   },
   {
@@ -13796,6 +13827,19 @@
    }
   },
   {
+   "path": "/destinations/smc-hospital",
+   "path_id": 116530482,
+   "title": "Specialized Medical Center Hospital Metro Station: Ministry of Interior, 16 min walk",
+   "event": false,
+   "count": 5,
+   "daily": {
+    "2026-10-29": 1,
+    "2026-11-28": 2,
+    "2026-12-03": 1,
+    "2026-12-29": 1
+   }
+  },
+  {
    "path": "/ar/destinations/boulevard-city",
    "path_id": 115485507,
    "title": "محطة مترو بوليفارد سيتي: محطة المركز المالي",
@@ -13926,19 +13970,6 @@
     "2026-11-03": 1,
     "2026-11-30": 1,
     "2026-12-26": 1
-   }
-  },
-  {
-   "path": "app/open/-",
-   "path_id": 113252275,
-   "title": "en",
-   "event": true,
-   "count": 5,
-   "daily": {
-    "2026-10-20": 1,
-    "2026-12-17": 1,
-    "2026-12-28": 2,
-    "2026-12-29": 1
    }
   },
   {
@@ -14158,19 +14189,6 @@
    }
   },
   {
-   "path": "geo/ok/granadia",
-   "path_id": 110423149,
-   "title": "en",
-   "event": true,
-   "count": 5,
-   "daily": {
-    "2026-10-08": 1,
-    "2026-10-09": 1,
-    "2026-10-24": 2,
-    "2026-10-26": 1
-   }
-  },
-  {
    "path": "place/p_kafd_king_abdullah_financial_district/from",
    "path_id": 110418694,
    "title": "en|name",
@@ -14216,6 +14234,19 @@
    "daily": {
     "2026-10-07": 2,
     "2026-10-08": 3
+   }
+  },
+  {
+   "path": "/routes/riyadh-airport-to-princess-nourah-university",
+   "path_id": 128533739,
+   "title": "Riyadh Airport to Princess Nourah University by metro: Time, Fare and Steps",
+   "event": false,
+   "count": 4,
+   "daily": {
+    "2026-11-28": 1,
+    "2026-12-10": 1,
+    "2026-12-28": 1,
+    "2026-12-29": 1
    }
   },
   {
@@ -14380,18 +14411,6 @@
     "2026-11-07": 1,
     "2026-12-03": 1,
     "2026-12-25": 1
-   }
-  },
-  {
-   "path": "/destinations/smc-hospital",
-   "path_id": 116530482,
-   "title": "Specialized Medical Center Hospital Metro Station: Ministry of Interior, 16 min walk",
-   "event": false,
-   "count": 4,
-   "daily": {
-    "2026-10-29": 1,
-    "2026-11-28": 2,
-    "2026-12-03": 1
    }
   },
   {
@@ -15021,18 +15040,6 @@
    "daily": {
     "2026-12-02": 1,
     "2026-12-14": 2
-   }
-  },
-  {
-   "path": "/routes/riyadh-airport-to-princess-nourah-university",
-   "path_id": 128533739,
-   "title": "Riyadh Airport to Princess Nourah University by metro: Time, Fare and Steps",
-   "event": false,
-   "count": 3,
-   "daily": {
-    "2026-11-28": 1,
-    "2026-12-10": 1,
-    "2026-12-28": 1
    }
   },
   {
@@ -16345,6 +16352,16 @@
    }
   },
   {
+   "path": "/ar/destinations/smc-hospital",
+   "path_id": 140258475,
+   "title": "محطة مترو مستشفى المركز التخصصي الطبي: محطة وزارة الداخلية، 16 دقيقة سيراً",
+   "event": false,
+   "count": 2,
+   "daily": {
+    "2026-12-29": 2
+   }
+  },
+  {
    "path": "app/installed/-",
    "path_id": 140015188,
    "title": "ar",
@@ -16396,6 +16413,17 @@
    "daily": {
     "2026-12-25": 1,
     "2026-12-27": 1
+   }
+  },
+  {
+   "path": "station/uthman/to",
+   "path_id": 139278367,
+   "title": "ar|name",
+   "event": true,
+   "count": 2,
+   "daily": {
+    "2026-12-25": 1,
+    "2026-12-29": 1
    }
   },
   {
@@ -17555,6 +17583,17 @@
    }
   },
   {
+   "path": "geo/ok/murabba",
+   "path_id": 112879502,
+   "title": "en",
+   "event": true,
+   "count": 2,
+   "daily": {
+    "2026-10-19": 1,
+    "2026-12-29": 1
+   }
+  },
+  {
    "path": "station/wurud/from",
    "path_id": 112855796,
    "title": "ar|name",
@@ -18448,6 +18487,46 @@
    }
   },
   {
+   "path": "route/granadia/skirinah",
+   "path_id": 140266110,
+   "title": "ar|geo|ok",
+   "event": true,
+   "count": 1,
+   "daily": {
+    "2026-12-29": 1
+   }
+  },
+  {
+   "path": "station/skirinah/to",
+   "path_id": 140266099,
+   "title": "ar|name",
+   "event": true,
+   "count": 1,
+   "daily": {
+    "2026-12-29": 1
+   }
+  },
+  {
+   "path": "route/sulimaniyah/t34",
+   "path_id": 140229027,
+   "title": "ar|map|ok",
+   "event": true,
+   "count": 1,
+   "daily": {
+    "2026-12-29": 1
+   }
+  },
+  {
+   "path": "route/murabba/uthman",
+   "path_id": 140221123,
+   "title": "ar|search|ok",
+   "event": true,
+   "count": 1,
+   "daily": {
+    "2026-12-29": 1
+   }
+  },
+  {
    "path": "/ar/destinations/riyadh-dry-port",
    "path_id": 140199618,
    "title": "محطة مترو ميناء الرياض الجاف: محطة سكة الحديد، 11 دقيقة سيراً",
@@ -18811,16 +18890,6 @@
    "path": "geo/ok/khaleej",
    "path_id": 139280464,
    "title": "ar",
-   "event": true,
-   "count": 1,
-   "daily": {
-    "2026-12-25": 1
-   }
-  },
-  {
-   "path": "station/uthman/to",
-   "path_id": 139278367,
-   "title": "ar|name",
    "event": true,
    "count": 1,
    "daily": {
@@ -23011,16 +23080,6 @@
    "path": "route/murabba/p_kafd_king_abdullah_financial_district",
    "path_id": 112879518,
    "title": "en|popular|ok",
-   "event": true,
-   "count": 1,
-   "daily": {
-    "2026-10-19": 1
-   }
-  },
-  {
-   "path": "geo/ok/murabba",
-   "path_id": 112879502,
-   "title": "en",
    "event": true,
    "count": 1,
    "daily": {
@@ -27520,9 +27579,9 @@
  ],
  "summary": {
   "_about": "visits = page loads only (events excluded; GoatCounter's own total adds them). visitor_days = visit/new + visit/return, one per browser per day, counted since the visit events exist; only the map page sends them, so people who opened just a station or district page are not in it. events_total = actions inside the map.",
-  "visits": 3529,
-  "events_total": 2290,
-  "goatcounter_total_with_events": 5819,
+  "visits": 3539,
+  "events_total": 2302,
+  "goatcounter_total_with_events": 5841,
   "page_loads_by_day": {
    "2026-10-02": 2,
    "2026-10-03": 9,
@@ -27612,7 +27671,7 @@
    "2026-12-26": 33,
    "2026-12-27": 31,
    "2026-12-28": 26,
-   "2026-12-29": 15
+   "2026-12-29": 25
   },
   "visitor_days_by_day": {
    "2026-10-08": 96,
@@ -27696,11 +27755,11 @@
    "2026-12-26": 13,
    "2026-12-27": 8,
    "2026-12-28": 6,
-   "2026-12-29": 6
+   "2026-12-29": 9
   },
-  "visitor_days": 930,
+  "visitor_days": 933,
   "return_rate": 0.17,
-  "routes": 607,
+  "routes": 610,
   "routes_not_found": 0,
   "routes_per_visit": 0.17,
   "routes_per_visitor_day": 0.63,
@@ -27836,15 +27895,15 @@
    }
   ],
   "nearest_station": {
-   "denied": 27,
+   "denied": 28,
    "fail": 10,
-   "ok": 64,
+   "ok": 66,
    "far": 12,
    "outside": 3
   },
   "visitors_new_return": {
-   "new": 772,
-   "return": 158
+   "new": 774,
+   "return": 159
   },
   "top_routes": [
    {
@@ -27926,11 +27985,11 @@
     "count": 18
    },
    {
-    "name": "baida",
-    "count": 14
+    "name": "granadia",
+    "count": 15
    },
    {
-    "name": "granadia",
+    "name": "baida",
     "count": 14
    },
    {
@@ -27957,7 +28016,7 @@
    },
    {
     "name": "uthman",
-    "count": 23
+    "count": 24
    },
    {
     "name": "p_king_khalid_airport_terminals_1_2",
@@ -27997,7 +28056,7 @@
   "/": [
    {
     "name": "(direct or unknown)",
-    "count": 677
+    "count": 679
    },
    {
     "name": "tiktok_ad",
@@ -28219,7 +28278,7 @@
   "/ar.html": [
    {
     "name": "(direct or unknown)",
-    "count": 29
+    "count": 30
    },
    {
     "name": "riyadhmetro.fyi/ar/nearest-station",
@@ -28322,24 +28381,6 @@
     "count": 16
    }
   ],
-  "/ar/lines": [
-   {
-    "name": "Google",
-    "count": 25
-   },
-   {
-    "name": "www.bing.com",
-    "count": 2
-   },
-   {
-    "name": "duckduckgo.com",
-    "count": 1
-   },
-   {
-    "name": "riyadhmetro.fyi",
-    "count": 1
-   }
-  ],
   "/ar/nearest-station": [
    {
     "name": "Google",
@@ -28347,7 +28388,7 @@
    },
    {
     "name": "(direct or unknown)",
-    "count": 3
+    "count": 5
    },
    {
     "name": "www.bing.com",
@@ -28379,6 +28420,24 @@
    },
    {
     "name": "riyadhmetro.fyi/ar/stations/hassan-bin-thabit-street",
+    "count": 1
+   }
+  ],
+  "/ar/lines": [
+   {
+    "name": "Google",
+    "count": 25
+   },
+   {
+    "name": "www.bing.com",
+    "count": 2
+   },
+   {
+    "name": "duckduckgo.com",
+    "count": 1
+   },
+   {
+    "name": "riyadhmetro.fyi",
     "count": 1
    }
   ],
@@ -29116,6 +29175,24 @@
     "count": 1
    }
   ],
+  "/districts/qurtubah": [
+   {
+    "name": "chatgpt.com",
+    "count": 5
+   },
+   {
+    "name": "openai",
+    "count": 2
+   },
+   {
+    "name": "(direct or unknown)",
+    "count": 1
+   },
+   {
+    "name": "Google",
+    "count": 1
+   }
+  ],
   "/ar/destinations/prince-sultan-military-medical-city": [
    {
     "name": "chatgpt.com",
@@ -29227,27 +29304,17 @@
     "name": "chatgpt.com",
     "count": 2
    }
-  ],
-  "/ar/districts/al-yamamah": [
-   {
-    "name": "Google",
-    "count": 6
-   },
-   {
-    "name": "chatgpt.com",
-    "count": 2
-   }
   ]
  },
  "ref_pages": {
   "(direct or unknown)": [
    {
     "path": "/",
-    "count": 677
+    "count": 679
    },
    {
     "path": "/ar.html",
-    "count": 29
+    "count": 30
    },
    {
     "path": "/ar/map",
@@ -29274,6 +29341,10 @@
     "count": 6
    },
    {
+    "path": "/ar/nearest-station",
+    "count": 5
+   },
+   {
     "path": "/ar/destinations/al-maigliah-market",
     "count": 5
    },
@@ -29291,10 +29362,6 @@
    },
    {
     "path": "/ar/districts/al-qadisiyah",
-    "count": 3
-   },
-   {
-    "path": "/ar/nearest-station",
     "count": 3
    },
    {
@@ -29410,6 +29477,10 @@
     "count": 1
    },
    {
+    "path": "/districts/qurtubah",
+    "count": 1
+   },
+   {
     "path": "/districts/al-malqa",
     "count": 1
    },
@@ -29504,6 +29575,10 @@
     "count": 5
    },
    {
+    "path": "/districts/qurtubah",
+    "count": 5
+   },
+   {
     "path": "/ar/stations/hassan-bin-thabit-street",
     "count": 5
    },
@@ -29573,10 +29648,6 @@
    },
    {
     "path": "/ar/districts/ghobairah",
-    "count": 2
-   },
-   {
-    "path": "/ar/districts/al-yamamah",
     "count": 2
    },
    {
@@ -29738,10 +29809,6 @@
     "count": 6
    },
    {
-    "path": "/ar/districts/al-yamamah",
-    "count": 6
-   },
-   {
     "path": "/ar/districts",
     "count": 5
    },
@@ -29823,6 +29890,10 @@
    },
    {
     "path": "/ar/stations/western-station",
+    "count": 1
+   },
+   {
+    "path": "/districts/qurtubah",
     "count": 1
    },
    {
@@ -30004,11 +30075,11 @@
     "count": 2
    },
    {
-    "path": "/ar/lines",
+    "path": "/ar/nearest-station",
     "count": 1
    },
    {
-    "path": "/ar/nearest-station",
+    "path": "/ar/lines",
     "count": 1
    }
   ],
@@ -30507,24 +30578,30 @@
     "path": "/lines/orange-line",
     "count": 1
    }
+  ],
+  "openai": [
+   {
+    "path": "/districts/qurtubah",
+    "count": 2
+   }
   ]
  },
  "toprefs": [
   {
    "name": "",
-   "count": 2690,
+   "count": 2709,
    "ref_scheme": "o"
   },
   {
    "id": "Google",
    "name": "Google",
-   "count": 1165,
+   "count": 1166,
    "ref_scheme": "g"
   },
   {
    "id": "chatgpt.com",
    "name": "chatgpt.com",
-   "count": 535,
+   "count": 536,
    "ref_scheme": "c"
   },
   {
@@ -30542,7 +30619,7 @@
   {
    "id": "www.tiktok.com",
    "name": "www.tiktok.com",
-   "count": 142,
+   "count": 143,
    "ref_scheme": "h"
   },
   {
@@ -30814,17 +30891,17 @@
   {
    "id": "eng",
    "name": "English",
-   "count": 3909
+   "count": 3911
   },
   {
    "id": "ara",
    "name": "Arabic",
-   "count": 1694
+   "count": 1706
   },
   {
    "id": "(unknown)",
    "name": "(unknown)",
-   "count": 83
+   "count": 84
   },
   {
    "id": "rus",
@@ -30832,14 +30909,14 @@
    "count": 34
   },
   {
+   "id": "zho",
+   "name": "Chinese",
+   "count": 28
+  },
+  {
    "id": "fra",
    "name": "French",
    "count": 22
-  },
-  {
-   "id": "zho",
-   "name": "Chinese",
-   "count": 21
   },
   {
    "id": "ind",
@@ -30906,7 +30983,7 @@
   {
    "id": "SA",
    "name": "Saudi Arabia",
-   "count": 4853
+   "count": 4867
   },
   {
    "id": "US",
@@ -30916,7 +30993,7 @@
   {
    "id": "GB",
    "name": "United Kingdom",
-   "count": 135
+   "count": 137
   },
   {
    "id": "AE",
@@ -30931,7 +31008,7 @@
   {
    "id": "CA",
    "name": "Canada",
-   "count": 37
+   "count": 39
   },
   {
    "id": "DE",
@@ -30941,7 +31018,7 @@
   {
    "id": "IN",
    "name": "India",
-   "count": 30
+   "count": 33
   },
   {
    "id": "EG",
@@ -30994,13 +31071,13 @@
    "count": 13
   },
   {
-   "id": "AU",
-   "name": "Australia",
-   "count": 11
-  },
-  {
    "id": "JP",
    "name": "Japan",
+   "count": 12
+  },
+  {
+   "id": "AU",
+   "name": "Australia",
    "count": 11
   },
   {
@@ -31158,17 +31235,17 @@
   {
    "id": "phone",
    "name": "",
-   "count": 4525
+   "count": 4543
   },
   {
    "id": "tablet",
    "name": "",
-   "count": 140
+   "count": 142
   },
   {
    "id": "desktop",
    "name": "",
-   "count": 1044
+   "count": 1046
   },
   {
    "id": "desktophd",
@@ -31185,12 +31262,12 @@
   {
    "id": "Chrome",
    "name": "Chrome",
-   "count": 3229
+   "count": 3249
   },
   {
    "id": "Safari",
    "name": "Safari",
-   "count": 2425
+   "count": 2427
   },
   {
    "name": "",
@@ -31206,17 +31283,17 @@
   {
    "id": "iOS",
    "name": "iOS",
-   "count": 2450
+   "count": 2452
   },
   {
    "id": "Android",
    "name": "Android",
-   "count": 2135
+   "count": 2151
   },
   {
    "id": "Windows",
    "name": "Windows",
-   "count": 941
+   "count": 945
   },
   {
    "id": "macOS",
