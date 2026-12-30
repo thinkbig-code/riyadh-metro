@@ -1,12 +1,12 @@
 {
  "site": "https://riyadhmetro.goatcounter.com",
- "generated": "2026-12-30T07:57:35Z",
+ "generated": "2026-12-30T09:53:36Z",
  "start": "2026-11-30",
  "end": "2026-12-31",
  "total": {
-  "total": 1101,
+  "total": 1105,
   "total_events": 352,
-  "total_utc": 1101,
+  "total_utc": 1105,
   "stats": [
    {
     "day": "2026-11-30",
@@ -69,7 +69,7 @@
      1
     ],
     "daily": 13,
-    "monthly": 1074
+    "monthly": 1078
    },
    {
     "day": "2026-12-02",
@@ -883,7 +883,7 @@
      1
     ],
     "daily": 53,
-    "weekly": 127
+    "weekly": 131
    },
    {
     "day": "2026-12-29",
@@ -930,8 +930,8 @@
      0,
      4,
      2,
-     0,
-     0,
+     3,
+     1,
      0,
      0,
      0,
@@ -943,7 +943,7 @@
      0,
      0
     ],
-    "daily": 11
+    "daily": 15
    },
    {
     "day": "2026-12-31",
@@ -1061,7 +1061,7 @@
    "path_id": 110710457,
    "title": "Riyadh Metro Map 2026: All Lines and Stations (Image and Interactive)",
    "event": false,
-   "count": 49,
+   "count": 51,
    "daily": {
     "2026-11-30": 2,
     "2026-12-02": 3,
@@ -1087,7 +1087,7 @@
     "2026-12-27": 1,
     "2026-12-28": 3,
     "2026-12-29": 2,
-    "2026-12-30": 1
+    "2026-12-30": 3
    }
   },
   {
@@ -1462,6 +1462,19 @@
    }
   },
   {
+   "path": "/lines/red-line",
+   "path_id": 113262876,
+   "title": "Riyadh Metro Red Line (Line 2): Stations, Map and Hours",
+   "event": false,
+   "count": 4,
+   "daily": {
+    "2026-12-01": 1,
+    "2026-12-12": 1,
+    "2026-12-23": 1,
+    "2026-12-30": 1
+   }
+  },
+  {
    "path": "/ar/districts/al-rawdah",
    "path_id": 112412104,
    "title": "أقرب محطة مترو لحي الروضة في الرياض: محطة طريق خريص، 3.4 كم",
@@ -1774,18 +1787,6 @@
     "2026-12-03": 1,
     "2026-12-13": 1,
     "2026-12-27": 1
-   }
-  },
-  {
-   "path": "/lines/red-line",
-   "path_id": 113262876,
-   "title": "Riyadh Metro Red Line (Line 2): Stations, Map and Hours",
-   "event": false,
-   "count": 3,
-   "daily": {
-    "2026-12-01": 1,
-    "2026-12-12": 1,
-    "2026-12-23": 1
    }
   },
   {
@@ -2454,6 +2455,17 @@
    "daily": {
     "2026-12-08": 1,
     "2026-12-24": 1
+   }
+  },
+  {
+   "path": "/ar/districts/al-aqeeq",
+   "path_id": 114577512,
+   "title": "أقرب محطة مترو لحي العقيق في الرياض: محطة المركز المالي (داخل الحي)",
+   "event": false,
+   "count": 2,
+   "daily": {
+    "2026-12-13": 1,
+    "2026-12-30": 1
    }
   },
   {
@@ -4987,16 +4999,6 @@
    }
   },
   {
-   "path": "/ar/districts/al-aqeeq",
-   "path_id": 114577512,
-   "title": "أقرب محطة مترو لحي العقيق في الرياض: محطة المركز المالي (داخل الحي)",
-   "event": false,
-   "count": 1,
-   "daily": {
-    "2026-12-13": 1
-   }
-  },
-  {
    "path": "/ar/destinations/king-khalid-grand-mosque",
    "path_id": 114556178,
    "title": "محطة مترو جامع الملك خالد: محطة المدينة التقنية (المسار الأحمر)",
@@ -5839,9 +5841,9 @@
  ],
  "summary": {
   "_about": "visits = page loads only (events excluded; GoatCounter's own total adds them). visitor_days = visit/new + visit/return, one per browser per day, counted since the visit events exist; only the map page sends them, so people who opened just a station or district page are not in it. events_total = actions inside the map.",
-  "visits": 749,
+  "visits": 753,
   "events_total": 352,
-  "goatcounter_total_with_events": 1101,
+  "goatcounter_total_with_events": 1105,
   "page_loads_by_day": {
    "2026-11-30": 20,
    "2026-12-01": 11,
@@ -5873,7 +5875,7 @@
    "2026-12-27": 31,
    "2026-12-28": 26,
    "2026-12-29": 35,
-   "2026-12-30": 10
+   "2026-12-30": 14
   },
   "visitor_days_by_day": {
    "2026-11-30": 5,
@@ -6162,7 +6164,7 @@
   "/map": [
    {
     "name": "www.bing.com",
-    "count": 20
+    "count": 22
    },
    {
     "name": "Google",
@@ -6569,6 +6571,24 @@
     "count": 1
    }
   ],
+  "/lines/red-line": [
+   {
+    "name": "(direct or unknown)",
+    "count": 1
+   },
+   {
+    "name": "Google",
+    "count": 1
+   },
+   {
+    "name": "duckduckgo.com",
+    "count": 1
+   },
+   {
+    "name": "www.bing.com",
+    "count": 1
+   }
+  ],
   "/ar/districts/al-rawdah": [
    {
     "name": "chatgpt.com",
@@ -6759,20 +6779,6 @@
    {
     "name": "(direct or unknown)",
     "count": 2
-   },
-   {
-    "name": "www.bing.com",
-    "count": 1
-   }
-  ],
-  "/lines/red-line": [
-   {
-    "name": "Google",
-    "count": 1
-   },
-   {
-    "name": "duckduckgo.com",
-    "count": 1
    },
    {
     "name": "www.bing.com",
@@ -7026,6 +7032,10 @@
    },
    {
     "path": "/destinations/via-riyadh",
+    "count": 1
+   },
+   {
+    "path": "/lines/red-line",
     "count": 1
    },
    {
@@ -7299,6 +7309,10 @@
     "count": 1
    },
    {
+    "path": "/lines/red-line",
+    "count": 1
+   },
+   {
     "path": "/ar/districts/al-rawdah",
     "count": 1
    },
@@ -7315,10 +7329,6 @@
     "count": 1
    },
    {
-    "path": "/lines/red-line",
-    "count": 1
-   },
-   {
     "path": "/ar/districts/al-malaz",
     "count": 1
    }
@@ -7332,7 +7342,7 @@
   "www.bing.com": [
    {
     "path": "/map",
-    "count": 20
+    "count": 22
    },
    {
     "path": "/lines/blue-line",
@@ -7407,15 +7417,15 @@
     "count": 1
    },
    {
+    "path": "/lines/red-line",
+    "count": 1
+   },
+   {
     "path": "/destinations/saudi-german-hospital",
     "count": 1
    },
    {
     "path": "/destinations/al-nakheel-mall",
-    "count": 1
-   },
-   {
-    "path": "/lines/red-line",
     "count": 1
    },
    {
@@ -7497,15 +7507,15 @@
     "count": 1
    },
    {
+    "path": "/lines/red-line",
+    "count": 1
+   },
+   {
     "path": "/routes/riyadh-airport-to-granada-mall",
     "count": 1
    },
    {
     "path": "/lines/green-line",
-    "count": 1
-   },
-   {
-    "path": "/lines/red-line",
     "count": 1
    }
   ],
@@ -7673,7 +7683,7 @@
  "toprefs": [
   {
    "name": "",
-   "count": 596,
+   "count": 598,
    "ref_scheme": "o"
   },
   {
@@ -7685,7 +7695,7 @@
   {
    "id": "www.bing.com",
    "name": "www.bing.com",
-   "count": 106,
+   "count": 108,
    "ref_scheme": "h"
   },
   {
@@ -7975,7 +7985,7 @@
   {
    "id": "eng",
    "name": "English",
-   "count": 612
+   "count": 615
   },
   {
    "id": "ara",
@@ -7985,7 +7995,7 @@
   {
    "id": "(unknown)",
    "name": "(unknown)",
-   "count": 53
+   "count": 54
   },
   {
    "id": "zho",
@@ -8022,12 +8032,12 @@
   {
    "id": "SA",
    "name": "Saudi Arabia",
-   "count": 894
+   "count": 897
   },
   {
    "id": "GB",
    "name": "United Kingdom",
-   "count": 56
+   "count": 57
   },
   {
    "id": "US",
@@ -8219,7 +8229,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 771
+   "count": 775
   },
   {
    "id": "tablet",
@@ -8246,12 +8256,12 @@
   {
    "id": "Chrome",
    "name": "Chrome",
-   "count": 694
+   "count": 697
   },
   {
    "id": "Safari",
    "name": "Safari",
-   "count": 352
+   "count": 353
   },
   {
    "name": "",
@@ -8267,12 +8277,12 @@
   {
    "id": "Android",
    "name": "Android",
-   "count": 403
+   "count": 406
   },
   {
    "id": "iOS",
    "name": "iOS",
-   "count": 391
+   "count": 392
   },
   {
    "id": "Windows",

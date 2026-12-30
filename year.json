@@ -1,12 +1,12 @@
 {
  "site": "https://riyadhmetro.goatcounter.com",
- "generated": "2026-12-30T07:58:52Z",
+ "generated": "2026-12-30T09:54:51Z",
  "start": "2025-12-30",
  "end": "2026-12-31",
  "total": {
-  "total": 5869,
+  "total": 5873,
   "total_events": 2310,
-  "total_utc": 5869,
+  "total_utc": 5873,
   "stats": [
    {
     "day": "2025-12-30",
@@ -10129,7 +10129,7 @@
     ],
     "daily": 13,
     "weekly": 187,
-    "monthly": 1074
+    "monthly": 1078
    },
    {
     "day": "2026-12-02",
@@ -10973,7 +10973,7 @@
      1
     ],
     "daily": 63,
-    "weekly": 74
+    "weekly": 78
    },
    {
     "day": "2026-12-30",
@@ -10990,8 +10990,8 @@
      0,
      4,
      2,
-     0,
-     0,
+     3,
+     1,
      0,
      0,
      0,
@@ -11003,7 +11003,7 @@
      0,
      0
     ],
-    "daily": 11
+    "daily": 15
    },
    {
     "day": "2026-12-31",
@@ -11351,7 +11351,7 @@
    "path_id": 110710457,
    "title": "Riyadh Metro Map 2026: All Lines and Stations (Image and Interactive)",
    "event": false,
-   "count": 132,
+   "count": 134,
    "daily": {
     "2026-10-09": 2,
     "2026-10-10": 3,
@@ -11415,7 +11415,7 @@
     "2026-12-27": 1,
     "2026-12-28": 3,
     "2026-12-29": 2,
-    "2026-12-30": 1
+    "2026-12-30": 3
    }
   },
   {
@@ -12115,6 +12115,23 @@
    }
   },
   {
+   "path": "/ar/districts/al-aqeeq",
+   "path_id": 114577512,
+   "title": "أقرب محطة مترو لحي العقيق في الرياض: محطة المركز المالي (داخل الحي)",
+   "event": false,
+   "count": 12,
+   "daily": {
+    "2026-10-24": 1,
+    "2026-10-26": 1,
+    "2026-10-30": 3,
+    "2026-10-31": 2,
+    "2026-11-01": 2,
+    "2026-11-03": 1,
+    "2026-12-13": 1,
+    "2026-12-30": 1
+   }
+  },
+  {
    "path": "/districts/al-qadisiyah",
    "path_id": 113291536,
    "title": "Nearest Metro Station to Al Qadisiyah, Riyadh: King Fahad Stadium, 3.4 km",
@@ -12248,22 +12265,6 @@
     "2026-12-06": 1,
     "2026-12-13": 1,
     "2026-12-16": 1
-   }
-  },
-  {
-   "path": "/ar/districts/al-aqeeq",
-   "path_id": 114577512,
-   "title": "أقرب محطة مترو لحي العقيق في الرياض: محطة المركز المالي (داخل الحي)",
-   "event": false,
-   "count": 11,
-   "daily": {
-    "2026-10-24": 1,
-    "2026-10-26": 1,
-    "2026-10-30": 3,
-    "2026-10-31": 2,
-    "2026-11-01": 2,
-    "2026-11-03": 1,
-    "2026-12-13": 1
    }
   },
   {
@@ -13076,6 +13077,22 @@
    }
   },
   {
+   "path": "/lines/red-line",
+   "path_id": 113262876,
+   "title": "Riyadh Metro Red Line (Line 2): Stations, Map and Hours",
+   "event": false,
+   "count": 7,
+   "daily": {
+    "2026-10-20": 1,
+    "2026-11-25": 1,
+    "2026-11-26": 1,
+    "2026-12-01": 1,
+    "2026-12-12": 1,
+    "2026-12-23": 1,
+    "2026-12-30": 1
+   }
+  },
+  {
    "path": "/districts/east-umm-al-hamam",
    "path_id": 112535111,
    "title": "Nearest Metro Station to East Umm Al Hamam, Riyadh: Bank Albilad, 2.8 km",
@@ -13458,21 +13475,6 @@
     "2026-11-04": 1,
     "2026-11-26": 1,
     "2026-12-25": 2
-   }
-  },
-  {
-   "path": "/lines/red-line",
-   "path_id": 113262876,
-   "title": "Riyadh Metro Red Line (Line 2): Stations, Map and Hours",
-   "event": false,
-   "count": 6,
-   "daily": {
-    "2026-10-20": 1,
-    "2026-11-25": 1,
-    "2026-11-26": 1,
-    "2026-12-01": 1,
-    "2026-12-12": 1,
-    "2026-12-23": 1
    }
   },
   {
@@ -27619,9 +27621,9 @@
  ],
  "summary": {
   "_about": "visits = page loads only (events excluded; GoatCounter's own total adds them). visitor_days = visit/new + visit/return, one per browser per day, counted since the visit events exist; only the map page sends them, so people who opened just a station or district page are not in it. events_total = actions inside the map.",
-  "visits": 3559,
+  "visits": 3563,
   "events_total": 2310,
-  "goatcounter_total_with_events": 5869,
+  "goatcounter_total_with_events": 5873,
   "page_loads_by_day": {
    "2026-10-02": 2,
    "2026-10-03": 9,
@@ -27712,7 +27714,7 @@
    "2026-12-27": 31,
    "2026-12-28": 26,
    "2026-12-29": 35,
-   "2026-12-30": 10
+   "2026-12-30": 14
   },
   "visitor_days_by_day": {
    "2026-10-08": 96,
@@ -28250,7 +28252,7 @@
    },
    {
     "name": "www.bing.com",
-    "count": 30
+    "count": 32
    },
    {
     "name": "chatgpt.com",
@@ -28851,6 +28853,20 @@
     "count": 1
    }
   ],
+  "/ar/districts/al-aqeeq": [
+   {
+    "name": "Google",
+    "count": 8
+   },
+   {
+    "name": "(direct or unknown)",
+    "count": 2
+   },
+   {
+    "name": "chatgpt.com",
+    "count": 2
+   }
+  ],
   "/districts/al-qadisiyah": [
    {
     "name": "chatgpt.com",
@@ -28978,20 +28994,6 @@
    },
    {
     "name": "www.bing.com",
-    "count": 1
-   }
-  ],
-  "/ar/districts/al-aqeeq": [
-   {
-    "name": "Google",
-    "count": 8
-   },
-   {
-    "name": "chatgpt.com",
-    "count": 2
-   },
-   {
-    "name": "(direct or unknown)",
     "count": 1
    }
   ],
@@ -29443,6 +29445,10 @@
     "count": 2
    },
    {
+    "path": "/ar/districts/al-aqeeq",
+    "count": 2
+   },
+   {
     "path": "/ar/districts/al-nuzha",
     "count": 2
    },
@@ -29488,10 +29494,6 @@
    },
    {
     "path": "/ar/districts/al-saadah",
-    "count": 1
-   },
-   {
-    "path": "/ar/districts/al-aqeeq",
     "count": 1
    },
    {
@@ -29677,11 +29679,11 @@
     "count": 2
    },
    {
-    "path": "/ar/districts/al-saadah",
+    "path": "/ar/districts/al-aqeeq",
     "count": 2
    },
    {
-    "path": "/ar/districts/al-aqeeq",
+    "path": "/ar/districts/al-saadah",
     "count": 2
    },
    {
@@ -29988,7 +29990,7 @@
   "www.bing.com": [
    {
     "path": "/map",
-    "count": 30
+    "count": 32
    },
    {
     "path": "/ar/map",
@@ -30631,7 +30633,7 @@
  "toprefs": [
   {
    "name": "",
-   "count": 2728,
+   "count": 2730,
    "ref_scheme": "o"
   },
   {
@@ -30655,7 +30657,7 @@
   {
    "id": "www.bing.com",
    "name": "www.bing.com",
-   "count": 209,
+   "count": 211,
    "ref_scheme": "h"
   },
   {
@@ -30933,7 +30935,7 @@
   {
    "id": "eng",
    "name": "English",
-   "count": 3921
+   "count": 3924
   },
   {
    "id": "ara",
@@ -30943,7 +30945,7 @@
   {
    "id": "(unknown)",
    "name": "(unknown)",
-   "count": 84
+   "count": 85
   },
   {
    "id": "rus",
@@ -31025,7 +31027,7 @@
   {
    "id": "SA",
    "name": "Saudi Arabia",
-   "count": 4894
+   "count": 4897
   },
   {
    "id": "US",
@@ -31035,7 +31037,7 @@
   {
    "id": "GB",
    "name": "United Kingdom",
-   "count": 137
+   "count": 138
   },
   {
    "id": "AE",
@@ -31277,7 +31279,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 4570
+   "count": 4574
   },
   {
    "id": "tablet",
@@ -31304,12 +31306,12 @@
   {
    "id": "Chrome",
    "name": "Chrome",
-   "count": 3266
+   "count": 3269
   },
   {
    "id": "Safari",
    "name": "Safari",
-   "count": 2438
+   "count": 2439
   },
   {
    "name": "",
@@ -31325,12 +31327,12 @@
   {
    "id": "iOS",
    "name": "iOS",
-   "count": 2463
+   "count": 2464
   },
   {
    "id": "Android",
    "name": "Android",
-   "count": 2167
+   "count": 2170
   },
   {
    "id": "Windows",
