@@ -1,12 +1,12 @@
 {
  "site": "https://riyadhmetro.goatcounter.com",
- "generated": "2026-12-30T09:54:51Z",
+ "generated": "2026-12-30T18:04:29Z",
  "start": "2025-12-30",
  "end": "2026-12-31",
  "total": {
-  "total": 5873,
-  "total_events": 2310,
-  "total_utc": 5873,
+  "total": 5885,
+  "total_events": 2311,
+  "total_utc": 5885,
   "stats": [
    {
     "day": "2025-12-30",
@@ -10129,7 +10129,7 @@
     ],
     "daily": 13,
     "weekly": 187,
-    "monthly": 1078
+    "monthly": 1090
    },
    {
     "day": "2026-12-02",
@@ -10973,7 +10973,7 @@
      1
     ],
     "daily": 63,
-    "weekly": 78
+    "weekly": 90
    },
    {
     "day": "2026-12-30",
@@ -10993,17 +10993,17 @@
      3,
      1,
      0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
+     2,
+     2,
+     1,
+     2,
+     2,
+     3,
      0,
      0,
      0
     ],
-    "daily": 15
+    "daily": 27
    },
    {
     "day": "2026-12-31",
@@ -11043,7 +11043,7 @@
    "path_id": 109278741,
    "title": "Interactive Riyadh Metro Map: all 6 lines",
    "event": false,
-   "count": 1023,
+   "count": 1025,
    "daily": {
     "2026-10-02": 2,
     "2026-10-03": 9,
@@ -11132,7 +11132,7 @@
     "2026-12-27": 6,
     "2026-12-28": 4,
     "2026-12-29": 11,
-    "2026-12-30": 1
+    "2026-12-30": 3
    }
   },
   {
@@ -11278,7 +11278,7 @@
    "path_id": 110708664,
    "title": "en",
    "event": true,
-   "count": 159,
+   "count": 160,
    "daily": {
     "2026-10-09": 2,
     "2026-10-10": 4,
@@ -11343,7 +11343,8 @@
     "2026-12-26": 4,
     "2026-12-27": 3,
     "2026-12-28": 1,
-    "2026-12-29": 3
+    "2026-12-29": 3,
+    "2026-12-30": 1
    }
   },
   {
@@ -12405,6 +12406,24 @@
    }
   },
   {
+   "path": "/stations/granada",
+   "path_id": 115704232,
+   "title": "Granada Metro Station, Riyadh: Purple Line, No. 79",
+   "event": false,
+   "count": 10,
+   "daily": {
+    "2026-10-27": 1,
+    "2026-11-13": 1,
+    "2026-11-15": 1,
+    "2026-11-28": 1,
+    "2026-12-08": 1,
+    "2026-12-11": 1,
+    "2026-12-18": 1,
+    "2026-12-29": 1,
+    "2026-12-30": 2
+   }
+  },
+  {
    "path": "/destinations/al-nakheel-mall",
    "path_id": 113432636,
    "title": "Al Nakheel Mall Metro Station: Riyadh Exhibition Center (Red Line)",
@@ -12501,24 +12520,6 @@
    }
   },
   {
-   "path": "/stations/granada",
-   "path_id": 115704232,
-   "title": "Granada Metro Station, Riyadh: Purple Line, No. 79",
-   "event": false,
-   "count": 9,
-   "daily": {
-    "2026-10-27": 1,
-    "2026-11-13": 1,
-    "2026-11-15": 1,
-    "2026-11-28": 1,
-    "2026-12-08": 1,
-    "2026-12-11": 1,
-    "2026-12-18": 1,
-    "2026-12-29": 1,
-    "2026-12-30": 1
-   }
-  },
-  {
    "path": "/ar/districts/al-mursalat",
    "path_id": 115154081,
    "title": "أقرب محطة مترو لحي المرسلات في الرياض: محطة وزارة التعليم، 1.0 كم",
@@ -12575,6 +12576,23 @@
     "2026-11-11": 1,
     "2026-12-08": 1,
     "2026-12-28": 1
+   }
+  },
+  {
+   "path": "/ar/districts/al-yamamah",
+   "path_id": 114064116,
+   "title": "أقرب محطة مترو لحي اليمامة في الرياض: محطة مستشفى الإيمان، 2.0 كم",
+   "event": false,
+   "count": 9,
+   "daily": {
+    "2026-10-22": 1,
+    "2026-10-30": 1,
+    "2026-11-02": 1,
+    "2026-12-02": 1,
+    "2026-12-10": 2,
+    "2026-12-12": 1,
+    "2026-12-15": 1,
+    "2026-12-30": 1
    }
   },
   {
@@ -12756,22 +12774,6 @@
     "2026-11-09": 1,
     "2026-12-22": 1,
     "2026-12-24": 1
-   }
-  },
-  {
-   "path": "/ar/districts/al-yamamah",
-   "path_id": 114064116,
-   "title": "أقرب محطة مترو لحي اليمامة في الرياض: محطة مستشفى الإيمان، 2.0 كم",
-   "event": false,
-   "count": 8,
-   "daily": {
-    "2026-10-22": 1,
-    "2026-10-30": 1,
-    "2026-11-02": 1,
-    "2026-12-02": 1,
-    "2026-12-10": 2,
-    "2026-12-12": 1,
-    "2026-12-15": 1
    }
   },
   {
@@ -13398,6 +13400,20 @@
    }
   },
   {
+   "path": "/ar/districts/al-sinaiyah",
+   "path_id": 114059584,
+   "title": "أقرب محطة مترو لحي الصناعية: محطة المدينة الصناعية الأولى (داخل الحي)",
+   "event": false,
+   "count": 6,
+   "daily": {
+    "2026-10-22": 1,
+    "2026-11-19": 1,
+    "2026-12-09": 1,
+    "2026-12-25": 2,
+    "2026-12-30": 1
+   }
+  },
+  {
    "path": "route/andalus/murabba",
    "path_id": 114026133,
    "title": "en|search|ok",
@@ -13987,19 +14003,6 @@
    }
   },
   {
-   "path": "/ar/districts/al-sinaiyah",
-   "path_id": 114059584,
-   "title": "أقرب محطة مترو لحي الصناعية: محطة المدينة الصناعية الأولى (داخل الحي)",
-   "event": false,
-   "count": 5,
-   "daily": {
-    "2026-10-22": 1,
-    "2026-11-19": 1,
-    "2026-12-09": 1,
-    "2026-12-25": 2
-   }
-  },
-  {
    "path": "/ar/stations/sab-bank",
    "path_id": 113347888,
    "title": "محطة بنك الأول، مترو الرياض: المسار الأزرق (رقم 1)",
@@ -14354,6 +14357,18 @@
    }
   },
   {
+   "path": "/districts/al-raed",
+   "path_id": 117536272,
+   "title": "Nearest Metro Station to Al Raed, Riyadh: King Salman Oasis (in the district)",
+   "event": false,
+   "count": 4,
+   "daily": {
+    "2026-11-01": 1,
+    "2026-11-14": 1,
+    "2026-12-30": 2
+   }
+  },
+  {
    "path": "/ar/destinations/granada-mall",
    "path_id": 117342498,
    "title": "محطة مترو غرناطة مول: محطة غرناطة (المسار البنفسجي)، 9 دقائق سيراً",
@@ -14627,6 +14642,19 @@
     "2026-10-23": 1,
     "2026-11-13": 1,
     "2026-12-15": 1
+   }
+  },
+  {
+   "path": "/ar/destinations/al-awwal-park",
+   "path_id": 113270700,
+   "title": "محطة مترو الأول بارك (ملعب النصر): محطة جامعة الملك سعود (المسار الأحمر)",
+   "event": false,
+   "count": 4,
+   "daily": {
+    "2026-10-20": 1,
+    "2026-10-25": 1,
+    "2026-12-09": 1,
+    "2026-12-30": 1
    }
   },
   {
@@ -15273,6 +15301,18 @@
    }
   },
   {
+   "path": "/ar/stations/al-wizarat",
+   "path_id": 117348034,
+   "title": "محطة الوزارات، مترو الرياض: المسار الأخضر (رقم 72)",
+   "event": false,
+   "count": 3,
+   "daily": {
+    "2026-11-01": 1,
+    "2026-12-06": 1,
+    "2026-12-30": 1
+   }
+  },
+  {
    "path": "/destinations/princess-nourah-university",
    "path_id": 117298547,
    "title": "Princess Nourah University (PNU) Metro Station: PNU, 11 min walk",
@@ -15672,18 +15712,6 @@
     "2026-10-20": 1,
     "2026-10-31": 1,
     "2026-12-24": 1
-   }
-  },
-  {
-   "path": "/ar/destinations/al-awwal-park",
-   "path_id": 113270700,
-   "title": "محطة مترو الأول بارك (ملعب النصر): محطة جامعة الملك سعود (المسار الأحمر)",
-   "event": false,
-   "count": 3,
-   "daily": {
-    "2026-10-20": 1,
-    "2026-10-25": 1,
-    "2026-12-09": 1
    }
   },
   {
@@ -16970,17 +16998,6 @@
    }
   },
   {
-   "path": "/districts/al-raed",
-   "path_id": 117536272,
-   "title": "Nearest Metro Station to Al Raed, Riyadh: King Salman Oasis (in the district)",
-   "event": false,
-   "count": 2,
-   "daily": {
-    "2026-11-01": 1,
-    "2026-11-14": 1
-   }
-  },
-  {
    "path": "/ar/districts/al-woroud",
    "path_id": 117511512,
    "title": "أقرب محطة مترو لحي الورود في الرياض: محطة الورود 2 (داخل الحي)",
@@ -17043,17 +17060,6 @@
    "daily": {
     "2026-11-01": 1,
     "2026-11-04": 1
-   }
-  },
-  {
-   "path": "/ar/stations/al-wizarat",
-   "path_id": 117348034,
-   "title": "محطة الوزارات، مترو الرياض: المسار الأخضر (رقم 72)",
-   "event": false,
-   "count": 2,
-   "daily": {
-    "2026-11-01": 1,
-    "2026-12-06": 1
    }
   },
   {
@@ -18546,6 +18552,26 @@
    "daily": {
     "2026-10-07": 1,
     "2026-10-09": 1
+   }
+  },
+  {
+   "path": "/ar/stations/al-khaleej",
+   "path_id": 140534056,
+   "title": "محطة الخليج، مترو الرياض: المسار الأحمر (رقم 37)",
+   "event": false,
+   "count": 1,
+   "daily": {
+    "2026-12-30": 1
+   }
+  },
+  {
+   "path": "/stations/al-khaleej",
+   "path_id": 140533954,
+   "title": "Al Khaleej Metro Station, Riyadh: Red Line, No. 37",
+   "event": false,
+   "count": 1,
+   "daily": {
+    "2026-12-30": 1
    }
   },
   {
@@ -27621,9 +27647,9 @@
  ],
  "summary": {
   "_about": "visits = page loads only (events excluded; GoatCounter's own total adds them). visitor_days = visit/new + visit/return, one per browser per day, counted since the visit events exist; only the map page sends them, so people who opened just a station or district page are not in it. events_total = actions inside the map.",
-  "visits": 3563,
-  "events_total": 2310,
-  "goatcounter_total_with_events": 5873,
+  "visits": 3574,
+  "events_total": 2311,
+  "goatcounter_total_with_events": 5885,
   "page_loads_by_day": {
    "2026-10-02": 2,
    "2026-10-03": 9,
@@ -27714,7 +27740,7 @@
    "2026-12-27": 31,
    "2026-12-28": 26,
    "2026-12-29": 35,
-   "2026-12-30": 14
+   "2026-12-30": 25
   },
   "visitor_days_by_day": {
    "2026-10-08": 96,
@@ -27799,10 +27825,10 @@
    "2026-12-27": 8,
    "2026-12-28": 6,
    "2026-12-29": 9,
-   "2026-12-30": 1
+   "2026-12-30": 2
   },
-  "visitor_days": 934,
-  "return_rate": 0.17,
+  "visitor_days": 935,
+  "return_rate": 0.171,
   "routes": 613,
   "routes_not_found": 0,
   "routes_per_visit": 0.17,
@@ -27947,7 +27973,7 @@
   },
   "visitors_new_return": {
    "new": 775,
-   "return": 159
+   "return": 160
   },
   "top_routes": [
    {
@@ -28112,7 +28138,7 @@
    },
    {
     "name": "chatgpt.com",
-    "count": 37
+    "count": 39
    },
    {
     "name": "Google",
@@ -29105,6 +29131,20 @@
     "count": 1
    }
   ],
+  "/stations/granada": [
+   {
+    "name": "chatgpt.com",
+    "count": 6
+   },
+   {
+    "name": "(direct or unknown)",
+    "count": 3
+   },
+   {
+    "name": "www.bing.com",
+    "count": 1
+   }
+  ],
   "/destinations/al-nakheel-mall": [
    {
     "name": "Google",
@@ -29129,20 +29169,6 @@
    {
     "name": "chatgpt.com",
     "count": 9
-   }
-  ],
-  "/stations/granada": [
-   {
-    "name": "chatgpt.com",
-    "count": 6
-   },
-   {
-    "name": "(direct or unknown)",
-    "count": 2
-   },
-   {
-    "name": "www.bing.com",
-    "count": 1
    }
   ],
   "/ar/districts/al-mursalat": [
@@ -29195,6 +29221,16 @@
    {
     "name": "(direct or unknown)",
     "count": 1
+   }
+  ],
+  "/ar/districts/al-yamamah": [
+   {
+    "name": "Google",
+    "count": 7
+   },
+   {
+    "name": "chatgpt.com",
+    "count": 2
    }
   ],
   "/ar/districts/east-umm-al-hamam": [
@@ -29334,20 +29370,6 @@
     "name": "www.tiktok.com",
     "count": 1
    }
-  ],
-  "/districts/al-nahdah": [
-   {
-    "name": "chatgpt.com",
-    "count": 5
-   },
-   {
-    "name": "Google",
-    "count": 2
-   },
-   {
-    "name": "(direct or unknown)",
-    "count": 1
-   }
   ]
  },
  "ref_pages": {
@@ -29429,6 +29451,10 @@
     "count": 3
    },
    {
+    "path": "/stations/granada",
+    "count": 3
+   },
+   {
     "path": "/ar/districts/al-mursalat",
     "count": 3
    },
@@ -29462,10 +29488,6 @@
    },
    {
     "path": "/destinations/al-nakheel-mall",
-    "count": 2
-   },
-   {
-    "path": "/stations/granada",
     "count": 2
    },
    {
@@ -29535,10 +29557,6 @@
    {
     "path": "/destinations/via-riyadh",
     "count": 1
-   },
-   {
-    "path": "/districts/al-nahdah",
-    "count": 1
    }
   ],
   "tiktok_ad": [
@@ -29560,7 +29578,7 @@
   "chatgpt.com": [
    {
     "path": "/",
-    "count": 37
+    "count": 39
    },
    {
     "path": "/ar/destinations/al-maigliah-market",
@@ -29639,10 +29657,6 @@
     "count": 5
    },
    {
-    "path": "/districts/al-nahdah",
-    "count": 5
-   },
-   {
     "path": "/destinations/al-awwal-park",
     "count": 4
    },
@@ -29688,6 +29702,10 @@
    },
    {
     "path": "/ar/districts/al-nuzha",
+    "count": 2
+   },
+   {
+    "path": "/ar/districts/al-yamamah",
     "count": 2
    },
    {
@@ -29825,6 +29843,10 @@
     "count": 7
    },
    {
+    "path": "/ar/districts/al-yamamah",
+    "count": 7
+   },
+   {
     "path": "/ar/destinations/al-maigliah-market",
     "count": 6
    },
@@ -29923,10 +29945,6 @@
    {
     "path": "/rules",
     "count": 3
-   },
-   {
-    "path": "/districts/al-nahdah",
-    "count": 2
    },
    {
     "path": "/ar/stations/western-station",
@@ -30633,19 +30651,19 @@
  "toprefs": [
   {
    "name": "",
-   "count": 2730,
+   "count": 2734,
    "ref_scheme": "o"
   },
   {
    "id": "Google",
    "name": "Google",
-   "count": 1168,
+   "count": 1171,
    "ref_scheme": "g"
   },
   {
    "id": "chatgpt.com",
    "name": "chatgpt.com",
-   "count": 540,
+   "count": 543,
    "ref_scheme": "c"
   },
   {
@@ -30657,7 +30675,7 @@
   {
    "id": "www.bing.com",
    "name": "www.bing.com",
-   "count": 211,
+   "count": 212,
    "ref_scheme": "h"
   },
   {
@@ -30935,12 +30953,12 @@
   {
    "id": "eng",
    "name": "English",
-   "count": 3924
+   "count": 3927
   },
   {
    "id": "ara",
    "name": "Arabic",
-   "count": 1724
+   "count": 1733
   },
   {
    "id": "(unknown)",
@@ -31027,7 +31045,7 @@
   {
    "id": "SA",
    "name": "Saudi Arabia",
-   "count": 4897
+   "count": 4908
   },
   {
    "id": "US",
@@ -31067,7 +31085,7 @@
   {
    "id": "EG",
    "name": "Egypt",
-   "count": 24
+   "count": 25
   },
   {
    "id": "JO",
@@ -31279,7 +31297,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 4574
+   "count": 4585
   },
   {
    "id": "tablet",
@@ -31289,7 +31307,7 @@
   {
    "id": "desktop",
    "name": "",
-   "count": 1047
+   "count": 1048
   },
   {
    "id": "desktophd",
@@ -31306,12 +31324,12 @@
   {
    "id": "Chrome",
    "name": "Chrome",
-   "count": 3269
+   "count": 3274
   },
   {
    "id": "Safari",
    "name": "Safari",
-   "count": 2439
+   "count": 2446
   },
   {
    "name": "",
@@ -31327,17 +31345,17 @@
   {
    "id": "iOS",
    "name": "iOS",
-   "count": 2464
+   "count": 2471
   },
   {
    "id": "Android",
    "name": "Android",
-   "count": 2170
+   "count": 2174
   },
   {
    "id": "Windows",
    "name": "Windows",
-   "count": 945
+   "count": 946
   },
   {
    "id": "macOS",
