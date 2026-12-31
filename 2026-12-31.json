@@ -1,12 +1,12 @@
 {
  "site": "https://riyadhmetro.goatcounter.com",
- "generated": "2026-12-31T00:03:13Z",
+ "generated": "2026-12-31T07:58:38Z",
  "start": "2026-12-01",
  "end": "2027-01-01",
  "total": {
-  "total": 1105,
-  "total_events": 349,
-  "total_utc": 1102,
+  "total": 1117,
+  "total_events": 351,
+  "total_utc": 1114,
   "stats": [
    {
     "day": "2026-12-01",
@@ -38,7 +38,7 @@
     ],
     "daily": 12,
     "weekly": 186,
-    "monthly": 1105
+    "monthly": 1117
    },
    {
     "day": "2026-12-02",
@@ -882,7 +882,7 @@
      1
     ],
     "daily": 63,
-    "weekly": 106
+    "weekly": 118
    },
    {
     "day": "2026-12-30",
@@ -921,14 +921,14 @@
      1,
      1,
      2,
+     2,
+     1,
+     0,
+     1,
      0,
      0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
+     4,
+     4,
      0,
      0,
      0,
@@ -942,7 +942,7 @@
      0,
      0
     ],
-    "daily": 8
+    "daily": 20
    },
    {
     "day": "2027-01-01",
@@ -982,7 +982,7 @@
    "path_id": 109278741,
    "title": "Interactive Riyadh Metro Map: all 6 lines",
    "event": false,
-   "count": 149,
+   "count": 151,
    "daily": {
     "2026-12-01": 2,
     "2026-12-02": 2,
@@ -1013,7 +1013,7 @@
     "2026-12-28": 4,
     "2026-12-29": 11,
     "2026-12-30": 5,
-    "2026-12-31": 1
+    "2026-12-31": 3
    }
   },
   {
@@ -1021,7 +1021,7 @@
    "path_id": 110432364,
    "title": "en",
    "event": true,
-   "count": 123,
+   "count": 124,
    "daily": {
     "2026-12-01": 1,
     "2026-12-02": 2,
@@ -1052,7 +1052,7 @@
     "2026-12-28": 5,
     "2026-12-29": 6,
     "2026-12-30": 3,
-    "2026-12-31": 1
+    "2026-12-31": 2
    }
   },
   {
@@ -1093,7 +1093,7 @@
    "path_id": 110708664,
    "title": "en",
    "event": true,
-   "count": 37,
+   "count": 38,
    "daily": {
     "2026-12-01": 1,
     "2026-12-03": 1,
@@ -1115,7 +1115,8 @@
     "2026-12-27": 3,
     "2026-12-28": 1,
     "2026-12-29": 3,
-    "2026-12-30": 1
+    "2026-12-30": 1,
+    "2026-12-31": 1
    }
   },
   {
@@ -1255,6 +1256,19 @@
    }
   },
   {
+   "path": "/ar/districts/al-uraija",
+   "path_id": 117446236,
+   "title": "أقرب محطة مترو لحي العريجاء في الرياض: محطة ظهرة البديعة، 2.0 كم",
+   "event": false,
+   "count": 5,
+   "daily": {
+    "2026-12-06": 1,
+    "2026-12-10": 1,
+    "2026-12-14": 2,
+    "2026-12-31": 1
+   }
+  },
+  {
    "path": "/ar/stations/dr-sulaiman-al-habib",
    "path_id": 117411068,
    "title": "محطة د. سليمان الحبيب، مترو الرياض: المسار الأزرق (رقم 2)",
@@ -1345,18 +1359,6 @@
     "2026-12-10": 1,
     "2026-12-21": 1,
     "2026-12-23": 1
-   }
-  },
-  {
-   "path": "/ar/districts/al-uraija",
-   "path_id": 117446236,
-   "title": "أقرب محطة مترو لحي العريجاء في الرياض: محطة ظهرة البديعة، 2.0 كم",
-   "event": false,
-   "count": 4,
-   "daily": {
-    "2026-12-06": 1,
-    "2026-12-10": 1,
-    "2026-12-14": 2
    }
   },
   {
@@ -1971,6 +1973,16 @@
    }
   },
   {
+   "path": "/ar/destinations/hyatt-regency-riyadh-olaya",
+   "path_id": 140698064,
+   "title": "محطة مترو حياة ريجنسي الرياض العليا: محطة بنك البلاد، 4 دقائق سيراً",
+   "event": false,
+   "count": 2,
+   "daily": {
+    "2026-12-31": 2
+   }
+  },
+  {
    "path": "/ar/stations/al-khaleej",
    "path_id": 140534056,
    "title": "محطة الخليج، مترو الرياض: المسار الأحمر (رقم 37)",
@@ -2179,6 +2191,17 @@
    "daily": {
     "2026-12-03": 1,
     "2026-12-30": 1
+   }
+  },
+  {
+   "path": "/destinations/panorama-mall",
+   "path_id": 130525397,
+   "title": "Panorama Mall Metro Station: Bank Albilad (Blue Line)",
+   "event": false,
+   "count": 2,
+   "daily": {
+    "2026-12-01": 1,
+    "2026-12-31": 1
    }
   },
   {
@@ -4437,16 +4460,6 @@
    }
   },
   {
-   "path": "/destinations/panorama-mall",
-   "path_id": 130525397,
-   "title": "Panorama Mall Metro Station: Bank Albilad (Blue Line)",
-   "event": false,
-   "count": 1,
-   "daily": {
-    "2026-12-01": 1
-   }
-  },
-  {
    "path": "/ar/stations/gosi",
    "path_id": 129331698,
    "title": "محطة التأمينات الاجتماعية، مترو الرياض: المسار الأخضر (رقم 73)",
@@ -4704,6 +4717,16 @@
    "count": 1,
    "daily": {
     "2026-12-18": 1
+   }
+  },
+  {
+   "path": "/ar/routes/riyadh-airport-to-kingdom-centre",
+   "path_id": 117508481,
+   "title": "من مطار الرياض إلى برج المملكة بالمترو: الوقت والسعر والخطوات",
+   "event": false,
+   "count": 1,
+   "daily": {
+    "2026-12-31": 1
    }
   },
   {
@@ -4974,6 +4997,16 @@
    "count": 1,
    "daily": {
     "2026-12-12": 1
+   }
+  },
+  {
+   "path": "/ar/districts/al-raed",
+   "path_id": 114705696,
+   "title": "أقرب محطة مترو لحي الرائد في الرياض: محطة واحة الملك سلمان (داخل الحي)",
+   "event": false,
+   "count": 1,
+   "daily": {
+    "2026-12-31": 1
    }
   },
   {
@@ -5257,6 +5290,16 @@
    }
   },
   {
+   "path": "/districts/al-quds",
+   "path_id": 112744968,
+   "title": "Nearest Metro Station to Al Quds, Riyadh: Khalid Bin Alwaleed Road (in the district)",
+   "event": false,
+   "count": 1,
+   "daily": {
+    "2026-12-31": 1
+   }
+  },
+  {
    "path": "/ar/districts/ar-rabwah",
    "path_id": 112729802,
    "title": "أقرب محطة مترو لحي الربوة في الرياض: محطة حي جرير، 2.3 كم",
@@ -5324,6 +5367,16 @@
    "count": 1,
    "daily": {
     "2026-12-28": 1
+   }
+  },
+  {
+   "path": "/destinations/sahara-mall",
+   "path_id": 112492787,
+   "title": "Sahara Mall and Hayat Mall Metro Station: King Abdulaziz Road, 6 min walk",
+   "event": false,
+   "count": 1,
+   "daily": {
+    "2026-12-31": 1
    }
   },
   {
@@ -5819,9 +5872,9 @@
  ],
  "summary": {
   "_about": "visits = page loads only (events excluded; GoatCounter's own total adds them). visitor_days = visit/new + visit/return, one per browser per day, counted since the visit events exist; only the map page sends them, so people who opened just a station or district page are not in it. events_total = actions inside the map.",
-  "visits": 756,
-  "events_total": 349,
-  "goatcounter_total_with_events": 1105,
+  "visits": 766,
+  "events_total": 351,
+  "goatcounter_total_with_events": 1117,
   "page_loads_by_day": {
    "2026-12-01": 10,
    "2026-12-02": 30,
@@ -5853,7 +5906,7 @@
    "2026-12-28": 26,
    "2026-12-29": 35,
    "2026-12-30": 31,
-   "2026-12-31": 7
+   "2026-12-31": 17
   },
   "visitor_days_by_day": {
    "2026-12-01": 2,
@@ -5886,10 +5939,10 @@
    "2026-12-28": 6,
    "2026-12-29": 9,
    "2026-12-30": 4,
-   "2026-12-31": 1
+   "2026-12-31": 3
   },
-  "visitor_days": 160,
-  "return_rate": 0.231,
+  "visitor_days": 162,
+  "return_rate": 0.235,
   "routes": 92,
   "routes_not_found": 0,
   "routes_per_visit": 0.12,
@@ -5922,8 +5975,8 @@
    "fail": 1
   },
   "visitors_new_return": {
-   "new": 123,
-   "return": 37
+   "new": 124,
+   "return": 38
   },
   "top_routes": [
    {
@@ -6076,7 +6129,7 @@
   "/": [
    {
     "name": "(direct or unknown)",
-    "count": 97
+    "count": 99
    },
    {
     "name": "chatgpt.com",
@@ -6343,6 +6396,20 @@
     "count": 2
    }
   ],
+  "/ar/districts/al-uraija": [
+   {
+    "name": "Google",
+    "count": 3
+   },
+   {
+    "name": "(direct or unknown)",
+    "count": 1
+   },
+   {
+    "name": "www.tiktok.com",
+    "count": 1
+   }
+  ],
   "/ar/stations/dr-sulaiman-al-habib": [
    {
     "name": "(direct or unknown)",
@@ -6413,20 +6480,6 @@
    {
     "name": "chatgpt.com",
     "count": 2
-   }
-  ],
-  "/ar/districts/al-uraija": [
-   {
-    "name": "Google",
-    "count": 2
-   },
-   {
-    "name": "(direct or unknown)",
-    "count": 1
-   },
-   {
-    "name": "www.tiktok.com",
-    "count": 1
    }
   ],
   "/districts/al-malqa": [
@@ -6882,7 +6935,7 @@
   "(direct or unknown)": [
    {
     "path": "/",
-    "count": 97
+    "count": 99
    },
    {
     "path": "/ar.html",
@@ -6977,11 +7030,11 @@
     "count": 1
    },
    {
-    "path": "/ar/stations/king-saud-university",
+    "path": "/ar/districts/al-uraija",
     "count": 1
    },
    {
-    "path": "/ar/districts/al-uraija",
+    "path": "/ar/stations/king-saud-university",
     "count": 1
    },
    {
@@ -7243,15 +7296,15 @@
     "count": 5
    },
    {
+    "path": "/ar/districts/al-uraija",
+    "count": 3
+   },
+   {
     "path": "/ar/destinations/ksau-hs",
     "count": 3
    },
    {
     "path": "/ar/districts/al-nuzha",
-    "count": 2
-   },
-   {
-    "path": "/ar/districts/al-uraija",
     "count": 2
    },
    {
@@ -7641,13 +7694,13 @@
  "toprefs": [
   {
    "name": "",
-   "count": 598,
+   "count": 605,
    "ref_scheme": "o"
   },
   {
    "id": "chatgpt.com",
    "name": "chatgpt.com",
-   "count": 169,
+   "count": 172,
    "ref_scheme": "c"
   },
   {
@@ -7659,7 +7712,7 @@
   {
    "id": "Google",
    "name": "Google",
-   "count": 72,
+   "count": 74,
    "ref_scheme": "g"
   },
   {
@@ -7937,17 +7990,17 @@
   {
    "id": "eng",
    "name": "English",
-   "count": 613
+   "count": 619
   },
   {
    "id": "ara",
    "name": "Arabic",
-   "count": 394
+   "count": 398
   },
   {
    "id": "(unknown)",
    "name": "(unknown)",
-   "count": 55
+   "count": 57
   },
   {
    "id": "zho",
@@ -7979,12 +8032,12 @@
   {
    "id": "SA",
    "name": "Saudi Arabia",
-   "count": 896
+   "count": 904
   },
   {
    "id": "GB",
    "name": "United Kingdom",
-   "count": 58
+   "count": 62
   },
   {
    "id": "US",
@@ -8176,7 +8229,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 780
+   "count": 792
   },
   {
    "id": "tablet",
@@ -8203,12 +8256,12 @@
   {
    "id": "Chrome",
    "name": "Chrome",
-   "count": 698
+   "count": 704
   },
   {
    "id": "Safari",
    "name": "Safari",
-   "count": 354
+   "count": 360
   },
   {
    "name": "",
@@ -8224,12 +8277,12 @@
   {
    "id": "Android",
    "name": "Android",
-   "count": 412
+   "count": 418
   },
   {
    "id": "iOS",
    "name": "iOS",
-   "count": 391
+   "count": 397
   },
   {
    "id": "Windows",

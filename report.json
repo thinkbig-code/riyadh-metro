@@ -1,35 +1,35 @@
 {
  "host": "riyadhmetro.fyi",
- "generated": "2026-12-30",
+ "generated": "2026-12-31",
  "gsc_period": [
-  "2026-12-02",
-  "2026-12-30"
+  "2026-12-03",
+  "2026-12-31"
  ],
- "index_checked": "2026-12-30T08:00:51Z",
+ "index_checked": "2026-12-31T08:01:58Z",
  "low_ctr_queries": [
   {
    "query": "metro riyadh map",
-   "impressions": 71,
+   "impressions": 77,
    "clicks": 0,
-   "position": 2.4,
+   "position": 2.2,
    "page": "/",
-   "lost_clicks": 10.65
+   "lost_clicks": 11.55
   },
   {
    "query": "metro map riyadh",
-   "impressions": 35,
+   "impressions": 36,
    "clicks": 0,
    "position": 1,
    "page": "/map/",
-   "lost_clicks": 9.8
+   "lost_clicks": 10.08
   },
   {
    "query": "riyadh metro map",
-   "impressions": 81,
+   "impressions": 83,
    "clicks": 1,
    "position": 4.2,
    "page": "/map/",
-   "lost_clicks": 4.67
+   "lost_clicks": 4.81
   },
   {
    "query": "riyadh metro map pdf",
@@ -40,6 +40,14 @@
    "lost_clicks": 3.64
   },
   {
+   "query": "محطات المسار البرتقالي",
+   "impressions": 10,
+   "clicks": 0,
+   "position": 1,
+   "page": "/ar/lines/orange-line/",
+   "lost_clicks": 2.8
+  },
+  {
    "query": "map",
    "impressions": 8,
    "clicks": 0,
@@ -48,12 +56,12 @@
    "lost_clicks": 2.24
   },
   {
-   "query": "محطات المسار البرتقالي",
-   "impressions": 7,
+   "query": "مسارات المترو",
+   "impressions": 8,
    "clicks": 0,
    "position": 1,
-   "page": "/ar/lines/orange-line/",
-   "lost_clicks": 1.96
+   "page": "/ar/map/",
+   "lost_clicks": 2.24
   },
   {
    "query": "saudi metro map",
@@ -80,19 +88,19 @@
    "lost_clicks": 1.12
   },
   {
-   "query": "مسارات المترو",
-   "impressions": 4,
-   "clicks": 0,
-   "position": 1,
-   "page": "/ar/map/",
-   "lost_clicks": 1.12
-  },
-  {
    "query": "blue line",
    "impressions": 3,
    "clicks": 0,
    "position": 1,
    "page": "/map/",
+   "lost_clicks": 0.84
+  },
+  {
+   "query": "expo metro station riyadh",
+   "impressions": 3,
+   "clicks": 0,
+   "position": 1,
+   "page": "/lines/yellow-line/",
    "lost_clicks": 0.84
   },
   {
@@ -113,6 +121,14 @@
   },
   {
    "query": "خريطة المترو الرياض",
+   "impressions": 3,
+   "clicks": 0,
+   "position": 1,
+   "page": "/ar/map/",
+   "lost_clicks": 0.84
+  },
+  {
+   "query": "خريطة مترو الرياض",
    "impressions": 3,
    "clicks": 0,
    "position": 1,
@@ -150,22 +166,6 @@
    "position": 8,
    "page": "/ar/lines/orange-line/",
    "lost_clicks": 0.12
-  },
-  {
-   "query": "metro map",
-   "impressions": 11,
-   "clicks": 0,
-   "position": 18.4,
-   "page": "/map/",
-   "lost_clicks": 0.11
-  },
-  {
-   "query": "riyadh metro route map",
-   "impressions": 7,
-   "clicks": 0,
-   "position": 11.3,
-   "page": "/",
-   "lost_clicks": 0.07
   }
  ],
  "near_page_one": [
@@ -177,24 +177,24 @@
   },
   {
    "query": "خريطة المترو",
-   "impressions": 7,
-   "position": 15,
+   "impressions": 9,
+   "position": 12,
    "page": "/ar/map/"
   },
   {
    "query": "riyadh metro route map",
-   "impressions": 7,
-   "position": 11.3,
+   "impressions": 6,
+   "position": 13,
    "page": "/"
   },
   {
-   "query": "riyadh metro map 2026",
-   "impressions": 6,
-   "position": 15.7,
+   "query": "metro station riyadh map",
+   "impressions": 5,
+   "position": 18.6,
    "page": "/map/"
   },
   {
-   "query": "metro station riyadh map",
+   "query": "riyadh metro map 2026",
    "impressions": 5,
    "position": 18.6,
    "page": "/map/"
@@ -227,13 +227,13 @@
  "pages_no_clicks": [
   {
    "page": "/ar/map/",
-   "impressions": 96,
-   "position": 2.6
+   "impressions": 115,
+   "position": 2.4
   },
   {
    "page": "/ar/lines/orange-line/",
-   "impressions": 85,
-   "position": 1.4
+   "impressions": 92,
+   "position": 1.3
   },
   {
    "page": "/stations/",
@@ -246,14 +246,14 @@
    "position": 4.3
   },
   {
-   "page": "/ar/districts/west-umm-al-hamam/",
-   "impressions": 23,
-   "position": 4.2
-  },
-  {
    "page": "/destinations/sheraton-riyadh-hotel-towers/",
    "impressions": 22,
    "position": 5
+  },
+  {
+   "page": "/ar/districts/west-umm-al-hamam/",
+   "impressions": 21,
+   "position": 4.5
   },
   {
    "page": "/destinations/al-othaim-mall/",
@@ -262,8 +262,8 @@
   },
   {
    "page": "/ar/districts/al-khalidiyah/",
-   "impressions": 16,
-   "position": 6.7
+   "impressions": 18,
+   "position": 6.5
   },
   {
    "page": "/ar/districts/west-oraija/",
@@ -276,24 +276,24 @@
    "position": 12.6
   },
   {
-   "page": "/ar/destinations/haraj-bin-qasim/",
+   "page": "/ar/destinations/taibah-markets/",
    "impressions": 15,
-   "position": 5.9
+   "position": 9.1
+  },
+  {
+   "page": "/ar/destinations/haraj-bin-qasim/",
+   "impressions": 14,
+   "position": 5.1
+  },
+  {
+   "page": "/destinations/kafd/",
+   "impressions": 14,
+   "position": 11.9
   },
   {
    "page": "/ar/stations/king-fahad-stadium/",
    "impressions": 13,
    "position": 11.5
-  },
-  {
-   "page": "/ar/destinations/taibah-markets/",
-   "impressions": 12,
-   "position": 9.3
-  },
-  {
-   "page": "/destinations/kafd/",
-   "impressions": 12,
-   "position": 13.8
   },
   {
    "page": "/ar/districts/al-mathar/",
@@ -358,8 +358,8 @@
    "not_checked": 0
   },
   "en districts": {
-   "indexed": 115,
-   "not_indexed": 2,
+   "indexed": 114,
+   "not_indexed": 3,
    "not_checked": 0
   },
   "en home": {
@@ -409,17 +409,15 @@
   }
  },
  "request_today": [
-  "https://riyadhmetro.fyi/districts/siyah/",
-  "https://riyadhmetro.fyi/ar/districts/al-aziziyah/",
-  "https://riyadhmetro.fyi/ar/districts/ar-rabie/"
+  "https://riyadhmetro.fyi/districts/al-fayha/"
  ],
  "languages": {
   "en": {
-   "impressions": 655,
-   "clicks": 2
+   "impressions": 652,
+   "clicks": 3
   },
   "ar": {
-   "impressions": 155,
+   "impressions": 164,
    "clicks": 4
   }
  },
@@ -452,7 +450,8 @@
   "https://riyadhmetro.fyi/destinations/alfaisal-university/": "2026-12-25",
   "https://riyadhmetro.fyi/destinations/riyadh-dry-port/": "2026-12-25",
   "https://riyadhmetro.fyi/stations/al-rajhi-grand-mosque/": "2026-12-25",
-  "https://riyadhmetro.fyi/stations/king-fahad-stadium/": "2026-12-26"
+  "https://riyadhmetro.fyi/stations/king-fahad-stadium/": "2026-12-26",
+  "https://riyadhmetro.fyi/districts/al-fayha/": "2026-12-31"
  },
  "_about": "Built by tools/gsc_report.py from gsc.json and gsc_index.json. Positions are averages over the period; lost_clicks = impressions x typical CTR for that position - clicks (a ranking aid, not a forecast)."
 }
