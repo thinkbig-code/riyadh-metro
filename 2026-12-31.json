@@ -1,12 +1,12 @@
 {
  "site": "https://riyadhmetro.goatcounter.com",
- "generated": "2026-12-31T15:45:44Z",
+ "generated": "2026-12-31T21:33:44Z",
  "start": "2026-12-01",
  "end": "2027-01-01",
  "total": {
-  "total": 1134,
+  "total": 1137,
   "total_events": 353,
-  "total_utc": 1131,
+  "total_utc": 1134,
   "stats": [
    {
     "day": "2026-12-01",
@@ -38,7 +38,7 @@
     ],
     "daily": 12,
     "weekly": 186,
-    "monthly": 1134
+    "monthly": 1137
    },
    {
     "day": "2026-12-02",
@@ -882,7 +882,7 @@
      1
     ],
     "daily": 63,
-    "weekly": 135
+    "weekly": 138
    },
    {
     "day": "2026-12-30",
@@ -937,12 +937,12 @@
      6,
      2,
      0,
+     2,
      0,
      0,
-     0,
-     0
+     1
     ],
-    "daily": 37
+    "daily": 40
    },
    {
     "day": "2027-01-01",
@@ -1974,6 +1974,16 @@
     "2026-12-03": 1,
     "2026-12-22": 1,
     "2026-12-24": 1
+   }
+  },
+  {
+   "path": "/districts/ishbiliyah",
+   "path_id": 140806419,
+   "title": "Nearest Metro Station to Ishbiliyah, Riyadh: Al Yarmuk (in the district)",
+   "event": false,
+   "count": 2,
+   "daily": {
+    "2026-12-31": 2
    }
   },
   {
@@ -4878,6 +4888,16 @@
    }
   },
   {
+   "path": "/ar/stations/riyadh-exhibition-center",
+   "path_id": 116745513,
+   "title": "محطة مركز الرياض للمعارض، مترو الرياض: المسار الأحمر (رقم 34)",
+   "event": false,
+   "count": 1,
+   "daily": {
+    "2026-12-31": 1
+   }
+  },
+  {
    "path": "/ar/destinations/kingdom-arena",
    "path_id": 116679564,
    "title": "محطة مترو المملكة أرينا: محطة المركز المالي",
@@ -5920,9 +5940,9 @@
  ],
  "summary": {
   "_about": "visits = page loads only (events excluded; GoatCounter's own total adds them). visitor_days = visit/new + visit/return, one per browser per day, counted since the visit events exist; only the map page sends them, so people who opened just a station or district page are not in it. events_total = actions inside the map.",
-  "visits": 781,
+  "visits": 784,
   "events_total": 353,
-  "goatcounter_total_with_events": 1134,
+  "goatcounter_total_with_events": 1137,
   "page_loads_by_day": {
    "2026-12-01": 10,
    "2026-12-02": 30,
@@ -5954,7 +5974,7 @@
    "2026-12-28": 26,
    "2026-12-29": 35,
    "2026-12-30": 31,
-   "2026-12-31": 32
+   "2026-12-31": 35
   },
   "visitor_days_by_day": {
    "2026-12-01": 2,
@@ -7748,7 +7768,7 @@
   {
    "id": "chatgpt.com",
    "name": "chatgpt.com",
-   "count": 175,
+   "count": 178,
    "ref_scheme": "c"
   },
   {
@@ -8043,7 +8063,7 @@
   {
    "id": "ara",
    "name": "Arabic",
-   "count": 404
+   "count": 407
   },
   {
    "id": "(unknown)",
@@ -8080,7 +8100,7 @@
   {
    "id": "SA",
    "name": "Saudi Arabia",
-   "count": 916
+   "count": 919
   },
   {
    "id": "GB",
@@ -8277,7 +8297,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 803
+   "count": 806
   },
   {
    "id": "tablet",
@@ -8309,7 +8329,7 @@
   {
    "id": "Safari",
    "name": "Safari",
-   "count": 366
+   "count": 369
   },
   {
    "name": "",
@@ -8330,7 +8350,7 @@
   {
    "id": "iOS",
    "name": "iOS",
-   "count": 403
+   "count": 406
   },
   {
    "id": "Windows",
