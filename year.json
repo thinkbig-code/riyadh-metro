@@ -1,12 +1,12 @@
 {
  "site": "https://riyadhmetro.goatcounter.com",
- "generated": "2027-01-01T02:10:25Z",
+ "generated": "2027-01-01T10:15:34Z",
  "start": "2026-01-01",
  "end": "2027-01-02",
  "total": {
-  "total": 5933,
+  "total": 5936,
   "total_events": 2318,
-  "total_utc": 5933,
+  "total_utc": 5936,
   "stats": [
    {
     "day": "2026-01-01",
@@ -10973,7 +10973,7 @@
      1
     ],
     "daily": 40,
-    "weekly": 40
+    "weekly": 43
    },
    {
     "day": "2027-01-01",
@@ -10990,8 +10990,8 @@
      0,
      0,
      0,
-     0,
-     0,
+     1,
+     2,
      0,
      0,
      0,
@@ -11003,7 +11003,8 @@
      0,
      0
     ],
-    "daily": 0
+    "daily": 3,
+    "monthly": 3
    },
    {
     "day": "2027-01-02",
@@ -11355,7 +11356,7 @@
    "path_id": 110710457,
    "title": "Riyadh Metro Map 2026: All Lines and Stations (Image and Interactive)",
    "event": false,
-   "count": 136,
+   "count": 138,
    "daily": {
     "2026-10-09": 2,
     "2026-10-10": 3,
@@ -11420,7 +11421,8 @@
     "2026-12-28": 3,
     "2026-12-29": 2,
     "2026-12-30": 3,
-    "2026-12-31": 2
+    "2026-12-31": 2,
+    "2027-01-01": 2
    }
   },
   {
@@ -14083,6 +14085,19 @@
    }
   },
   {
+   "path": "/ar/stations/ad-dar-al-baida",
+   "path_id": 112955569,
+   "title": "محطة الدار البيضاء، مترو الرياض: المسار الأزرق (رقم 25)",
+   "event": false,
+   "count": 5,
+   "daily": {
+    "2026-10-19": 1,
+    "2026-10-20": 1,
+    "2026-11-22": 2,
+    "2027-01-01": 1
+   }
+  },
+  {
    "path": "/ar/stations/kafd",
    "path_id": 112914858,
    "title": "محطة المركز المالي، مترو الرياض: المسار الأزرق، المسار الأصفر والمسار البنفسجي (رقم 3)",
@@ -14759,18 +14774,6 @@
     "2026-10-21": 1,
     "2026-10-31": 1,
     "2026-11-12": 1
-   }
-  },
-  {
-   "path": "/ar/stations/ad-dar-al-baida",
-   "path_id": 112955569,
-   "title": "محطة الدار البيضاء، مترو الرياض: المسار الأزرق (رقم 25)",
-   "event": false,
-   "count": 4,
-   "daily": {
-    "2026-10-19": 1,
-    "2026-10-20": 1,
-    "2026-11-22": 2
    }
   },
   {
@@ -27743,9 +27746,9 @@
  ],
  "summary": {
   "_about": "visits = page loads only (events excluded; GoatCounter's own total adds them). visitor_days = visit/new + visit/return, one per browser per day, counted since the visit events exist; only the map page sends them, so people who opened just a station or district page are not in it. events_total = actions inside the map.",
-  "visits": 3615,
+  "visits": 3618,
   "events_total": 2318,
-  "goatcounter_total_with_events": 5933,
+  "goatcounter_total_with_events": 5936,
   "page_loads_by_day": {
    "2026-10-02": 2,
    "2026-10-03": 9,
@@ -27837,7 +27840,8 @@
    "2026-12-28": 26,
    "2026-12-29": 35,
    "2026-12-30": 31,
-   "2026-12-31": 35
+   "2026-12-31": 35,
+   "2027-01-01": 3
   },
   "visitor_days_by_day": {
    "2026-10-08": 96,
@@ -28372,7 +28376,7 @@
   "/map": [
    {
     "name": "Google",
-    "count": 49
+    "count": 51
    },
    {
     "name": "www.bing.com",
@@ -29846,7 +29850,7 @@
    },
    {
     "path": "/map",
-    "count": 49
+    "count": 51
    },
    {
     "path": "/ar/districts/al-qadisiyah",
@@ -30757,7 +30761,7 @@
   {
    "id": "Google",
    "name": "Google",
-   "count": 1175,
+   "count": 1177,
    "ref_scheme": "g"
   },
   {
@@ -30775,7 +30779,7 @@
   {
    "id": "www.bing.com",
    "name": "www.bing.com",
-   "count": 215,
+   "count": 216,
    "ref_scheme": "h"
   },
   {
@@ -31053,12 +31057,12 @@
   {
    "id": "eng",
    "name": "English",
-   "count": 3950
+   "count": 3952
   },
   {
    "id": "ara",
    "name": "Arabic",
-   "count": 1752
+   "count": 1753
   },
   {
    "id": "(unknown)",
@@ -31145,7 +31149,7 @@
   {
    "id": "SA",
    "name": "Saudi Arabia",
-   "count": 4943
+   "count": 4944
   },
   {
    "id": "US",
@@ -31160,7 +31164,7 @@
   {
    "id": "AE",
    "name": "United Arab Emirates",
-   "count": 124
+   "count": 126
   },
   {
    "id": "NL",
@@ -31397,7 +31401,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 4627
+   "count": 4630
   },
   {
    "id": "tablet",
@@ -31424,12 +31428,12 @@
   {
    "id": "Chrome",
    "name": "Chrome",
-   "count": 3299
+   "count": 3300
   },
   {
    "id": "Safari",
    "name": "Safari",
-   "count": 2469
+   "count": 2471
   },
   {
    "name": "",
@@ -31445,12 +31449,12 @@
   {
    "id": "iOS",
    "name": "iOS",
-   "count": 2494
+   "count": 2496
   },
   {
    "id": "Android",
    "name": "Android",
-   "count": 2193
+   "count": 2194
   },
   {
    "id": "Windows",

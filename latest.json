@@ -1,12 +1,12 @@
 {
  "site": "https://riyadhmetro.goatcounter.com",
- "generated": "2027-01-01T02:09:08Z",
+ "generated": "2027-01-01T10:14:16Z",
  "start": "2026-12-02",
  "end": "2027-01-02",
  "total": {
-  "total": 1124,
+  "total": 1127,
   "total_events": 351,
-  "total_utc": 1117,
+  "total_utc": 1120,
   "stats": [
    {
     "day": "2026-12-02",
@@ -882,7 +882,7 @@
      1
     ],
     "daily": 35,
-    "weekly": 75
+    "weekly": 78
    },
    {
     "day": "2026-12-31",
@@ -929,8 +929,8 @@
      0,
      0,
      0,
-     0,
-     0,
+     1,
+     2,
      0,
      0,
      0,
@@ -942,7 +942,8 @@
      0,
      0
     ],
-    "daily": 0
+    "daily": 3,
+    "monthly": 3
    },
    {
     "day": "2027-01-02",
@@ -1058,7 +1059,7 @@
    "path_id": 110710457,
    "title": "Riyadh Metro Map 2026: All Lines and Stations (Image and Interactive)",
    "event": false,
-   "count": 50,
+   "count": 52,
    "daily": {
     "2026-12-02": 2,
     "2026-12-03": 2,
@@ -1084,7 +1085,8 @@
     "2026-12-28": 3,
     "2026-12-29": 2,
     "2026-12-30": 3,
-    "2026-12-31": 2
+    "2026-12-31": 2,
+    "2027-01-01": 2
    }
   },
   {
@@ -5289,6 +5291,16 @@
    }
   },
   {
+   "path": "/ar/stations/ad-dar-al-baida",
+   "path_id": 112955569,
+   "title": "محطة الدار البيضاء، مترو الرياض: المسار الأزرق (رقم 25)",
+   "event": false,
+   "count": 1,
+   "daily": {
+    "2027-01-01": 1
+   }
+  },
+  {
    "path": "/districts/al-shohda",
    "path_id": 112954885,
    "title": "Nearest Metro Station to Al Shohda, Riyadh: Granada (in the district)",
@@ -5911,9 +5923,9 @@
  ],
  "summary": {
   "_about": "visits = page loads only (events excluded; GoatCounter's own total adds them). visitor_days = visit/new + visit/return, one per browser per day, counted since the visit events exist; only the map page sends them, so people who opened just a station or district page are not in it. events_total = actions inside the map.",
-  "visits": 773,
+  "visits": 776,
   "events_total": 351,
-  "goatcounter_total_with_events": 1124,
+  "goatcounter_total_with_events": 1127,
   "page_loads_by_day": {
    "2026-12-02": 29,
    "2026-12-03": 30,
@@ -5944,7 +5956,8 @@
    "2026-12-28": 26,
    "2026-12-29": 35,
    "2026-12-30": 31,
-   "2026-12-31": 35
+   "2026-12-31": 35,
+   "2027-01-01": 3
   },
   "visitor_days_by_day": {
    "2026-12-02": 2,
@@ -6236,7 +6249,7 @@
    },
    {
     "name": "Google",
-    "count": 10
+    "count": 12
    },
    {
     "name": "chatgpt.com",
@@ -7326,7 +7339,7 @@
   "Google": [
    {
     "path": "/map",
-    "count": 10
+    "count": 12
    },
    {
     "path": "/ar/districts/al-yamamah",
@@ -7745,13 +7758,13 @@
   {
    "id": "www.bing.com",
    "name": "www.bing.com",
-   "count": 107,
+   "count": 108,
    "ref_scheme": "h"
   },
   {
    "id": "Google",
    "name": "Google",
-   "count": 72,
+   "count": 74,
    "ref_scheme": "g"
   },
   {
@@ -8029,12 +8042,12 @@
   {
    "id": "eng",
    "name": "English",
-   "count": 616
+   "count": 618
   },
   {
    "id": "ara",
    "name": "Arabic",
-   "count": 405
+   "count": 406
   },
   {
    "id": "(unknown)",
@@ -8071,7 +8084,7 @@
   {
    "id": "SA",
    "name": "Saudi Arabia",
-   "count": 908
+   "count": 909
   },
   {
    "id": "GB",
@@ -8089,14 +8102,14 @@
    "count": 30
   },
   {
+   "id": "AE",
+   "name": "United Arab Emirates",
+   "count": 10
+  },
+  {
    "id": "EG",
    "name": "Egypt",
    "count": 9
-  },
-  {
-   "id": "AE",
-   "name": "United Arab Emirates",
-   "count": 8
   },
   {
    "id": "IN",
@@ -8268,7 +8281,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 799
+   "count": 802
   },
   {
    "id": "tablet",
@@ -8295,12 +8308,12 @@
   {
    "id": "Chrome",
    "name": "Chrome",
-   "count": 707
+   "count": 708
   },
   {
    "id": "Safari",
    "name": "Safari",
-   "count": 366
+   "count": 368
   },
   {
    "name": "",
@@ -8316,12 +8329,12 @@
   {
    "id": "Android",
    "name": "Android",
-   "count": 421
+   "count": 422
   },
   {
    "id": "iOS",
    "name": "iOS",
-   "count": 401
+   "count": 403
   },
   {
    "id": "Windows",
