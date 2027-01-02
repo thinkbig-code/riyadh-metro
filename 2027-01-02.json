@@ -1,12 +1,12 @@
 {
  "site": "https://riyadhmetro.goatcounter.com",
- "generated": "2027-01-02T07:09:56Z",
+ "generated": "2027-01-02T07:47:04Z",
  "start": "2026-12-03",
  "end": "2027-01-03",
  "total": {
-  "total": 1135,
-  "total_events": 363,
-  "total_utc": 1130,
+  "total": 1139,
+  "total_events": 365,
+  "total_utc": 1134,
   "stats": [
    {
     "day": "2026-12-03",
@@ -882,7 +882,7 @@
      1
     ],
     "daily": 40,
-    "weekly": 84
+    "weekly": 88
    },
    {
     "day": "2027-01-01",
@@ -913,7 +913,7 @@
      2
     ],
     "daily": 33,
-    "monthly": 44
+    "monthly": 48
    },
    {
     "day": "2027-01-02",
@@ -929,7 +929,7 @@
      4,
      0,
      1,
-     0,
+     4,
      0,
      0,
      0,
@@ -943,7 +943,7 @@
      0,
      0
     ],
-    "daily": 11
+    "daily": 15
    },
    {
     "day": "2027-01-03",
@@ -983,7 +983,7 @@
    "path_id": 109278741,
    "title": "Interactive Riyadh Metro Map: all 6 lines",
    "event": false,
-   "count": 155,
+   "count": 156,
    "daily": {
     "2026-12-03": 3,
     "2026-12-04": 2,
@@ -1014,7 +1014,7 @@
     "2026-12-30": 5,
     "2026-12-31": 4,
     "2027-01-01": 5,
-    "2027-01-02": 2
+    "2027-01-02": 3
    }
   },
   {
@@ -2674,6 +2674,17 @@
    }
   },
   {
+   "path": "/destinations/haraj-bin-qasim",
+   "path_id": 112974216,
+   "title": "Haraj Bin Qasim Metro Station: Ad Dar Al Baida (Blue Line)",
+   "event": false,
+   "count": 2,
+   "daily": {
+    "2026-12-21": 1,
+    "2027-01-02": 1
+   }
+  },
+  {
    "path": "gmaps/p_national_museum/-",
    "path_id": 112955760,
    "title": "ar",
@@ -2934,6 +2945,26 @@
    "count": 2,
    "daily": {
     "2026-12-21": 2
+   }
+  },
+  {
+   "path": "gmaps/p_haraj_bin_qasim/-",
+   "path_id": 141261366,
+   "title": "en",
+   "event": true,
+   "count": 1,
+   "daily": {
+    "2027-01-02": 1
+   }
+  },
+  {
+   "path": "route/p_national_museum/p_haraj_bin_qasim",
+   "path_id": 141261311,
+   "title": "en|landing:destinations-haraj-bin-qasim|ok",
+   "event": true,
+   "count": 1,
+   "daily": {
+    "2027-01-02": 1
    }
   },
   {
@@ -5217,16 +5248,6 @@
    }
   },
   {
-   "path": "/destinations/haraj-bin-qasim",
-   "path_id": 112974216,
-   "title": "Haraj Bin Qasim Metro Station: Ad Dar Al Baida (Blue Line)",
-   "event": false,
-   "count": 1,
-   "daily": {
-    "2026-12-21": 1
-   }
-  },
-  {
    "path": "route/naseem/uthman",
    "path_id": 112969532,
    "title": "en|map|ok",
@@ -5889,9 +5910,9 @@
  ],
  "summary": {
   "_about": "visits = page loads only (events excluded; GoatCounter's own total adds them). visitor_days = visit/new + visit/return, one per browser per day, counted since the visit events exist; only the map page sends them, so people who opened just a station or district page are not in it. events_total = actions inside the map.",
-  "visits": 772,
-  "events_total": 363,
-  "goatcounter_total_with_events": 1135,
+  "visits": 774,
+  "events_total": 365,
+  "goatcounter_total_with_events": 1139,
   "page_loads_by_day": {
    "2026-12-03": 28,
    "2026-12-04": 19,
@@ -5923,7 +5944,7 @@
    "2026-12-30": 31,
    "2026-12-31": 35,
    "2027-01-01": 21,
-   "2027-01-02": 9
+   "2027-01-02": 11
   },
   "visitor_days_by_day": {
    "2026-12-03": 4,
@@ -5960,11 +5981,11 @@
   },
   "visitor_days": 167,
   "return_rate": 0.234,
-  "routes": 94,
+  "routes": 95,
   "routes_not_found": 0,
   "routes_per_visit": 0.12,
-  "routes_per_visitor_day": 0.56,
-  "share_rate": 0.043,
+  "routes_per_visitor_day": 0.57,
+  "share_rate": 0.042,
   "shares": {
    "qr": 1,
    "send": 2,
@@ -6033,6 +6054,10 @@
     "count": 2
    },
    {
+    "name": "p_national_museum > p_haraj_bin_qasim",
+    "count": 1
+   },
+   {
     "name": "railway > wizarat",
     "count": 1
    },
@@ -6050,10 +6075,6 @@
    },
    {
     "name": "granadia > skirinah",
-    "count": 1
-   },
-   {
-    "name": "sulimaniyah > t34",
     "count": 1
    }
   ],
@@ -6186,6 +6207,10 @@
    },
    {
     "name": "riyadhmetro.fyi",
+    "count": 1
+   },
+   {
+    "name": "riyadhmetro.fyi/destinations/haraj-bin-qasim",
     "count": 1
    },
    {
@@ -7479,6 +7504,12 @@
     "count": 1
    }
   ],
+  "riyadhmetro.fyi/destinations/haraj-bin-qasim": [
+   {
+    "path": "/",
+    "count": 1
+   }
+  ],
   "riyadhmetro.fyi/stations/al-wizarat": [
    {
     "path": "/",
@@ -7711,7 +7742,7 @@
   {
    "id": "www.bing.com",
    "name": "www.bing.com",
-   "count": 105,
+   "count": 106,
    "ref_scheme": "h"
   },
   {
@@ -7821,6 +7852,12 @@
    "name": "tiktok_ad",
    "count": 3,
    "ref_scheme": "c"
+  },
+  {
+   "id": "riyadhmetro.fyi/destinations/haraj-bin-qasim",
+   "name": "riyadhmetro.fyi/destinations/haraj-bin-qasim",
+   "count": 3,
+   "ref_scheme": "h"
   },
   {
    "id": "riyadhmetro.fyi/destinations/al-awwal-park",
@@ -7989,19 +8026,13 @@
    "name": "riyadhmetro.fyi/destinations/saudi-german-hospital",
    "count": 1,
    "ref_scheme": "h"
-  },
-  {
-   "id": "riyadhmetro.fyi/destinations/riyadh-north-railway-station",
-   "name": "riyadhmetro.fyi/destinations/riyadh-north-railway-station",
-   "count": 1,
-   "ref_scheme": "h"
   }
  ],
  "languages": [
   {
    "id": "eng",
    "name": "English",
-   "count": 608
+   "count": 612
   },
   {
    "id": "ara",
@@ -8043,7 +8074,7 @@
   {
    "id": "SA",
    "name": "Saudi Arabia",
-   "count": 913
+   "count": 917
   },
   {
    "id": "GB",
@@ -8250,7 +8281,7 @@
   {
    "id": "desktop",
    "name": "",
-   "count": 260
+   "count": 264
   },
   {
    "id": "desktophd",
@@ -8267,7 +8298,7 @@
   {
    "id": "Chrome",
    "name": "Chrome",
-   "count": 705
+   "count": 709
   },
   {
    "id": "Safari",
@@ -8298,7 +8329,7 @@
   {
    "id": "Windows",
    "name": "Windows",
-   "count": 249
+   "count": 253
   },
   {
    "id": "Linux",
